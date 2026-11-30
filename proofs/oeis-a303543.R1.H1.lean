@@ -1,0 +1,332 @@
+import OMAReductions.R_oeis_a303543_R1
+import Mathlib
+
+/-!
+# Proof of `oeis-a303543.R1.H1`
+
+`H1` is the finite range of the split reduction: a closed computation over
+n <= 300, one exact per case. `catalan` is defined as a Finset sum, so `decide`
+cannot reduce it; the six values the witnesses need are pinned once here (three
+by Mathlib's own lemmas, three by `norm_num` through `catalan_eq_centralBinom_div`)
+and each case rewrites with just the two it uses. The witness table comes from an
+exhaustive search outside Lean (tmp/gen_wit_batch15.py). The theorem is top level
+for the desk guard.
+-/
+
+set_option maxRecDepth 20000 in
+set_option maxHeartbeats 8000000 in
+
+private lemma cat1 : catalan 1 = 1 := catalan_one
+private lemma cat2 : catalan 2 = 2 := catalan_two
+private lemma cat3 : catalan 3 = 5 := catalan_three
+private lemma cat4 : catalan 4 = 14 := by
+  norm_num [catalan_eq_centralBinom_div, Nat.centralBinom, Nat.choose]
+
+private lemma cat5 : catalan 5 = 42 := by
+  norm_num [catalan_eq_centralBinom_div, Nat.centralBinom, Nat.choose]
+
+private lemma cat6 : catalan 6 = 132 := by
+  norm_num [catalan_eq_centralBinom_div, Nat.centralBinom, Nat.choose]
+
+theorem OMA.solution : OMA.R_oeis_a303543_R1.H1 := by
+  intro n hn hpre
+  interval_cases n
+  · exact ⟨0, 0, 1, 1, by decide, by decide, by simp only [cat1, cat1]; decide⟩
+  · exact ⟨0, 0, 1, 2, by decide, by decide, by simp only [cat1, cat2]; decide⟩
+  · exact ⟨0, 0, 2, 2, by decide, by decide, by simp only [cat2, cat2]; decide⟩
+  · exact ⟨0, 1, 2, 2, by decide, by decide, by simp only [cat2, cat2]; decide⟩
+  · exact ⟨0, 0, 1, 3, by decide, by decide, by simp only [cat1, cat3]; decide⟩
+  · exact ⟨0, 0, 2, 3, by decide, by decide, by simp only [cat2, cat3]; decide⟩
+  · exact ⟨0, 1, 2, 3, by decide, by decide, by simp only [cat2, cat3]; decide⟩
+  · exact ⟨1, 1, 2, 3, by decide, by decide, by simp only [cat2, cat3]; decide⟩
+  · exact ⟨0, 0, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 1, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 3, 1, 2, by decide, by decide, by simp only [cat1, cat2]; decide⟩
+  · exact ⟨0, 3, 2, 2, by decide, by decide, by simp only [cat2, cat2]; decide⟩
+  · exact ⟨0, 2, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 0, 1, 4, by decide, by decide, by simp only [cat1, cat4]; decide⟩
+  · exact ⟨0, 0, 2, 4, by decide, by decide, by simp only [cat2, cat4]; decide⟩
+  · exact ⟨0, 1, 2, 4, by decide, by decide, by simp only [cat2, cat4]; decide⟩
+  · exact ⟨0, 4, 1, 1, by decide, by decide, by simp only [cat1, cat1]; decide⟩
+  · exact ⟨0, 0, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨0, 1, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨1, 1, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨0, 4, 1, 3, by decide, by decide, by simp only [cat1, cat3]; decide⟩
+  · exact ⟨0, 2, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨0, 3, 1, 4, by decide, by decide, by simp only [cat1, cat4]; decide⟩
+  · exact ⟨0, 3, 2, 4, by decide, by decide, by simp only [cat2, cat4]; decide⟩
+  · exact ⟨0, 4, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 5, 1, 1, by decide, by decide, by simp only [cat1, cat1]; decide⟩
+  · exact ⟨0, 0, 4, 4, by decide, by decide, by simp only [cat4, cat4]; decide⟩
+  · exact ⟨0, 1, 4, 4, by decide, by decide, by simp only [cat4, cat4]; decide⟩
+  · exact ⟨1, 1, 4, 4, by decide, by decide, by simp only [cat4, cat4]; decide⟩
+  · exact ⟨0, 4, 1, 4, by decide, by decide, by simp only [cat1, cat4]; decide⟩
+  · exact ⟨0, 2, 4, 4, by decide, by decide, by simp only [cat4, cat4]; decide⟩
+  · exact ⟨1, 2, 4, 4, by decide, by decide, by simp only [cat4, cat4]; decide⟩
+  · exact ⟨3, 3, 2, 4, by decide, by decide, by simp only [cat2, cat4]; decide⟩
+  · exact ⟨0, 4, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨1, 4, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨0, 3, 4, 4, by decide, by decide, by simp only [cat4, cat4]; decide⟩
+  · exact ⟨0, 6, 1, 1, by decide, by decide, by simp only [cat1, cat1]; decide⟩
+  · exact ⟨0, 6, 1, 2, by decide, by decide, by simp only [cat1, cat2]; decide⟩
+  · exact ⟨0, 5, 1, 4, by decide, by decide, by simp only [cat1, cat4]; decide⟩
+  · exact ⟨0, 5, 2, 4, by decide, by decide, by simp only [cat2, cat4]; decide⟩
+  · exact ⟨0, 6, 1, 3, by decide, by decide, by simp only [cat1, cat3]; decide⟩
+  · exact ⟨0, 0, 1, 5, by decide, by decide, by simp only [cat1, cat5]; decide⟩
+  · exact ⟨0, 0, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨0, 1, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨0, 6, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 0, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨0, 1, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨1, 1, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨2, 6, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 2, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨0, 3, 1, 5, by decide, by decide, by simp only [cat1, cat5]; decide⟩
+  · exact ⟨0, 3, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨1, 3, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨0, 6, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨0, 0, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 1, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨1, 1, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 4, 1, 5, by decide, by decide, by simp only [cat1, cat5]; decide⟩
+  · exact ⟨0, 2, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨1, 2, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨3, 3, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨0, 4, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨0, 6, 4, 4, by decide, by decide, by simp only [cat4, cat4]; decide⟩
+  · exact ⟨0, 3, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 8, 1, 1, by decide, by decide, by simp only [cat1, cat1]; decide⟩
+  · exact ⟨0, 8, 1, 2, by decide, by decide, by simp only [cat1, cat2]; decide⟩
+  · exact ⟨0, 5, 1, 5, by decide, by decide, by simp only [cat1, cat5]; decide⟩
+  · exact ⟨0, 5, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨0, 8, 1, 3, by decide, by decide, by simp only [cat1, cat3]; decide⟩
+  · exact ⟨0, 8, 2, 3, by decide, by decide, by simp only [cat2, cat3]; decide⟩
+  · exact ⟨0, 4, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨1, 4, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 8, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨1, 8, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨2, 4, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 7, 4, 4, by decide, by decide, by simp only [cat4, cat4]; decide⟩
+  · exact ⟨1, 7, 4, 4, by decide, by decide, by simp only [cat4, cat4]; decide⟩
+  · exact ⟨0, 6, 1, 5, by decide, by decide, by simp only [cat1, cat5]; decide⟩
+  · exact ⟨0, 6, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨0, 5, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨1, 5, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 6, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨0, 0, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨0, 1, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨1, 1, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨0, 9, 1, 3, by decide, by decide, by simp only [cat1, cat3]; decide⟩
+  · exact ⟨0, 2, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨1, 2, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨3, 5, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 9, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 6, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 3, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨1, 3, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨2, 9, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 7, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨0, 9, 2, 4, by decide, by decide, by simp only [cat2, cat4]; decide⟩
+  · exact ⟨1, 9, 2, 4, by decide, by decide, by simp only [cat2, cat4]; decide⟩
+  · exact ⟨4, 6, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨0, 4, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨1, 4, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨0, 10, 1, 1, by decide, by decide, by simp only [cat1, cat1]; decide⟩
+  · exact ⟨0, 10, 1, 2, by decide, by decide, by simp only [cat1, cat2]; decide⟩
+  · exact ⟨0, 10, 2, 2, by decide, by decide, by simp only [cat2, cat2]; decide⟩
+  · exact ⟨0, 7, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 10, 1, 3, by decide, by decide, by simp only [cat1, cat3]; decide⟩
+  · exact ⟨0, 8, 1, 5, by decide, by decide, by simp only [cat1, cat5]; decide⟩
+  · exact ⟨0, 8, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨0, 5, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨0, 10, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 8, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨1, 8, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨2, 5, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨2, 10, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 10, 1, 4, by decide, by decide, by simp only [cat1, cat4]; decide⟩
+  · exact ⟨0, 10, 2, 4, by decide, by decide, by simp only [cat2, cat4]; decide⟩
+  · exact ⟨1, 10, 2, 4, by decide, by decide, by simp only [cat2, cat4]; decide⟩
+  · exact ⟨3, 5, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨0, 10, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨0, 6, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨1, 6, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨4, 10, 1, 3, by decide, by decide, by simp only [cat1, cat3]; decide⟩
+  · exact ⟨0, 11, 1, 1, by decide, by decide, by simp only [cat1, cat1]; decide⟩
+  · exact ⟨0, 9, 1, 5, by decide, by decide, by simp only [cat1, cat5]; decide⟩
+  · exact ⟨0, 9, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨1, 9, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨0, 11, 1, 3, by decide, by decide, by simp only [cat1, cat3]; decide⟩
+  · exact ⟨0, 9, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨1, 9, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨5, 7, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 11, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨1, 11, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 0, 1, 6, by decide, by decide, by simp only [cat1, cat6]; decide⟩
+  · exact ⟨0, 0, 2, 6, by decide, by decide, by simp only [cat2, cat6]; decide⟩
+  · exact ⟨0, 1, 2, 6, by decide, by decide, by simp only [cat2, cat6]; decide⟩
+  · exact ⟨0, 11, 1, 4, by decide, by decide, by simp only [cat1, cat4]; decide⟩
+  · exact ⟨0, 0, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨0, 1, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨1, 1, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨0, 11, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨0, 2, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨0, 3, 1, 6, by decide, by decide, by simp only [cat1, cat6]; decide⟩
+  · exact ⟨0, 3, 2, 6, by decide, by decide, by simp only [cat2, cat6]; decide⟩
+  · exact ⟨0, 10, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨1, 10, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨0, 0, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨0, 1, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨0, 8, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨0, 4, 1, 6, by decide, by decide, by simp only [cat1, cat6]; decide⟩
+  · exact ⟨0, 2, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨0, 12, 2, 3, by decide, by decide, by simp only [cat2, cat3]; decide⟩
+  · exact ⟨1, 12, 2, 3, by decide, by decide, by simp only [cat2, cat3]; decide⟩
+  · exact ⟨0, 4, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨0, 12, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 3, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨0, 10, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨1, 10, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 5, 1, 6, by decide, by decide, by simp only [cat1, cat6]; decide⟩
+  · exact ⟨0, 5, 2, 6, by decide, by decide, by simp only [cat2, cat6]; decide⟩
+  · exact ⟨0, 12, 2, 4, by decide, by decide, by simp only [cat2, cat4]; decide⟩
+  · exact ⟨1, 12, 2, 4, by decide, by decide, by simp only [cat2, cat4]; decide⟩
+  · exact ⟨0, 4, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨0, 12, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨0, 11, 1, 5, by decide, by decide, by simp only [cat1, cat5]; decide⟩
+  · exact ⟨0, 9, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨1, 9, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨2, 12, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨0, 11, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨0, 6, 1, 6, by decide, by decide, by simp only [cat1, cat6]; decide⟩
+  · exact ⟨0, 6, 2, 6, by decide, by decide, by simp only [cat2, cat6]; decide⟩
+  · exact ⟨0, 5, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨0, 12, 4, 4, by decide, by decide, by simp only [cat4, cat4]; decide⟩
+  · exact ⟨0, 6, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨0, 0, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨0, 1, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨0, 13, 2, 3, by decide, by decide, by simp only [cat2, cat3]; decide⟩
+  · exact ⟨0, 11, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 2, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨0, 13, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨1, 13, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨2, 11, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 6, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨0, 3, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨0, 10, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨0, 13, 2, 4, by decide, by decide, by simp only [cat2, cat4]; decide⟩
+  · exact ⟨0, 7, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨0, 12, 1, 5, by decide, by decide, by simp only [cat1, cat5]; decide⟩
+  · exact ⟨0, 12, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨1, 12, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨0, 4, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨0, 12, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨1, 12, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨3, 10, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨2, 4, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨0, 7, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨1, 7, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨0, 8, 1, 6, by decide, by decide, by simp only [cat1, cat6]; decide⟩
+  · exact ⟨0, 8, 2, 6, by decide, by decide, by simp only [cat2, cat6]; decide⟩
+  · exact ⟨0, 5, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨0, 12, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 8, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨0, 14, 1, 3, by decide, by decide, by simp only [cat1, cat3]; decide⟩
+  · exact ⟨0, 14, 2, 3, by decide, by decide, by simp only [cat2, cat3]; decide⟩
+  · exact ⟨1, 14, 2, 3, by decide, by decide, by simp only [cat2, cat3]; decide⟩
+  · exact ⟨0, 11, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨0, 14, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨1, 14, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨3, 5, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨2, 11, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨0, 6, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨0, 14, 1, 4, by decide, by decide, by simp only [cat1, cat4]; decide⟩
+  · exact ⟨0, 13, 1, 5, by decide, by decide, by simp only [cat1, cat5]; decide⟩
+  · exact ⟨0, 13, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨0, 9, 1, 6, by decide, by decide, by simp only [cat1, cat6]; decide⟩
+  · exact ⟨0, 9, 2, 6, by decide, by decide, by simp only [cat2, cat6]; decide⟩
+  · exact ⟨0, 13, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨1, 13, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨0, 9, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨1, 9, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨2, 13, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨3, 13, 1, 5, by decide, by decide, by simp only [cat1, cat5]; decide⟩
+  · exact ⟨2, 9, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨0, 7, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨0, 14, 4, 4, by decide, by decide, by simp only [cat4, cat4]; decide⟩
+  · exact ⟨0, 13, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨1, 13, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 9, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨0, 12, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨0, 15, 2, 2, by decide, by decide, by simp only [cat2, cat2]; decide⟩
+  · exact ⟨1, 15, 2, 2, by decide, by decide, by simp only [cat2, cat2]; decide⟩
+  · exact ⟨0, 15, 1, 3, by decide, by decide, by simp only [cat1, cat3]; decide⟩
+  · exact ⟨0, 15, 2, 3, by decide, by decide, by simp only [cat2, cat3]; decide⟩
+  · exact ⟨0, 10, 1, 6, by decide, by decide, by simp only [cat1, cat6]; decide⟩
+  · exact ⟨0, 10, 2, 6, by decide, by decide, by simp only [cat2, cat6]; decide⟩
+  · exact ⟨0, 15, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨1, 15, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 10, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨0, 8, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨0, 14, 1, 5, by decide, by decide, by simp only [cat1, cat5]; decide⟩
+  · exact ⟨0, 14, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨0, 15, 2, 4, by decide, by decide, by simp only [cat2, cat4]; decide⟩
+  · exact ⟨1, 15, 2, 4, by decide, by decide, by simp only [cat2, cat4]; decide⟩
+  · exact ⟨0, 14, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨0, 15, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨1, 15, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨0, 10, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨1, 10, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨2, 15, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨3, 14, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨2, 10, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨4, 15, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 14, 4, 5, by decide, by decide, by simp only [cat4, cat5]; decide⟩
+  · exact ⟨0, 13, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨0, 11, 1, 6, by decide, by decide, by simp only [cat1, cat6]; decide⟩
+  · exact ⟨0, 9, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨1, 9, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨2, 13, 5, 5, by decide, by decide, by simp only [cat5, cat5]; decide⟩
+  · exact ⟨0, 11, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨0, 16, 1, 2, by decide, by decide, by simp only [cat1, cat2]; decide⟩
+  · exact ⟨0, 16, 2, 2, by decide, by decide, by simp only [cat2, cat2]; decide⟩
+  · exact ⟨1, 16, 2, 2, by decide, by decide, by simp only [cat2, cat2]; decide⟩
+  · exact ⟨0, 16, 1, 3, by decide, by decide, by simp only [cat1, cat3]; decide⟩
+  · exact ⟨0, 16, 2, 3, by decide, by decide, by simp only [cat2, cat3]; decide⟩
+  · exact ⟨0, 0, 6, 6, by decide, by decide, by simp only [cat6, cat6]; decide⟩
+  · exact ⟨0, 1, 6, 6, by decide, by decide, by simp only [cat6, cat6]; decide⟩
+  · exact ⟨0, 16, 3, 3, by decide, by decide, by simp only [cat3, cat3]; decide⟩
+  · exact ⟨0, 11, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨0, 2, 6, 6, by decide, by decide, by simp only [cat6, cat6]; decide⟩
+  · exact ⟨0, 15, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨1, 15, 2, 5, by decide, by decide, by simp only [cat2, cat5]; decide⟩
+  · exact ⟨0, 16, 1, 4, by decide, by decide, by simp only [cat1, cat4]; decide⟩
+  · exact ⟨0, 15, 3, 5, by decide, by decide, by simp only [cat3, cat5]; decide⟩
+  · exact ⟨0, 3, 6, 6, by decide, by decide, by simp only [cat6, cat6]; decide⟩
+  · exact ⟨0, 10, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨0, 16, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨1, 16, 3, 4, by decide, by decide, by simp only [cat3, cat4]; decide⟩
+  · exact ⟨0, 12, 1, 6, by decide, by decide, by simp only [cat1, cat6]; decide⟩
+  · exact ⟨0, 12, 2, 6, by decide, by decide, by simp only [cat2, cat6]; decide⟩
+  · exact ⟨1, 12, 2, 6, by decide, by decide, by simp only [cat2, cat6]; decide⟩
+  · exact ⟨0, 4, 6, 6, by decide, by decide, by simp only [cat6, cat6]; decide⟩
+  · exact ⟨0, 12, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨1, 12, 3, 6, by decide, by decide, by simp only [cat3, cat6]; decide⟩
+  · exact ⟨3, 10, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨0, 16, 4, 4, by decide, by decide, by simp only [cat4, cat4]; decide⟩
+  · exact ⟨1, 16, 4, 4, by decide, by decide, by simp only [cat4, cat4]; decide⟩
+  · exact ⟨3, 12, 1, 6, by decide, by decide, by simp only [cat1, cat6]; decide⟩
+  · exact ⟨3, 12, 2, 6, by decide, by decide, by simp only [cat2, cat6]; decide⟩
+  · exact ⟨2, 16, 4, 4, by decide, by decide, by simp only [cat4, cat4]; decide⟩
+  · exact ⟨0, 5, 6, 6, by decide, by decide, by simp only [cat6, cat6]; decide⟩
+  · exact ⟨0, 12, 4, 6, by decide, by decide, by simp only [cat4, cat6]; decide⟩
+  · exact ⟨0, 17, 1, 1, by decide, by decide, by simp only [cat1, cat1]; decide⟩
+  · exact ⟨0, 17, 1, 2, by decide, by decide, by simp only [cat1, cat2]; decide⟩
+  · exact ⟨0, 17, 2, 2, by decide, by decide, by simp only [cat2, cat2]; decide⟩
+  · exact ⟨1, 17, 2, 2, by decide, by decide, by simp only [cat2, cat2]; decide⟩
+  · exact ⟨0, 11, 5, 6, by decide, by decide, by simp only [cat5, cat6]; decide⟩
+  · exact ⟨0, 17, 2, 3, by decide, by decide, by simp only [cat2, cat3]; decide⟩
+  · exact ⟨1, 17, 2, 3, by decide, by decide, by simp only [cat2, cat3]; decide⟩
+  · exact ⟨3, 5, 6, 6, by decide, by decide, by simp only [cat6, cat6]; decide⟩
+  · exact ⟨0, 16, 1, 5, by decide, by decide, by simp only [cat1, cat5]; decide⟩
+  · exact ⟨0, 6, 6, 6, by decide, by decide, by simp only [cat6, cat6]; decide⟩
