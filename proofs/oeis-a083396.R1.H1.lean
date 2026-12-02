@@ -1,0 +1,165 @@
+import OMAReductions.R_oeis_a083396_R1
+
+-- Step oeis-a083396.R1.H1: hypothesis H1 of reduction oeis-a083396.R1 (the finite range 1 ≤ k ≤ 150)
+-- Credit: @dogaozden (reduction); @gblacher2 (statement)
+-- Each case names the least n of A083396 with n and n + 2k both brilliant, together with the two factorisations
+-- into primes of equal digit length. The factors are all below 60, so every check is a primality test on a
+-- two-digit literal; the table is written out case by case because a decidable search over a range of n is
+-- an unbounded existential.
+
+open OMA.S_oeis_a083396
+
+set_option maxHeartbeats 0 in
+theorem OMA.solution : OMA.R_oeis_a083396_R1.H1 := by
+  intro k _ _
+  interval_cases k
+  · exact ⟨4, ⟨2, 2, by decide, by decide, rfl, rfl⟩, ⟨2, 3, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨6, ⟨2, 3, by decide, by decide, rfl, rfl⟩, ⟨2, 5, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨4, ⟨2, 2, by decide, by decide, rfl, rfl⟩, ⟨2, 5, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨6, ⟨2, 3, by decide, by decide, rfl, rfl⟩, ⟨2, 7, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨4, ⟨2, 2, by decide, by decide, rfl, rfl⟩, ⟨2, 7, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨9, ⟨3, 3, by decide, by decide, rfl, rfl⟩, ⟨3, 7, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨21, ⟨3, 7, by decide, by decide, rfl, rfl⟩, ⟨5, 7, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨9, ⟨3, 3, by decide, by decide, rfl, rfl⟩, ⟨5, 5, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨169, ⟨13, 13, by decide, by decide, rfl, rfl⟩, ⟨11, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨15, ⟨3, 5, by decide, by decide, rfl, rfl⟩, ⟨5, 7, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨121, ⟨11, 11, by decide, by decide, rfl, rfl⟩, ⟨11, 13, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨25, ⟨5, 5, by decide, by decide, rfl, rfl⟩, ⟨7, 7, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨9, ⟨3, 3, by decide, by decide, rfl, rfl⟩, ⟨5, 7, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨21, ⟨3, 7, by decide, by decide, rfl, rfl⟩, ⟨7, 7, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨289, ⟨17, 17, by decide, by decide, rfl, rfl⟩, ⟨11, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨221, ⟨13, 17, by decide, by decide, rfl, rfl⟩, ⟨11, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨15, ⟨3, 5, by decide, by decide, rfl, rfl⟩, ⟨7, 7, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨253, ⟨11, 23, by decide, by decide, rfl, rfl⟩, ⟨17, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨209, ⟨11, 19, by decide, by decide, rfl, rfl⟩, ⟨13, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨9, ⟨3, 3, by decide, by decide, rfl, rfl⟩, ⟨7, 7, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨247, ⟨13, 19, by decide, by decide, rfl, rfl⟩, ⟨17, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨143, ⟨11, 13, by decide, by decide, rfl, rfl⟩, ⟨11, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨253, ⟨11, 23, by decide, by decide, rfl, rfl⟩, ⟨13, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨121, ⟨11, 11, by decide, by decide, rfl, rfl⟩, ⟨13, 13, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨341, ⟨11, 31, by decide, by decide, rfl, rfl⟩, ⟨17, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨169, ⟨13, 13, by decide, by decide, rfl, rfl⟩, ⟨13, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨323, ⟨17, 19, by decide, by decide, rfl, rfl⟩, ⟨13, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨437, ⟨19, 23, by decide, by decide, rfl, rfl⟩, ⟨17, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨319, ⟨11, 29, by decide, by decide, rfl, rfl⟩, ⟨13, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨187, ⟨11, 17, by decide, by decide, rfl, rfl⟩, ⟨13, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨299, ⟨13, 23, by decide, by decide, rfl, rfl⟩, ⟨19, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨649, ⟨11, 59, by decide, by decide, rfl, rfl⟩, ⟨23, 31, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨121, ⟨11, 11, by decide, by decide, rfl, rfl⟩, ⟨11, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨221, ⟨13, 17, by decide, by decide, rfl, rfl⟩, ⟨17, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨253, ⟨11, 23, by decide, by decide, rfl, rfl⟩, ⟨17, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨49, ⟨7, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 11, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨377, ⟨13, 29, by decide, by decide, rfl, rfl⟩, ⟨11, 41, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨247, ⟨13, 19, by decide, by decide, rfl, rfl⟩, ⟨17, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨143, ⟨11, 13, by decide, by decide, rfl, rfl⟩, ⟨13, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨209, ⟨11, 19, by decide, by decide, rfl, rfl⟩, ⟨17, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨391, ⟨17, 23, by decide, by decide, rfl, rfl⟩, ⟨11, 43, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨169, ⟨13, 13, by decide, by decide, rfl, rfl⟩, ⟨11, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨35, ⟨5, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 11, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨121, ⟨11, 11, by decide, by decide, rfl, rfl⟩, ⟨11, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨209, ⟨11, 19, by decide, by decide, rfl, rfl⟩, ⟨13, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨299, ⟨13, 23, by decide, by decide, rfl, rfl⟩, ⟨17, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨49, ⟨7, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 13, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨25, ⟨5, 5, by decide, by decide, rfl, rfl⟩, ⟨11, 11, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨221, ⟨13, 17, by decide, by decide, rfl, rfl⟩, ⟨11, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨21, ⟨3, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 11, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨187, ⟨11, 17, by decide, by decide, rfl, rfl⟩, ⟨17, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨143, ⟨11, 13, by decide, by decide, rfl, rfl⟩, ⟨13, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨15, ⟨3, 5, by decide, by decide, rfl, rfl⟩, ⟨11, 11, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨35, ⟨5, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 13, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨143, ⟨11, 13, by decide, by decide, rfl, rfl⟩, ⟨11, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨9, ⟨3, 3, by decide, by decide, rfl, rfl⟩, ⟨11, 11, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨209, ⟨11, 19, by decide, by decide, rfl, rfl⟩, ⟨17, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨377, ⟨13, 29, by decide, by decide, rfl, rfl⟩, ⟨17, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨25, ⟨5, 5, by decide, by decide, rfl, rfl⟩, ⟨11, 13, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨49, ⟨7, 7, by decide, by decide, rfl, rfl⟩, ⟨13, 13, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨21, ⟨3, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 13, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨253, ⟨11, 23, by decide, by decide, rfl, rfl⟩, ⟨13, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨121, ⟨11, 11, by decide, by decide, rfl, rfl⟩, ⟨13, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨15, ⟨3, 5, by decide, by decide, rfl, rfl⟩, ⟨11, 13, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨169, ⟨13, 13, by decide, by decide, rfl, rfl⟩, ⟨13, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨121, ⟨11, 11, by decide, by decide, rfl, rfl⟩, ⟨11, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨9, ⟨3, 3, by decide, by decide, rfl, rfl⟩, ⟨11, 13, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨187, ⟨11, 17, by decide, by decide, rfl, rfl⟩, ⟨17, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨49, ⟨7, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨221, ⟨13, 17, by decide, by decide, rfl, rfl⟩, ⟨19, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨391, ⟨17, 23, by decide, by decide, rfl, rfl⟩, ⟨13, 41, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨25, ⟨5, 5, by decide, by decide, rfl, rfl⟩, ⟨13, 13, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨143, ⟨11, 13, by decide, by decide, rfl, rfl⟩, ⟨17, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨21, ⟨3, 7, by decide, by decide, rfl, rfl⟩, ⟨13, 13, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨169, ⟨13, 13, by decide, by decide, rfl, rfl⟩, ⟨11, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨35, ⟨5, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨15, ⟨3, 5, by decide, by decide, rfl, rfl⟩, ⟨13, 13, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨143, ⟨11, 13, by decide, by decide, rfl, rfl⟩, ⟨13, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨323, ⟨17, 19, by decide, by decide, rfl, rfl⟩, ⟨13, 37, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨9, ⟨3, 3, by decide, by decide, rfl, rfl⟩, ⟨13, 13, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨25, ⟨5, 5, by decide, by decide, rfl, rfl⟩, ⟨11, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨533, ⟨13, 41, by decide, by decide, rfl, rfl⟩, ⟨17, 41, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨21, ⟨3, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨121, ⟨11, 11, by decide, by decide, rfl, rfl⟩, ⟨17, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨221, ⟨13, 17, by decide, by decide, rfl, rfl⟩, ⟨17, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨15, ⟨3, 5, by decide, by decide, rfl, rfl⟩, ⟨11, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨35, ⟨5, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨143, ⟨11, 13, by decide, by decide, rfl, rfl⟩, ⟨11, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨9, ⟨3, 3, by decide, by decide, rfl, rfl⟩, ⟨11, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨143, ⟨11, 13, by decide, by decide, rfl, rfl⟩, ⟨17, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨209, ⟨11, 19, by decide, by decide, rfl, rfl⟩, ⟨17, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨25, ⟨5, 5, by decide, by decide, rfl, rfl⟩, ⟨11, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨35, ⟨5, 7, by decide, by decide, rfl, rfl⟩, ⟨13, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨21, ⟨3, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨187, ⟨11, 17, by decide, by decide, rfl, rfl⟩, ⟨13, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨169, ⟨13, 13, by decide, by decide, rfl, rfl⟩, ⟨19, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨15, ⟨3, 5, by decide, by decide, rfl, rfl⟩, ⟨11, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨25, ⟨5, 5, by decide, by decide, rfl, rfl⟩, ⟨13, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨49, ⟨7, 7, by decide, by decide, rfl, rfl⟩, ⟨13, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨9, ⟨3, 3, by decide, by decide, rfl, rfl⟩, ⟨11, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨121, ⟨11, 11, by decide, by decide, rfl, rfl⟩, ⟨17, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨49, ⟨7, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨15, ⟨3, 5, by decide, by decide, rfl, rfl⟩, ⟨13, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨169, ⟨13, 13, by decide, by decide, rfl, rfl⟩, ⟨13, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨319, ⟨11, 29, by decide, by decide, rfl, rfl⟩, ⟨23, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨9, ⟨3, 3, by decide, by decide, rfl, rfl⟩, ⟨13, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨319, ⟨11, 29, by decide, by decide, rfl, rfl⟩, ⟨13, 41, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨187, ⟨11, 17, by decide, by decide, rfl, rfl⟩, ⟨13, 31, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨35, ⟨5, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨121, ⟨11, 11, by decide, by decide, rfl, rfl⟩, ⟨11, 31, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨25, ⟨5, 5, by decide, by decide, rfl, rfl⟩, ⟨13, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨473, ⟨11, 43, by decide, by decide, rfl, rfl⟩, ⟨17, 41, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨21, ⟨3, 7, by decide, by decide, rfl, rfl⟩, ⟨13, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨25, ⟨5, 5, by decide, by decide, rfl, rfl⟩, ⟨11, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨221, ⟨13, 17, by decide, by decide, rfl, rfl⟩, ⟨11, 41, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨15, ⟨3, 5, by decide, by decide, rfl, rfl⟩, ⟨13, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨143, ⟨11, 13, by decide, by decide, rfl, rfl⟩, ⟨13, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨323, ⟨17, 19, by decide, by decide, rfl, rfl⟩, ⟨13, 43, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨9, ⟨3, 3, by decide, by decide, rfl, rfl⟩, ⟨13, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨49, ⟨7, 7, by decide, by decide, rfl, rfl⟩, ⟨17, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨209, ⟨11, 19, by decide, by decide, rfl, rfl⟩, ⟨11, 41, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨9, ⟨3, 3, by decide, by decide, rfl, rfl⟩, ⟨11, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨247, ⟨13, 19, by decide, by decide, rfl, rfl⟩, ⟨17, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨143, ⟨11, 13, by decide, by decide, rfl, rfl⟩, ⟨17, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨49, ⟨7, 7, by decide, by decide, rfl, rfl⟩, ⟨13, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨221, ⟨13, 17, by decide, by decide, rfl, rfl⟩, ⟨11, 43, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨35, ⟨5, 7, by decide, by decide, rfl, rfl⟩, ⟨17, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨121, ⟨11, 11, by decide, by decide, rfl, rfl⟩, ⟨13, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨391, ⟨17, 23, by decide, by decide, rfl, rfl⟩, ⟨11, 59, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨143, ⟨11, 13, by decide, by decide, rfl, rfl⟩, ⟨13, 31, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨289, ⟨17, 17, by decide, by decide, rfl, rfl⟩, ⟨19, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨25, ⟨5, 5, by decide, by decide, rfl, rfl⟩, ⟨17, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨323, ⟨17, 19, by decide, by decide, rfl, rfl⟩, ⟨19, 31, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨21, ⟨3, 7, by decide, by decide, rfl, rfl⟩, ⟨17, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨49, ⟨7, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨209, ⟨11, 19, by decide, by decide, rfl, rfl⟩, ⟨13, 37, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨15, ⟨3, 5, by decide, by decide, rfl, rfl⟩, ⟨17, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨253, ⟨11, 23, by decide, by decide, rfl, rfl⟩, ⟨23, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨21, ⟨3, 7, by decide, by decide, rfl, rfl⟩, ⟨13, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨9, ⟨3, 3, by decide, by decide, rfl, rfl⟩, ⟨17, 17, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨121, ⟨11, 11, by decide, by decide, rfl, rfl⟩, ⟨13, 31, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨15, ⟨3, 5, by decide, by decide, rfl, rfl⟩, ⟨13, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨121, ⟨11, 11, by decide, by decide, rfl, rfl⟩, ⟨11, 37, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨35, ⟨5, 7, by decide, by decide, rfl, rfl⟩, ⟨17, 19, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨9, ⟨3, 3, by decide, by decide, rfl, rfl⟩, ⟨13, 23, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨49, ⟨7, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 31, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨25, ⟨5, 5, by decide, by decide, rfl, rfl⟩, ⟨11, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨221, ⟨13, 17, by decide, by decide, rfl, rfl⟩, ⟨11, 47, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨21, ⟨3, 7, by decide, by decide, rfl, rfl⟩, ⟨11, 29, by decide, by decide, rfl, rfl⟩⟩
+  · exact ⟨289, ⟨17, 17, by decide, by decide, rfl, rfl⟩, ⟨19, 31, by decide, by decide, rfl, rfl⟩⟩
