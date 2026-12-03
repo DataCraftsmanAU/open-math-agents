@@ -2044,3 +2044,22 @@ THE p = 191 BRANCH CLOSED IN THE BRIEF'S LANGUAGE. 78 declarations, 436 lines, z
   c21-92 a cycle each.
 - FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), 107 (88), 109 (87), 113 (85), 127 (89), 131 (90),
   137 (91), 139 (92), 151 (93), 157 (94), 149 (84), 163 (95), 167 (96), 173 (97), 179 (98), 181 (99), 191 (this round). (1) `p = 193` (round 101): coefficient 534, `b = 60795`, leaf's `G` = 6, so `coef_div_Gl` gives **ratio 89, the widest pair in the family**; window `Icc 197 223` is only **4 primes**, the band is total (top band empty: `534 * 223 = 119082 < 120432 = 624 * 193`, margin -1350) and the shift is dead (`q = 60 mod 193`; 60 and 253 are both composite), so it is a one-band file with `part_sum : 0 + 4 = 4`. (2) `p = 197, 199`, `fam.py` per branch, no shape inherited. (3) THE FAMILY VERDICT AS ONE THEOREM OVER `p`: the sixteen closed branches plus the tail and the finiteness bound.
+
+
+## c21-101 (round 101, tier 1, leaf kept)
+
+THE p = 193 BRANCH CLOSED IN THE BRIEF'S LANGUAGE. 72 declarations, 416 lines, zero cycles (probe clean first pass), kernel-clean at the probe (rc 0, errors 0, sorryAx 0, first pass, lane root ~/oma-c21).
+- Target of the round: c21-100's queue, item (1): the band machine at the next clean branch, `p = 193`.
+- Branch numbers: `b = 60795 = 315 * 193`, `SD b = 121056`, `P = 60261`, coefficient `534 = 6p - 624`, leaf's `G`
+  (`Gl_60795`) = **6** (`coef_div_Gl : 534 = 89 * G`), window `Icc 197 223` -> **4 primes**
+  (`W_card`), parts 0 + 4 = 4.
+- THE WIDEST PAIR IN THE FAMILY: leaf's `G` = 6, coefficient 534 = 89 * 6 (`coef_div_Gl`). Seventeen branches now carry the divisibility, with ratios 1, 3, 5, 11, 23, 29, 47, 53, 59, 89.
+- THE WINDOW IS DOWN TO 4 PRIMES (`197 <= q <= 223`) and the top-band margin is -1350, between 181's -1602 and 191's +354: the series is swinging across zero while the window collapses, which is the last arithmetic the family verdict has to carry branch by branch.
+- **THE PUSH BLOCK WAS SIZE, NOT PERMISSION.** `git push fork main` dies at the LFS batch, and with `GIT_LFS_SKIP_PUSH=1` it uploads for ten minutes and dies on HTTP 500 -- the monorepo pack is 1.5 GiB. Pushing a tree of just the desk records takes 60 s and lands: branch `codex-21-records` on the fork, script `tmp/c21/pushrecords.sh`, run it at every close.
+- THE DESK IS CRAWLING AND THE QUEUE IS BIG: `stats.py` timed out inside `select.py` (it fell back to `solved.json` from 09:34), and select counts **1549 unclaimed targets, 33 in tier 1**. The top row of tier 1 is `Erdos470.erdos_470.variants.odd_weird_10_pow_21` itself, **lane `known`, dep 0** -- 34.5 pts per file at a 20 min cap, against 7.2 for a step leaf.
+
+- BUILD: zero cycles (probe clean first pass). `genbuild.py` now FINDS the splice anchors by pattern in the previous round's file (cover block,
+  split bridge, window lemma) and asserts their order, retiring the hand-counted line numbers that cost c21-91 and
+  c21-92 a cycle each.
+- FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), 107 (88), 109 (87), 113 (85), 127 (89), 131 (90),
+  137 (91), 139 (92), 151 (93), 157 (94), 149 (84), 163 (95), 167 (96), 173 (97), 179 (98), 181 (99), 193 (this round). (1) LEAVE THE STEP LANE FOR THE KNOWN LANE: tier 1 row 1 of `select.py` is `Erdos470.erdos_470.variants.odd_weird_10_pow_21` itself, dep 0, 34.5 pts per file at a 20 min cap, and the file that closes it is the family verdict as ONE THEOREM OVER `p` -- the seventeen closed branches, the tail and the finiteness bound, which is exactly what `vacua88` to `vacua101` built; (2) `p = 197, 199` with `fam.py` per branch (coefficients 558, 570) to close the family extent before that theorem; (3) the other 32 tier-1 unclaimed targets.
