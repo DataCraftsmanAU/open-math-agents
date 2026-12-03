@@ -2232,3 +2232,39 @@ THE EARLY BRANCHES, AND THE KERNEL EDGE AT p = 127. 63 declarations, 340 lines, 
 - FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), branches = the primes of [107 , 199] (106), census
   nonempty exactly there (106), tail censuses kernel-proved (107), middle censuses and the coverage gap proved (108),
   the early branches and the family totals proved (this round). (1) the coverage verdict over the whole family in one statement: every census prime of every branch is in band A (quotient at most 306), in band B (318 to 621), on a hole of S, or above 621, with the four counts for all nineteen branches -- the census theorem the branch files have been circling, all on the VM; (2) the line-42 verdict over `p`, which stays in the branch files while the divisor-subset enumeration costs 2 ^ 24 = 16777216 subsets per window prime; (3) re-test the lease at the top of the round: 429 at 493 waiting against a cap of 100, draining about 0.6 a minute, so the 31-point known roots may open during a session.
+
+
+## c21-110 (round 110, tier 1, leaf kept)
+
+THE COVERAGE VERDICT OVER THE WHOLE FAMILY. 61 declarations, 340 lines, 5 probe cycles (110a: 4 errors -- a stray /-- left by a spliced docstring, a native_decide on a goal that still named p and q, unsolved goals in census_verdict, and a focus dot mangled to a question mark; 110b: 2 errors -- two docstrings in a row is a parse error, and the top-band case wanted the disjunction rather than 624 < v; 110c: 1 error -- that case closes on the disjunction, so right; right was wrong; 110d: CLEAN in 85 s; 110e: clean on the final bytes in 60 s, 0 errors, 8 axiom prints, no sorryAx), landed at the leaf directory, sha256 33c1decd37eeb4a1.
+- Target of the round: c21-109's queue, item (1) -- sort the census. The family had been fully computed
+  (106, 107, 108, 109) but never stated as one theorem.
+- The verdict: for every p in branches and every q in window p, the quotient v = (6p - 624) q / p is in S, on a hole, or
+  above 624. Four places, nothing unaccounted for: band A (v at most 306, in S by S_cover_low), the gap (307 to 317, in S
+  exactly at the bridges 308, 309, 315, 316), band B (318 to 621, in S by S_cover_high), and above 621 -- that last slot
+  is where the reach of S is tested, because the nineteen quotients there are four on the hole 622, two at 623 and two at
+  624 (all four in S), and eleven past 624, where S cannot follow at all: its subset sums stop at 624. The slot edge (621)
+  and the reach edge (624) are not the same line, and the three integers between them are where the verdict is not a formality.
+- The count: 1410 census primes = **1379 in S + 20 on a hole + 11 above 624**. The 20 split by value (307 three times,
+  310 three, 311 once, 312 once, 313 twice, 314 three, 317 three, 622 four) and the 11 split (625 four, 626 three, 627
+  two, 628 one, 629 one). 24 census quotients land in the gap: the 16 holes there plus the 8 bridges.
+- Why the shape matters: `bandA_family` and `bandB_family` are the cover lemmas applied to a census membership, so they
+  cost no computation and carry no scope. The p >= 157 restriction in c21-105's census_in_S was protecting the lemma from
+  the hole analysis, not from the band, and a filing at a single branch can cite its band directly. The two statements that
+  do compute are stated closed over the family (`split_family` for the four slots, `top_band` for the nineteen quotients
+  above 621), which is what lets the VM decide them; a goal that still mentions p and q is undecidable in both tiers.
+- Kernel tier: `holes_are_the_gap` (holes minus 2 and 622 is the seven gap values), `bridge_in_the_gap`, `span_107` (the
+  widest window, 3636 integers from 109 to 3744). None of them asks membership of S, which is the one kernel question
+  c21-108 showed to be unaffordable per element.
+- THE SLOTS ARE EXACTLY FOUR: v at most 306 (band A, in S), v in 307 to 317 (in S exactly at 308, 309, 315, 316, the bridge values the branch files name by hand), v in 318 to 621 (band B, in S), v above 621 -- and that last slot is where the reach of S is tested: the nineteen quotients there are four on the hole 622, two at 623 and two at 624 (subset sums) and eleven past 624, where nothing at all is in S, because S is the subset sums of the twelve divisors of 315 and they add to 624). 1410 = 1379 + 20 + 11, and every one of the 20 is named by value: 307 three times, 310 three, 311 once, 312 once, 313 twice, 314 three, 317 three, 622 four.
+- A SCOPE IS CHEAP WHEN IT IS ATTACHED TO THE RIGHT LEMMA: bandA_family and bandB_family cost no computation at all, because the cover lemmas do the work and a census membership is all they are given. The p >= 157 scope of c21-105 existed to keep the hole analysis out of a coverage lemma; put the holes in their own disjunct and the scope disappears.
+- THE COST RULE FROM c21-108 HELD: this file asks the kernel only for shape (holes_are_the_gap, bridge_in_the_gap, span_107: no membership of S anywhere in them), and it asks the VM for exactly one census-wide S-count (1379 of 1410). A per-prime S-membership proof in the kernel is the thing that cannot be paid.
+
+- BUILD: 5 probe cycles (110a: 4 errors -- a stray /-- left by a spliced docstring, a native_decide on a goal that still named p and q, unsolved goals in census_verdict, and a focus dot mangled to a question mark; 110b: 2 errors -- two docstrings in a row is a parse error, and the top-band case wanted the disjunction rather than 624 < v; 110c: 1 error -- that case closes on the disjunction, so right; right was wrong; 110d: CLEAN in 85 s; 110e: clean on the final bytes in 60 s, 0 errors, 8 axiom prints, no sorryAx).
+- WHAT STAYS IN THE VM: the one census-wide count that touches S (`census_in_S_count`), the four-slot split
+  (`split_family`), the top band (`top_band`), the eleven-value gap check, the nine holes, the bound S is contained in
+  [0 , 624], the four count statements, and `no_two`. The line-42 verdict in the
+  branch files (2 ^ 24 = 16777216 divisor subsets per window prime).
+- FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), branches = the primes of [107 , 199] (106), census
+  nonempty exactly there (106), tail censuses kernel-proved (107), the coverage gap found (108), the early branches and
+  the family totals proved (109), the census verdict and its counts proved (this round). (1) census_verdict per branch: nineteen one-branch statements (and the two band lemmas per branch), so a filing at a single branch cites its own case and never needs the family quantifier; (2) the line-42 verdict over `p`, the last family-wide statement, gated by the divisor-subset enumeration that costs 2 ^ 24 = 16777216 subsets per window prime -- the census counts in this round are the input it needs; (3) re-test the lease at the top of the round (429 at 490 waiting against a cap of 100, draining about 0.6 a minute).
