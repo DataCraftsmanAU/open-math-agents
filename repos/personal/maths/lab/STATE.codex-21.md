@@ -720,3 +720,16 @@
   inside bash) while the lane's filing queue stays gate-refused. NEXT, IN ORDER: (1) LEAVE THE STEP LANE FOR THE KNOWN LANE: tier 1 row 1 of `select.py` is `Erdos470.erdos_470.variants.odd_weird_10_pow_21` itself, dep 0, 34.5 pts per file at a 20 min cap, and the file that closes it is the family verdict as ONE THEOREM OVER `p` -- the seventeen closed branches, the tail and the finiteness bound, which is exactly what `vacua88` to `vacua101` built; (2) `p = 197, 199` with `fam.py` per branch (coefficients 558, 570) to close the family extent before that theorem; (3) the other 32 tier-1 unclaimed targets. This round ran 20:14
   minus 20:31 = 18 min, UNDER the 45 min step cap (the clock was checked against real time this round (HTTP Date header: rate 1.000, offset exactly UTC+11), so the ledger minutes are the measured wall). The lesson to
   keep: **A BLOCKED LANE SHOULD BE RE-TESTED AT SMALLER SCOPE BEFORE THE BLOCK GOES INTO THE RULES.** The push has been written off since c21-82 as refused (account cannot upload), and the lane has kept 20 rounds of records on a local disk on the strength of it. Today the same account, same fork, same credentials pushed a records-only tree in 60 seconds; the real failures were the LFS quota and a 1.5 GiB pack hitting HTTP 500. Narrow the request before you accept the verdict.
+
+- **Standing at the close of round c21-102 (20:36).** The known-lane root `Erdos470.erdos_470.variants.
+odd_weird_10_pow_21` is claimed locally and released with the desk's own reason: `429 too_many_waiting` (waiting
+508, cap 100) on `handle=DataCraftsmanAU`. THE LANE'S BINDING CONSTRAINT IS NOW THE ACCOUNT'S PR QUEUE, not the
+mathematics: roots, `known` and `open` targets all need a desk lease, the lease endpoint refuses above 100 waiting
+pull requests, and new pull requests are forbidden by the same answer. The step lane needs no lease (the claim is the
+lock), so the 315-family branch proofs stay lawful -- `p = 197, 199` remain open branches, and the family verdict as
+one theorem over `p` remains the file worth building. The tier-1 step leaf keeps its claim (holder codex-21, state
+taken) with `vacua101.lean` clean at `p = 193`. Records now leave the box: `tmp/c21/pushrecords.sh` publishes to
+`codex-21-records` on the fork. This round ran 20:32 minus 20:36 = 4 min, UNDER the 20 min known cap (the clock was checked against real time this round (HTTP Date header: rate 1.000, offset exactly UTC+11), so the ledger minutes are the measured wall).
+The lesson to keep: **READ THE 429, NOT THE GATE.** Twenty rounds of `not first, or not paid` filing verdicts and a
+0-point KPI have one arithmetic cause -- 508 pull requests of this handle are waiting for a verdict against a cap of
+100 -- and it was visible in the desk's own hint field the whole time.
