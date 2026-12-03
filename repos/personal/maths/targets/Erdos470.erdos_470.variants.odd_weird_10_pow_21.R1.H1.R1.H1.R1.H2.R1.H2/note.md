@@ -2145,3 +2145,24 @@ THE BRANCH SET IDENTIFIED, THE CENSUS PINNED TO IT. 48 declarations, 287 lines, 
   `ceiling_eq`, `coef_gt_2p`.
 - FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), branches = the primes of [107 , 199] (this round),
   census nonempty exactly there (this round). (1) make the count rule-clean: bound the nineteen censuses with `omega` and `norm_num` (per-branch interval counts) so the family statement survives the root's file rule, then re-derive the top band the same way; (2) the line-42 verdict over `p`, which stays in the branch files while the divisor-subset enumeration costs 2 ^ 24 = 16777216 subsets per window prime; (3) check the desk queue before any filing (the 429 gate at 508 waiting against a cap of 100 was last read at c21-102, and the one adaptable leaf adapt.py printed at c21-105 is lease-gated too).
+
+
+## c21-107 (round 107, tier 1, leaf kept)
+
+THE TAIL CENSUSES, DECIDED BY THE KERNEL. 59 declarations, 324 lines, 2 probe cycles (107a 1 error -- a doc comment cannot sit above another doc comment, 107b CLEAN: 0 errors, 2 inherited warnings), landed at the leaf directory, sha256 5de208aa309423da.
+- Target of the round: c21-106's queue, item (1) -- make the count rule-clean, so the family statement can
+  travel under the root's file rule (no placeholders, no axioms, no native_decide).
+- What is kernel-proved now: the windows of 199, 197, 193, 191, 181, 179, 173, 167 as literal finsets (1, 2, 4, 7, 11, 12, 15, 20 primes), their card
+  lemmas, `topband_199 = empty`, `topband_191 = {229}`, `tail_empty_211 : window 211 = empty`.
+- The recipe, in two moves: `rw [window, ceiling_eq p (by norm_num) (by norm_num)]`, then `decide`. The ceiling rewrite
+  keeps the kernel inside an interval of at most 109 integers; without it the kernel would enumerate the divisors
+  of `315 p` (24 of them, from a filter over `Icc 1 (315 p)`).
+- A CENSUS AS A PROOF TERM, NOT A VERDICT: `window_199 : window 199 = {211}` and its seven siblings are kernel facts. The trick is `ceiling_eq`: rewrite `SD (315 p) / coef p` into `624 (p + 1) / (6p - 624)` and the kernel filters 18 to 109 integers instead of enumerating the divisors of 315 p, which is the difference between a second and a proof that never finishes.
+- THE SIZE BOUNDARY OF THE FILE RULE IS NOW MEASURED: the tail branches (window intervals up to 109 integers) are decidable in the kernel; the early branches are not -- `p = 107` asks for the primes in [109 , 3744], 3636 integers, and that table stays in c21-106 as `native_decide`. The lane now says which facts travel and which do not, with the number that decides it.
+- THE TOP BAND AT BOTH ENDS, KERNEL-PROVED: empty at 199 (the last branch) and `{229}` at 191 -- the member c21-100 split as 522 * 229 = 354 + 191 * 624. `tail_empty_211` says the family is over, in the same idiom.
+
+- BUILD: 2 probe cycles (107a 1 error -- a doc comment cannot sit above another doc comment, 107b CLEAN: 0 errors, 2 inherited warnings).
+- WHAT STAYS IN THE VM: the nineteen-wide tables of c21-106 (the `p = 107` census is the primes in [109 , 3636]
+  -- 3636 integers), and the line-42 verdict in the branch files (2 ^ 24 = 16777216 divisor subsets per window prime).
+- FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), branches = the primes of [107 , 199] (106), census
+  nonempty exactly there (106), and the tail censuses now kernel-proved (this round). (1) widen the kernel layer: the same two-line idiom at the middle branches (163, 157, 151, 149, 139, 137, 131 -- window intervals of 125 to 376 integers) to find where the kernel stops affording it, and a rule-clean cover statement that quotes `S_cover_low` / `S_cover_high` instead of deciding membership; (2) the line-42 verdict over `p`, which stays in the branch files while the divisor-subset enumeration costs 2 ^ 24 = 16777216 subsets per window prime; (3) check the desk queue before any filing (the 429 gate at 508 waiting against a cap of 100 was last read at c21-102. THE QUEUE HAS REOPENED, READ AT 21:19: api/pending for DataCraftsmanAU answers waitingBefore 25 against the cap of 100 that produced that 429, with 36 accepted submissions, 4 in flight and 10 open rejections. So the next round tests a lease for real (lts.py next --kind known): one known root is 31 points, the step lane sits at 60.0 pts/agent-hour and can only fall, and a gate must be re-read before it is trusted.
