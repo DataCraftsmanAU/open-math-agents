@@ -2268,3 +2268,31 @@ THE COVERAGE VERDICT OVER THE WHOLE FAMILY. 61 declarations, 340 lines, 5 probe 
 - FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), branches = the primes of [107 , 199] (106), census
   nonempty exactly there (106), tail censuses kernel-proved (107), the coverage gap found (108), the early branches and
   the family totals proved (109), the census verdict and its counts proved (this round). (1) census_verdict per branch: nineteen one-branch statements (and the two band lemmas per branch), so a filing at a single branch cites its own case and never needs the family quantifier; (2) the line-42 verdict over `p`, the last family-wide statement, gated by the divisor-subset enumeration that costs 2 ^ 24 = 16777216 subsets per window prime -- the census counts in this round are the input it needs; (3) re-test the lease at the top of the round (429 at 490 waiting against a cap of 100, draining about 0.6 a minute).
+
+
+## c21-111 (round 111, tier 1, leaf kept)
+
+THE VERDICT AND THE CENSUS TABLE, BRANCH BY BRANCH. 240 declarations, 660 lines, 2 probe cycles, each clean on the first try of its design (111a: the nineteen branch verdicts with the four census counts per branch, 10 axiom prints in 90 s; 111b: the branch arithmetic added -- floors, tops, the holes each branch meets, the past-624 values -- 14 axiom prints, 0 errors, no sorryAx, 112 s), landed at the leaf directory, sha256 96c233e32fd1950c.
+- Target of the round: c21-110's queue, item (1) -- a filing is made at one branch, so the family verdict had to
+  come back down to the branches.
+- The branch layer: for each of the nineteen primes p in branches, `verdict_p` (every q in window p has its quotient
+  v = (6p - 624) q / p in S, in holes, or above 624) and four counts of that branch's census: `wincard_p`, `inS_p`,
+  `onhole_p`, `past624_p`.
+- The table (card = in S + on a hole + past 624): 107: 494 = 484 + 6 + 4; 109: 311 = 305 + 3 + 3; 113: 184 = 180 + 4 + 0; 127: 75 = 73 + 1 + 1; 131: 64 = 61 + 3 + 0; 137: 51 = 49 + 1 + 1; 139: 46 = 46 + 0 + 0; 149: 33 = 32 + 1 + 0; 151: 31 = 30 + 1 + 0; 157: 26 = 26 + 0 + 0; 163: 23 = 23 + 0 + 0; 167: 20 = 19 + 0 + 1; 173: 15 = 15 + 0 + 0; 179: 12 = 12 + 0 + 0; 181: 11 = 11 + 0 + 0; 191: 7 = 6 + 0 + 1; 193: 4 = 4 + 0 + 0; 197: 2 = 2 + 0 + 0; 199: 1 = 1 + 0 + 0. Columns sum to the family count 1410 = 1379 + 20 + 11.
+- What the table made sayable: `holes_are_early` -- the eight branches at or below 151 hold all 20 hole hits, and from
+  p = 157 the census meets no hole (floor 330, and 622 is the only hole above 330, unreachable by the late windows);
+  `past624_from` -- the only branches with a quotient past 624 are 107, 109, 127, 137, 167, 191 (11 quotients, 625 to 629).
+  Each branch names its own arithmetic (floorb_p, floorhit_p, ceilingv_p, holevals_p, pastvals_p): the floors rise with p (18 at 107 up to 604 at 199), and the holes each branch meets are named by value.
+- Cost discipline: the verdicts are derivations (census_verdict at a branch), so the file pays for the counts and not for
+  the sorting. The kernel is asked for shape only, exactly as in c21-110 (holes_are_the_gap, bridge_in_the_gap, span_107).
+- THE VERDICTS ARE FREE AND THE TABLE IS NOT: verdict_p is census_verdict applied to a branch, so nineteen verdicts cost one native_decide each (the membership of branches) and no census computation at all. The expensive half of the file is the counts, which is where a per-branch census has to touch S elementwise.
+- THE HOLES CONCENTRATE WHERE THE CENSUS IS BIG: of the 20 hole hits, 6 are at 107 and 3 at 109, and every one of them sits at a branch p <= 151. The reason is arithmetic, not luck -- from p = 157 the census quotients are at least 330 (c21-110 measured the floor), and the only hole above 330 is 622, which the late windows never reach. That is holes_are_early.
+- PAST 624 IS A SIX-BRANCH PHENOMENON: 107, 109, 127, 137, 167 and 191 put census quotients past the reach of S, 11 of them in all (625 to 629). A branch filing outside that list never needs the top-band case of the verdict, and past624_from is the closed statement that says so.
+- THE FLOOR LADDER IS THE REAL MEASUREMENT: the floor of the quotient at a branch is 18 at 107 and 604 at 199, and it rises at every step (floorb_p and floorhit_p, nineteen pairs). That ladder is why the hole story stops at 151, and it is the input the line-42 verdict needs: a branch whose floor is above a hole cannot meet that hole.
+
+- BUILD: 2 probe cycles, each clean on the first try of its design (111a: the nineteen branch verdicts with the four census counts per branch, 10 axiom prints in 90 s; 111b: the branch arithmetic added -- floors, tops, the holes each branch meets, the past-624 values -- 14 axiom prints, 0 errors, no sorryAx, 112 s).
+- WHAT STAYS IN THE VM: the 76 per-branch counts (19 window cards, 19 in-S counts, 19 hole counts, 19 past-624 counts), the
+  two new family facts, and everything c21-110 left there. The kernel carries the shape facts and the small branch censuses.
+- FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), branches (106), tail censuses kernel-proved (107), the
+  coverage gap found (108), the early branches and family totals (109), the family verdict and its counts (110), the verdict
+  and the table at every branch (this round). (1) the line-42 verdict over p, the last family-wide statement left: it needs the divisor-subset enumeration that costs 2 ^ 24 = 16777216 subsets per window prime, and the per-branch counts in this round are its input; (2) state the census as a partition per branch (the three columns disjoint and summing to the window card), which turns the table into one equation; (3) re-test the lease at the top of the round (429 at 490 waiting against a cap of 100, the verdict queue draining about 0.6 a minute).
