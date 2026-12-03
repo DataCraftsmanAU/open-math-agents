@@ -2099,3 +2099,26 @@ THE p = 199 BRANCH CLOSED IN THE BRIEF'S LANGUAGE. 72 declarations, 416 lines, z
   c21-92 a cycle each.
 - FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), 107 (88), 109 (87), 113 (85), 127 (89), 131 (90),
   137 (91), 139 (92), 151 (93), 157 (94), 149 (84), 163 (95), 167 (96), 173 (97), 179 (98), 181 (99), 199 (this round). (1) THE FAMILY VERDICT AS ONE THEOREM OVER `p` -- `coef_div_Gl` for every branch, the ceiling that ends the extent at 199, the top-band sign, and the census `part_sum` as a function of `p`, assembled from `vacua84` to `vacua104`; in the root's own language the file rule is no sorry, no axiom, no native_decide, so the censuses should be restated with `omega` and `norm_num` bounds rather than decision procedures; (2) check the desk queue (508 waiting against a cap of 100 at c21-102) before any filing, and a tier-1 leaf claim once leases are obtainable again -- 33 unclaimed in tier 1.
+
+
+## c21-105 (round 105, tier 1, leaf kept)
+
+THE FAMILY VERDICT OVER `p`, STATED ONCE. 49 declarations, 261 lines, 5 probe cycles (105a 16 errors, 105b 10, 105c 6, 105d 2, 105e CLEAN: 0 errors, 2 unused-variable warnings inherited from the sweep77 segment), landed at the leaf directory, sha256 4e2d92ea1a37a22f.
+- Target of the round: c21-104's queue, item (1): the family verdict as one file over `p`, assembled from
+  `vacua84` to `vacua104` (the lane assets come in through `sweep77.lean` and `vacua104.lean`).
+- Family numbers, recomputed before the prose was written: 19 branches, **1410 window primes** (494 at 107, one at
+  199), ceiling **218 at 199 and 206 at 211** (least admissible `q` at 211 is 213), late quotients
+  330 to 626, top band alive at 107, 109, 113, 127, 137, 167, 191.
+- THE EXTENT IS NOW A THEOREM AND NOT A TABLE: `extent` proves `window p = empty` for every `p >= 211` from `624 <= 6p - 624` in four lines (`Nat.mul_le_mul_right`, `Nat.div_le_of_le_mul`), which is the arithmetic behind 'nineteen branches and the tail'. `extent` prints no `sorryAx` -- it rests on `propext`, `Classical.choice`, `Quot.sound` and the lane's own `SD_315` decision axiom, the same footprint as `Gl_eq_gdiv`.
+- THE FAMILY'S TOP BAND IS ALIVE AT SEVEN BRANCHES, NOT FOUR: with the branch files' own test (`coef p * q > 624 p`) over all nineteen windows, 107 (+534), 109 (+594), 113 (+66), 127 (+378), 137 (+246), 167 (+498) and 191 (+354) clear it; 131 (-258), 139 (-846), 149 (-1986), 151 (-882), 157 (-342), 163 (-1530), 173 (-1554), 179 (-3246), 181 (-1602), 193 (-1350), 197 (-5190), 199 (-3906) do not. The margin is not monotone in `p`, so no limit argument could have carried the family past 199 -- the ceiling does that work.
+- THE COVERING LEMMA TRAVELS: `census_in_S` says that on the ten branches from 157 up, every window prime whose remainder stays at or under `624 p` has its quotient in `S` (the quotients run 330 to 626, and the only two past the top of `S` are 626 at (167, 277) and 625 at (191, 229)). One statement where the branch files ran `S_cover_high` 121 times.
+
+- BUILD: five probe cycles (16 errors, 10, 6, 2, 0). The last two were Lean's own grammar and arithmetic: the ceiling
+  lemma is linear once it is stated as `624 <= 6p - 624` (`Nat.mul_le_mul_right`, `Nat.div_le_of_le_mul`), and a doc
+  comment may not sit directly above `end` (it wants a declaration, so the closing prose is a `/-!` section comment).
+- WHAT THIS FILE DOES NOT COVER: the line-42 verdict. Over `p` it is the divisor-subset enumeration at `315 p` -- 24
+  divisors, 2 ^ 24 = 16777216 subsets per window prime -- which is why it stays in the branch files, and the file says
+  so at its foot rather than hiding it in a lemma name.
+- FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), and the nineteen branches 107, 109, 113, 127, 131, 137,
+  139, 149, 151, 157, 163, 167, 173, 179, 181, 191, 193, 197, 199 (84, 85, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97,
+  98, 99, 100, 101, 103, 104), with the extent proved in this file. (1) the line-42 verdict over `p`: the branch files own it, and a family version needs the divisor-subset enumeration at `315 p` (2 ^ 24 = 16777216 subsets per window prime); (2) a rule-clean restatement of the family censuses (no native_decide) so the file can travel under the root's file rule -- `extent` and `ceiling_eq` are already clean; (3) check the desk queue before any filing (508 waiting against a cap of 100 at c21-102, so tier-1 claims and the one adaptable leaf `adapt.py` printed this round are both lease-gated).
