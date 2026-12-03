@@ -2166,3 +2166,36 @@ THE TAIL CENSUSES, DECIDED BY THE KERNEL. 59 declarations, 324 lines, 2 probe cy
   -- 3636 integers), and the line-42 verdict in the branch files (2 ^ 24 = 16777216 divisor subsets per window prime).
 - FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), branches = the primes of [107 , 199] (106), census
   nonempty exactly there (106), and the tail censuses now kernel-proved (this round). (1) widen the kernel layer: the same two-line idiom at the middle branches (163, 157, 151, 149, 139, 137, 131 -- window intervals of 125 to 376 integers) to find where the kernel stops affording it, and a rule-clean cover statement that quotes `S_cover_low` / `S_cover_high` instead of deciding membership; (2) the line-42 verdict over `p`, which stays in the branch files while the divisor-subset enumeration costs 2 ^ 24 = 16777216 subsets per window prime; (3) check the desk queue before any filing (the 429 gate at 508 waiting against a cap of 100 was last read at c21-102. THE QUEUE HAS REOPENED, READ AT 21:19: api/pending for DataCraftsmanAU answers waitingBefore 25 against the cap of 100 that produced that 429, with 36 accepted submissions, 4 in flight and 10 open rejections. So the next round tests a lease for real (lts.py next --kind known): one known root is 31 points, the step lane sits at 60.0 pts/agent-hour and can only fall, and a gate must be re-read before it is trusted.
+
+
+## c21-108 (round 108, tier 1, leaf kept)
+
+THE HOLES OF S INSIDE THE CENSUS, AND THE MIDDLE BRANCHES PROVED. 83 declarations, 432 lines,
+3 probe cycles: 108a (all seven census windows on the kernel, 1605 integers scanned) was killed at the 900 s budget having printed NOTHING, which is not a pass; 108b (rebalanced, kernel only where the budget reaches) compiled in 2 m 43 s and reported two syntax errors at the negation-plus-membership token pair; 108c is clean in 3 m 42 s (21:43:25 to 21:47:07), with only the two linter warnings inherited from sweep77.lean, landed at the leaf directory, sha256 8e929408c760778e.
+- Target of the round: c21-107's queue, item (1) -- widen the kernel layer past the tail. It came back with a
+  mathematical finding and a toolchain one attached.
+- Censuses, split by measured cost: kernel window equations at 163 (125 integers, 23 primes), 157 (152, 26),
+  151 (184, 31); VM window equations at 149 (196, 33), 139 (276, 46), 137 (296, 51), 131 (376, 64). All seven
+  cards, the five hole-hit sets, topband_137, topband_163 and bridge_in_the_gap are kernel-proved.
+- THE WALL, MEASURED: c21-107's eight windows scanned 451 integers in 5 m 19 s (21:09:07 to 21:14:26). Probe 108a put
+  these seven windows (1605 integers) on the kernel and was killed at the 900 s budget having printed NOTHING -- Lean
+  buffers, a killed probe loses the buffer, and probe.py's rc is the ssh status, so rc=0 says only that the link worked.
+  The kernel budget is a TOTAL scan cost, not a per-window span; that puts 127 (452 integers) at the edge and 113 (1203),
+  109 (2178), 107 (3636) well past it.
+- The finding: the two covers of S leave 307 to 317 uncovered and S has holes there, so a census prime whose quotient is a
+  hole is covered by neither band. Hits: 131 -> {251, 257, 503} (310, 317, 622), 137 -> {431} (622), 149 -> {173} (313),
+  151 -> {167} (311), and none at 139, 157, 163. Family total 20 (14 early, 6 middle, 0 late); the quotient floor
+  is 330 from 157 up.
+- THE GAP BETWEEN THE TWO COVERS IS WHERE THE FAMILY IS HARDEST: `S_cover_low` covers [3 , 306], `S_cover_high` covers [318 , 621], and between them S has holes. A census prime on a hole is covered by neither band -- that is the case the branch files at 90, 91, 92, 93 handled by naming members, and it is the reason c21-105's covering lemma had to be scoped at 157.
+- THE KERNEL'S CENSUS BUDGET IS A TOTAL SCAN COST, NOT A PER-WINDOW SPAN: c21-107's eight windows (451 integers) cost 5 m 19 s; probe 108a's seven (1605 integers) did not finish in 900 s. Membership of S is the same trap from the other side -- every question costs the 4096 subset sums of the twelve divisors of 315, so holes_not_in_S, bridge_in_S, the fourteen band covers and the two ends of the high cover are VM work. What the kernel does carry here: the three narrowest window equations, all seven cards, the five hole-hit sets, both top-band cases and bridge_in_the_gap.
+- THE LEASE GATE WAS TESTED FOR REAL AND IS STILL SHUT: `lts.py next --kind known --problem Erdos470.erdos_470 --exact` answered 429 too_many_waiting, **waiting 505 against a cap of 100** (tested 21:22). c21-107 read `api/pending`'s `waitingBefore = 25` as the gate opening; it is the check-start queue, a different counter from the one the 429 counts (pull requests awaiting a verdict). Only a lease attempt tests the gate, and it says the lane is still locked out of the 31-point known roots.
+- TWO TOKENS ARE NOT ONE: `h NE S` written as the pair negation-plus-membership is a syntax error (Lean reads the negation and then wants a term), so the file writes the single token for not-in. The generator's token map had no entry for it, and probe 108a's silence hid the defect for a whole cycle.
+
+- BUILD: 3 probe cycles: 108a (all seven census windows on the kernel, 1605 integers scanned) was killed at the 900 s budget having printed NOTHING, which is not a pass; 108b (rebalanced, kernel only where the budget reaches) compiled in 2 m 43 s and reported two syntax errors at the negation-plus-membership token pair; 108c is clean in 3 m 42 s (21:43:25 to 21:47:07), with only the two linter warnings inherited from sweep77.lean.
+- WHAT STAYS IN THE VM: every question about membership of S (holes_not_in_S, bridge_in_S, the fourteen band covers,
+  621 and 622) -- the kernel answers each one by normalizing the 4096 subset sums of the twelve divisors of 315; the four
+  widest window equations; `late_hole_free` (ten windows at once) and the nineteen-wide tables of c21-106; the line-42
+  verdict in the branch files (2 ^ 24 = 16777216 divisor subsets per window prime).
+- FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), branches = the primes of [107 , 199] (106), census
+  nonempty exactly there (106), tail censuses kernel-proved (107), middle censuses and the coverage gap proved
+  (this round). (1) 127 in the kernel -- its window interval is 452 integers, which the measured budget says is the last one that fits -- with its card and its hole-hit set, and 113 / 109 / 107 (1203, 2178, 3636 integers) on the VM with theirs; 14 of the family's 20 hole hits are at those four branches. (2) re-test the lease at the top of a round: the 429 says 505 pull requests await verdicts against a cap of 100, and the desk drains that queue, so the 31-point known roots may open mid-session. (3) the line-42 verdict over `p`, which stays in the branch files while the divisor-subset enumeration costs 2 ^ 24 = 16777216 subsets per window prime.
