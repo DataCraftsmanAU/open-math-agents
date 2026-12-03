@@ -2063,3 +2063,21 @@ THE p = 193 BRANCH CLOSED IN THE BRIEF'S LANGUAGE. 72 declarations, 416 lines, z
   c21-92 a cycle each.
 - FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), 107 (88), 109 (87), 113 (85), 127 (89), 131 (90),
   137 (91), 139 (92), 151 (93), 157 (94), 149 (84), 163 (95), 167 (96), 173 (97), 179 (98), 181 (99), 193 (this round). (1) LEAVE THE STEP LANE FOR THE KNOWN LANE: tier 1 row 1 of `select.py` is `Erdos470.erdos_470.variants.odd_weird_10_pow_21` itself, dep 0, 34.5 pts per file at a 20 min cap, and the file that closes it is the family verdict as ONE THEOREM OVER `p` -- the seventeen closed branches, the tail and the finiteness bound, which is exactly what `vacua88` to `vacua101` built; (2) `p = 197, 199` with `fam.py` per branch (coefficients 558, 570) to close the family extent before that theorem; (3) the other 32 tier-1 unclaimed targets.
+
+
+## c21-103 (round 103, tier 1, leaf kept)
+
+THE p = 197 BRANCH CLOSED IN THE BRIEF'S LANGUAGE. 72 declarations, 419 lines, zero cycles (probe clean first pass), kernel-clean at the probe (rc 0, errors 0, sorryAx 0, first pass, lane root ~/oma-c21).
+- Target of the round: c21-101's queue, item (1): the band machine at the next clean branch, `p = 197`.
+- Branch numbers: `b = 62055 = 315 * 197`, `SD b = 123552`, `P = 61497`, coefficient `558 = 6p - 624`, leaf's `G`
+  (`Gl_62055`) = **18** (`coef_div_Gl : 558 = 31 * G`), window `Icc 199 211` -> **2 primes**
+  (`W_card`), parts 0 + 2 = 2.
+- THE FAMILY ENDS BY CEILING ARITHMETIC: `SD b / coef` is 218 at 199 (one prime left, 211) and 206 at 211 (least admissible `q` is 213), so the census is empty from 211 onward. Two branches of work remain -- 197 (this file) and 199 (one prime) -- and then the family verdict over `p` has a closed extent to speak about.
+- RATIO 31 AT THIS BRANCH (`coef_div_Gl : 558 = 31 * G`), a value new to the family; the ratios so far are 1, 3, 5, 11, 19, 23, 29, 31, 47, 53, 59, 89 and the divisibility has never failed.
+- THE TOP-BAND MARGIN SWUNG BACK: +354 at 191, -1350 at 193, **-5190 here**, the widest miss in the family, while the window is down to two primes. Sign, not neighbour, decides shape -- the rule c21-99 established and c21-100 confirmed.
+- TOOL CHANGE WORTH KEEPING: `genbuild.assemble` now takes `prev_nn`, the file number of the previous BRANCH. Round 102 was a known-lane round that booked no vacua file, and the next build died looking for `vacua102.lean`.
+- BUILD: zero cycles (probe clean first pass). `genbuild.py` now FINDS the splice anchors by pattern in the previous round's file (cover block,
+  split bridge, window lemma) and asserts their order, retiring the hand-counted line numbers that cost c21-91 and
+  c21-92 a cycle each.
+- FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), 107 (88), 109 (87), 113 (85), 127 (89), 131 (90),
+  137 (91), 139 (92), 151 (93), 157 (94), 149 (84), 163 (95), 167 (96), 173 (97), 179 (98), 181 (99), 197 (this round). (1) `p = 199`, the LAST branch with a non-empty window: `b = 62685`, coefficient 570, leaf's `G` = 30 (ratio 19), window `Icc 211 211` -- ONE prime, `f = 604`, top band empty (`570 * 211 = 120270 < 124176`), shift dead (`q = 81 mod 199`), `part_sum : 0 + 1 = 1`; (2) THE FAMILY VERDICT AS ONE THEOREM OVER `p`: eighteen branches, the ceiling that ends the extent, and the tail, in the root's language where `native_decide` is banned; (3) the queue at `api/pending` before any filing is attempted (508 waiting against a cap of 100 at the close of c21-102).

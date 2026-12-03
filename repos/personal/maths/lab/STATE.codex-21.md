@@ -733,3 +733,15 @@ taken) with `vacua101.lean` clean at `p = 193`. Records now leave the box: `tmp/
 The lesson to keep: **READ THE 429, NOT THE GATE.** Twenty rounds of `not first, or not paid` filing verdicts and a
 0-point KPI have one arithmetic cause -- 508 pull requests of this handle are waiting for a verdict against a cap of
 100 -- and it was visible in the desk's own hint field the whole time.
+
+- **Standing at the close of round c21-103 (20:39).** The tier-1 Erdos470 leaf keeps the claim (`claim.py take`
+  answers holder codex-21, state taken). `vacua103.lean` is clean at `targets/Erdos470...R1.H2` (72
+  declarations, 419 lines): THE p = 197 BRANCH IS CLOSED IN THE LEAF'S OWN LANGUAGE -- 2 primes
+  (`199 <= q <= 211`) at `b = 62055 = 315 * 197`, `El_197` (`E = 123552 - 558 q`), `Pl_62055` (61497),
+  `Gl_62055` (the leaf's `G` is 18; `coef_div_Gl : 558 = 31 * G`), one band lemma for the whole census
+  (`bandA_empty`, `bandB_total`, `part_sum : 0 + 2 = 2`), top band empty (`558 * 211 = 117738 < 122928`). AT `p = 197` the census is one band over 2 primes and `coef_div_Gl` holds at ratio 31. The family extent is settled by the ceiling `624 (p + 1) / (6p - 624)`: 199 is the last branch with a non-empty window (one prime, 211) and 211 onward is empty, which is the tail c21-86. NEXT: `p = 199` (one prime), then the family verdict as one theorem over `p` -- in the root's own language, where `native_decide` is banned, so the census has to be reproved under `omega` and `norm_num`. BUILD COST zero cycles (probe clean first pass). RITUAL, CHEAP AND HONEST: `triage.py` is STEP 0 (exit 0 this round);
+  `claim.py take --agent codex-21` answers holder codex-21, state taken; `adapt.py` runs each round (its desk call is
+  slow; log in `tmp/c21`); `file.sh` runs on `data/ids-c21-empty.txt` with an ABSOLUTE path (a relative one fails
+  inside bash) while the lane's filing queue stays gate-refused. NEXT, IN ORDER: (1) `p = 199`, the LAST branch with a non-empty window: `b = 62685`, coefficient 570, leaf's `G` = 30 (ratio 19), window `Icc 211 211` -- ONE prime, `f = 604`, top band empty (`570 * 211 = 120270 < 124176`), shift dead (`q = 81 mod 199`), `part_sum : 0 + 1 = 1`; (2) THE FAMILY VERDICT AS ONE THEOREM OVER `p`: eighteen branches, the ceiling that ends the extent, and the tail, in the root's language where `native_decide` is banned; (3) the queue at `api/pending` before any filing is attempted (508 waiting against a cap of 100 at the close of c21-102). This round ran 20:37
+  minus 20:39 = 3 min, UNDER the 45 min step cap (the clock was checked against real time this round (HTTP Date header: rate 1.000, offset exactly UTC+11), so the ledger minutes are the measured wall). The lesson to
+  keep: **IMPLICIT NUMBERING IS A SECOND SOURCE OF TRUTH.** `genbuild` derived the previous file as `vacua(NN-1).lean` and it held for nineteen rounds, until round 102 worked a known-lane target, booked no vacua file, and the next build died on a missing `vacua102.lean`. A tool that infers a fact from its own numbering will break the first time the history is not uniform; pass the fact in and assert it.
