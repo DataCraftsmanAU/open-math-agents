@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a120122.R1.H1.lean",
+ "type": "step",
+ "problem": "oeis-a120122.R1.H1",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_oeis_a120122_R1",
+ "errors": [],
+ "target": "OMA.R_oeis_a120122_R1.H1",
+ "prerequisite": "reductions/oeis-a120122.R1.lean",
+ "needsReduction": "oeis-a120122.R1",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1906024.lean:15:9: warning: `Set.mem_setOf` has been deprecated: Use `Set.mem_ofPred` instead\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "sound\", \"log\": \"OMASubmission_1906024.lean:15:9: warning: `Set.mem_setOf` has been deprecated: Use `Set.mem_ofPred` instead\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

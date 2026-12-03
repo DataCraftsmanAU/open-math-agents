@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a058347.lean",
+ "type": "proof",
+ "problem": "oeis-a058347",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a058347",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a058347.main",
+ "decl": "OMA.S_oeis_a058347.main",
+ "prerequisite": "statements/oeis-a058347.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1188011.lean:46:17: warning: This simp argument is unused:\n  Nat.succ_eq_add_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Nat.add_mul, Nat.mul_add, pow_add, pow_mul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1188011.lean:48:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_1188011.lean:61:40: warning: This simp argument is unused:\n  Nat.cast_add\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [F, q_succ, Nat.cast_succ, Nat.cast_one] at a b ⊢\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1188011.lean:61:53: warning: This simp argument is unused:\n  Nat.cast_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [F, q_succ, Nat.cast_succ, Nat.cast_add] at a b ⊢\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1188011.lean:72:4: error: unexpected token 'in'; expected 'private', 'scoped' or identifier\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "dSimpArgs false`\\nOMASubmission_1188011.lean:72:4: error: unexpected token 'in'; expected 'private', 'scoped' or identifier\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

@@ -1,0 +1,19 @@
+{
+ "file": "proofs/Dickson.generalized_twin_primes.R1.H1.lean",
+ "type": "step",
+ "problem": "Dickson.generalized_twin_primes.R1.H1",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Dickson_generalized_twin_primes_R1",
+ "errors": [],
+ "target": "OMA.R_Dickson_generalized_twin_primes_R1.H1",
+ "prerequisite": "reductions/Dickson.generalized_twin_primes.R1.lean",
+ "needsReduction": "Dickson.generalized_twin_primes.R1",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\nTry this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\nOMASubmission_1097797.lean:2164:2: warning: Unused tactic linter: `congr 1` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nTry this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\nOMASubmission_1097797.lean:4326:31: warning: Unused tactic linter: `push_cast` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nOMASubmission_1097797.lean:5214:4: warning: Unused tactic linter: `push_cast` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "ed tactic linter: `push_cast` does nothing\\n\\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

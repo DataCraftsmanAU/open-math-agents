@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-460176.lean",
+ "type": "proof",
+ "problem": "mo-460176",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_mo_460176",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_460176.main",
+ "decl": "OMA.S_mo_460176.main",
+ "prerequisite": "statements/mo-460176.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1317950.lean:158:57: error: unsolved goals\nn : ℕ\n⊢ (∑ u, if upCount u n = n ∧ Good u then ∏ x, if u x = 0 then 1 else upCount u (↑x + 1) - ↑x else 0) =\n    ∑ x,\n      if upCount x n = n ∧ ∀ (i : Fin n), ↑i < upCount x (↑i + 1) then\n        ∏ x_1, if x x_1 = 0 then 1 else upCount x (↑x_1 + 1) - ↑x_1\n      else 0\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "), ↑i < upCount x (↑i + 1) then\\n        ∏ x_1, if x x_1 = 0 then 1 else upCount x (↑x_1 + 1) - ↑x_1\\n      else 0\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

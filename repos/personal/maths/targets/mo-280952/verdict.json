@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-280952.lean",
+ "type": "proof",
+ "problem": "mo-280952",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_mo_280952",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_280952.main",
+ "decl": "OMA.S_mo_280952.main",
+ "prerequisite": "statements/mo-280952.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1321734.lean:55:36: error: Type mismatch\n  b i\nhas type\n  M\nbut is expected to have type\n  Finset ?m.66\nOMASubmission_1321734.lean:55:32: error: Application type mismatch: The argument\n  b\nhas type\n  N → M\nbut is expected to have type\n  ?m.66 → Prop\nin the application\n  @filter ?m.66 b\nOMASubmission_1321734.lean:98:19: error(lean.unknownIdentifier): Unknown identifier `S`\nOMASubmission_1321734.lean:98:9: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  HSub (Finset N → ℝ) ℝ ?m.206\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nOMASubmission_1321734.lean:131:10: error: linarith failed to find a contradiction\nN : Type u_1\nM : Type u_2\ninst✝³ : Fintype N\ninst✝² : DecidableEq N\ninst✝¹ : Fintype M\ninst✝ : DecidableEq M\nv : Finset N → ℝ\nhconv : IsConvexGame v\nb : N → M\nhb : Surjective b\ny : M → ℝ\nhy : y ∈ core (quotientGame v b)\nA✝ : Finset N\ni : N\nA : Finset N\nhiA : i ∉ A\nx : N → ℝ\nhx1 : ∀ (k : M), ∑ i with b i = k, x i = y k\nhx2 : ∀ (S : Finset N), Adm b A S → v S ≤ ∑ i ∈ S, x i\nj0 : N\nhj0A : j0 ∉ A\nhj0i : j0 ≠ i\nhbj0 : b j0 = b i\nhj0' : j0 ∉ insert i A\nhstep : ∀ j ∉ A, j ≠ i → j ∉ insert i A\nS S' : Finset N\nhS : Adm b (insert i A) S\nhiS : i ∈ S\nhjS : j0 ∉ S\nhS' : Adm b (insert i A) S'\nhiS' : i ∉ S'\nhjS' : j0 ∈ S'\nhU : Adm b A (S ∪ S')\nhI : Adm b A (S ∩ S')\nh1 : v (S ∪ S') ≤ ∑ i ∈ S ∪ S', x i\nh2 : v (S ∩ S') ≤ ∑ i ∈ S ∩ S', x i\nh3 : v S + v S' ≤ v (S ∪ S') + v (S ∩ S')\nh4 : ∑ x_1 ∈ S ∪ S', x x_1 + ∑ x_1 ∈ S ∩ S', x x_1 = ∑ x_1 ∈ S, x x_1 + ∑ x_1 ∈ S', x x_1\na✝ : ∑ j ∈ S', x j - v S' < sorry S\n⊢ False\nfailed\nOMASubmission_1321734.lean:138:22: error(lean.unknownIdentifier): Unknown identifier `j`\nOMASubmission_1321734.lean:138:49: error(lean.unknownIdentifier): Unknown identifier `j`\nOMASubmission_1321734.lean:138:14: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  HAdd (N → ℝ) ℝ ?m.539\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nOMASubmission_1321734.lean:195:24: warning: Variable name `hv0` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hv0\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": " this warning:\\n  [apply] _hv0\\n\\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

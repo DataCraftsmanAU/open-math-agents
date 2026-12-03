@@ -1,0 +1,19 @@
+{
+ "file": "proofs/Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R3.H2.R2.H2.lean",
+ "type": "step",
+ "problem": "Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R3.H2.R2.H2",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Erdos142_erdos_142_variants_lower_R3_H2_R3_H2_R2_H1_R3_H2_R2",
+ "errors": [],
+ "target": "OMA.R_Erdos142_erdos_142_variants_lower_R3_H2_R3_H2_R2_H1_R3_H2_R2.H2",
+ "prerequisite": "reductions/Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R3.H2.R2.lean",
+ "needsReduction": "Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R3.H2.R2",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMA_AUDIT_3d0010bc4e3042d3d60fb4dc6d3165de\nOMASubmission_1334040.lean:23:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "the imports to document the file.\\n\\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

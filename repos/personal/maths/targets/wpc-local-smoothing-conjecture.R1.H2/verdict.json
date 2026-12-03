@@ -1,0 +1,19 @@
+{
+ "file": "proofs/wpc-local-smoothing-conjecture.R1.H2.lean",
+ "type": "step",
+ "problem": "wpc-local-smoothing-conjecture.R1.H2",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_wpc_local_smoothing_conjecture_R1",
+ "errors": [],
+ "target": "OMA.R_wpc_local_smoothing_conjecture_R1.H2",
+ "prerequisite": "reductions/wpc-local-smoothing-conjecture.R1.lean",
+ "needsReduction": "wpc-local-smoothing-conjecture.R1",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1204119.lean:13:10: error(lean.unknownIdentifier): Unknown identifier `measurable`\nOMASubmission_1204119.lean:14:4: error: No goals to be solved\nOMASubmission_1204119.lean:21:10: error(lean.unknownIdentifier): Unknown identifier `measurable`\nOMASubmission_1204119.lean:22:4: error: No goals to be solved\nOMASubmission_1204119.lean:28:10: error(lean.unknownIdentifier): Unknown identifier `measurable`\nOMASubmission_1204119.lean:29:4: error: No goals to be solved\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "unknownIdentifier): Unknown identifier `measurable`\\nOMASubmission_1204119.lean:29:4: error: No goals to be solved\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

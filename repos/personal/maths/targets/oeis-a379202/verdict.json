@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a379202.lean",
+ "type": "proof",
+ "problem": "oeis-a379202",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a379202",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a379202.main",
+ "decl": "OMA.S_oeis_a379202.main",
+ "prerequisite": "statements/oeis-a379202.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1159021.lean:50:8: error: fail to show termination for\n  OMA.solution\nwith errors\nfailed to infer structural recursion:\nno parameters suitable for structural recursion\n\nwell-founded recursion cannot be used, `OMA.solution` does not take any (non-fixed) arguments\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "uctural recursion\\n\\nwell-founded recursion cannot be used, `OMA.solution` does not take any (non-fixed) arguments\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

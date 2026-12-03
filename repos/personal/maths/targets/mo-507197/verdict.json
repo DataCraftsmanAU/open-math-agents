@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-507197.lean",
+ "type": "proof",
+ "problem": "mo-507197",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_mo_507197",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_507197.main",
+ "decl": "OMA.S_mo_507197.main",
+ "prerequisite": "statements/mo-507197.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1308528.lean:24:5: error: Function expected at\n  of\nbut this term has type\n  ?m.1\n\nNote: Expected a function because this term is being applied to the argument\n  (fun i j => B i j ^ 2)\n\nHint: The identifier `of` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.\nOMASubmission_1308528.lean:36:40: error: Function expected at\n  of\nbut this term has type\n  x✝\n\nNote: Expected a function because this term is being applied to the argument\n  (fun i k => (b k.1).1 i * (b k.2).1 i)\nOMASubmission_1308528.lean:37:40: error: Function expected at\n  of\nbut this term has type\n  x✝\n\nNote: Expected a function because this term is being applied to the argument\n  (fun k j => x k.1 j * x k.2 j)\nOMASubmission_1308528.lean:38:14: error: Function expected at\n  of\nbut this term has type\n  x✝\n\nNote: Expected a function because this term is being applied to the argument\n  (fun i j => B i j ^ 2)\nOMASubmission_1308528.lean:40:15: warning: This simp argument is unused:\n  Matrix.of_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [mul_apply, L, R]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1308528.lean:40:31: warning: This simp argument is unused:\n  mul_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Matrix.of_apply, L, R]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1308528.lean:66:38: error: Application type mismatch: The argument\n  v ≠ 0\nhas type\n  Prop\nbut is expected to have type\n  ?m.84 v → Prop\nin the application\n  @filter (?m.84 v) (v ≠ 0)\nOMASubmission_1308528.lean:97:26: error(lean.unknownIdentifier): Unknown identifier `circulant_apply`\nOMASubmission_1308528.lean:103:13: error(lean.unknownIdentifier): Unknown identifier `circulant_apply`\nOMASubmission_1308528.lean:105:13: error(lean.unknownIdentifier): Unknown identifier `circulant_apply`\nOMASubmission_1308528.lean:161:4: error(lean.unknownIdentifier): Unknown identifier `B.rank`\nOMASubmission_1308528.lean:194:6: error: Tactic `split_ifs` failed: no if-then-else conditions to split\n\nq : ℕ\ninst✝ : NeZero q\nhq : 3 ≤ q\nred : ZMod (q * q) →+* ZMod q := ZMod.castHom ⋯ (ZMod q)\nv : ZMod (q * q) → ℝ := fun i => if red i = 0 then -1 else 1\ni j : ZMod (q * q)\n⊢ ((fun i => if red i = 0 then -1 else 1) ^ 2) (i - j) = 1\nOMASubmission_1308528.lean:210:10: error(lean.unknownIdentifier): Unknown identifier `card_pos.mpr`\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": ") (i - j) = 1\\nOMASubmission_1308528.lean:210:10: error(lean.unknownIdentifier): Unknown identifier `card_pos.mpr`\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

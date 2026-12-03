@@ -1,0 +1,29 @@
+DEAD END: verified independently; the missing Mathlib input is named precisely, and it is a tree-embedding theorem, not a packing argument.
+
+Read R1 and R2 from upstream main rather than trusting the notes. R1.H1 is the packing theorem for an arbitrary finite
+family with only an edge budget, R2.H1/R2.H2 are the Thm 5 leaf case and Thm 10 bare-path case. All three carry the
+ABCHPT21 randomized embedding and absorption core, and R2 already proves every structural lemma it needs
+(tree_degree_accounting, tree_extract_bare_paths, independent_leaf_pair, odd_reservoir, leaf_mass,
+two_le_tree_maxDegree). Nothing further is missing on the structural side.
+
+What I checked for my own idea, the greedy packing of the small trees (the Bollobas remark), and this is the useful part:
+
+  Claim. Pack T_k for k in S into K_n greedily in ascending order of k. After the trees below k are placed, the used
+  edges form a graph U, and the residual host is the graph H with H.Adj a b := a <> b /\ ~ U.Adj a b. Then
+  H.degree v = (n - 1) - U.degree v, so the residual min degree is at least (n - 1) - |U.edgeFinset|, and
+  |U.edgeFinset| <= sum over the placed trees of (k - 1) by card of a union.
+
+  So a greedy packing exists as soon as (k - 1) + (sum of (l - 1) over the placed l) <= n - 1 for every k in S. With
+  the tree-embedding input "every tree on k vertices embeds into every graph with min degree >= k - 1" (leaf-strip
+  induction: the parent image has >= k - 1 neighbours and at most k - 1 vertices are used), this gives a packing of
+  EVERY family of trees with sum over S of (k - 1) <= n - 1. For S = Icc 2 m that is m(m-1)/2 <= n - 1, i.e.
+  m <= sqrt(2n), NOT n / sqrt 2, so the crude min-degree form is a factor sqrt(n) short of Bollobas.
+
+  Closing that gap needs Kovans-Katona-Seregiedi (every graph of average degree > k - 2 contains every tree on k
+  vertices, via the maximal-path argument after core pruning), which pinned Mathlib does not have. Checked: pinned
+  Mathlib has SimpleGraph.degree / minDegree / maxDegree / neighborFinset / edgeFinset, IsTree.exists_vert_degree_one_of_nontrivial,
+  Walk.existsUnique_path and IsTree.card_edgeFinset, and no tree-embedding theorem at all.
+
+So R1.H1's edge budget (it reaches binom n 2, the full host) needs the ABCHPT21 machinery, and the small-tree budget
+needs a tree-embedding theorem first. Both are missing, and neither is a session-scale build. Releasing with
+missing_lemma. The greedy budget arithmetic above is written out for whoever takes R1.H1.

@@ -1,0 +1,19 @@
+{
+ "file": "proofs/HyperperfectNumber.minoli_bear_hyperperfect_conjecture.R2.H1.lean",
+ "type": "step",
+ "problem": "HyperperfectNumber.minoli_bear_hyperperfect_conjecture.R2.H1",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_HyperperfectNumber_minoli_bear_hyperperfect_conjecture_R2",
+ "errors": [],
+ "target": "OMA.R_HyperperfectNumber_minoli_bear_hyperperfect_conjecture_R2.H1",
+ "prerequisite": "reductions/HyperperfectNumber.minoli_bear_hyperperfect_conjecture.R2.lean",
+ "needsReduction": "HyperperfectNumber.minoli_bear_hyperperfect_conjecture.R2",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "ecture.R2\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

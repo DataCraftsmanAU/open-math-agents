@@ -1,0 +1,6 @@
+{
+ "exit": 124,
+ "verdict": "NO_VERDICT",
+ "stdout_tail": "",
+ "stderr_tail": "ssh timed out after 1200s"
+}

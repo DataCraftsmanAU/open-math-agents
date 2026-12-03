@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-440654.lean",
+ "type": "proof",
+ "problem": "mo-440654",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_mo_440654",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_440654.main",
+ "decl": "OMA.S_mo_440654.main",
+ "prerequisite": "statements/mo-440654.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1326041.lean:11:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  0\nin the target expression\n  ↑(‖P 0 - x‖ ^ 2) ≤ ↑(‖x - x‖ ^ 2)\n\ncase inl\nH : Type u_1\ninst✝² : NormedAddCommGroup H\ninst✝¹ : InnerProductSpace ℝ H\ninst✝ : CompleteSpace H\nf : H → EReal\nx : H\nP : ℝ → H\nhprox : S_mo_440654.IsProximalFamily f x P\nt : ℝ\nht : 0 ≤ t\nhne_bot : ∀ (y : H), f y ≠ ⊥\nright✝ : ∀ (x y : H) (a b : ℝ), 0 ≤ a → 0 ≤ b → a + b = 1 → f (a • x + b • y) ≤ ↑a * f x + ↑b * f y\nz : H\nhz_top : f z ≠ ⊤\nhs : 0 ≤ 0\nhst : 0 ≤ t\nh0 : ↑(‖P 0 - x‖ ^ 2) ≤ ↑(‖x - x‖ ^ 2)\n⊢ (fun t => ‖P t - x‖ ^ 2) 0 ≤ (fun t => ‖P t - x‖ ^ 2) t\nOMASubmission_1326041.lean:9:72: warning: This simp argument is unused:\n  sub_self\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [OMA.S_mo_440654.objective, coe_zero, zero_mul, add_zero, norm_zero, ne_eq, OfNat.ofNat_ne_zero,\n    not_false_eq_true, zero_pow] at h0\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1326041.lean:10:6: warning: This simp argument is unused:\n  norm_zero\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [OMA.S_mo_440654.objective, coe_zero, zero_mul, add_zero, sub_self, ne_eq, OfNat.ofNat_ne_zero,\n    not_false_eq_true, zero_pow] at h0\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1326041.lean:10:17: warning: This simp argument is unused:\n  ne_eq\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [OMA.S_mo_440654.objective, coe_zero, zero_mul, add_zero, sub_self, norm_zero, OfNat.ofNat_ne_zero,\n    not_false_eq_true, zero_pow] at h0\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1326041.lean:10:24: warning: This simp argument is unused:\n  OfNat.ofNat_ne_zero\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [OMA.S_mo_440654.objective, coe_zero, zero_mul, add_zero, sub_self, norm_zero, ne_eq,\n    not_false_eq_true, zero_pow] at h0\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1326041.lean:10:45: warning: This simp argument is unused:\n  not_false_eq_true\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [OMA.S_mo_440654.objective, coe_zero, zero_mul, add_zero, sub_self, norm_zero, ne_eq,\n    OfNat.ofNat_ne_zero, zero_pow] at h0\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1326041.lean:10:64: warning: This simp argument is unused:\n  zero_pow\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [OMA.S_mo_440654.objective, coe_zero, zero_mul, add_zero, sub_self, norm_zero, ne_eq,\n    OfNat.ofNat_ne_zero, not_false_eq_true] at h0\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "_zero, not_false_eq_true] at h0\\n\\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

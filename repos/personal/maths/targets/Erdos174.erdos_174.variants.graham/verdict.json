@@ -1,0 +1,18 @@
+{
+ "file": "proofs/Erdos174.erdos_174.variants.graham.lean",
+ "type": "proof",
+ "problem": "Erdos174.erdos_174.variants.graham",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "FormalConjectures.ErdosProblems.«174»",
+ "errors": [],
+ "target": "type_of% @Erdos174.erdos_174.variants.graham",
+ "decl": "Erdos174.erdos_174.variants.graham",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1130100.lean:585:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "or proofs because of proof irrelevance.\\n\\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

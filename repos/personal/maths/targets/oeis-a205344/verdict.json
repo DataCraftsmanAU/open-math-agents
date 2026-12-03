@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a205344.lean",
+ "type": "proof",
+ "problem": "oeis-a205344",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a205344",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a205344.main",
+ "decl": "OMA.S_oeis_a205344.main",
+ "prerequisite": "statements/oeis-a205344.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1133509.lean:99:18: error: `fibre` has already been declared\nOMASubmission_1133509.lean:102:18: error: `F` has already been declared\nOMASubmission_1133509.lean:165:2: error: 'change' tactic failed, pattern\n  ↑(#({p ∈ b | p.1 ≠ 0 ∧ p.1 ≠ p.2 ∧ p.2 ≠ h})) = ?m.619\nis not definitionally equal to target\n  ↑(F n h) = (↑(F n h) - 3 * ↑(n + 1 - (h - n)) + if h ≤ n then 3 else 0) - if h = 0 then 1 else 0\nOMASubmission_1133509.lean:175:8: error: `low` has already been declared\nOMASubmission_1133509.lean:181:8: error: `middle` has already been declared\nOMASubmission_1133509.lean:187:8: error: `high` has already been declared\nOMASubmission_1133509.lean:202:25: error: Failed to rewrite using equation theorems for `fibre`\nOMASubmission_1133509.lean:318:33: error: Function expected at\n  low n (k + 1) ?m.338\nbut this term has type\n  ↑(F n (k + 1)) = (↑n + 1) ^ 2 + ↑(k + 1) * (↑n + 1) - ↑(k + 1) * (↑(k + 1) + 1) / 2\n\nNote: Expected a function because this term is being applied to the argument\n  hkn\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "k + 1) * (↑(k + 1) + 1) / 2\\n\\nNote: Expected a function because this term is being applied to the argument\\n  hkn\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

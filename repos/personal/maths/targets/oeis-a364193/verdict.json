@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a364193.lean",
+ "type": "proof",
+ "problem": "oeis-a364193",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a364193",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a364193.main",
+ "decl": "OMA.S_oeis_a364193.main",
+ "prerequisite": "statements/oeis-a364193.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1285795.lean:220:0: warning: automatically included section variable(s) unused in theorem `QDist.sum_exp`:\n  hs\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit hs in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nOMASubmission_1285795.lean:515:45: warning: this constant has no effect on the linear combination; it can be dropped from the term\nOMASubmission_1285795.lean:1373:24: warning: Variable name `hs` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hs\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nOMASubmission_1285795.lean:2313:6: warning: Unused tactic linter: `push_cast` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "ed tactic linter: `push_cast` does nothing\\n\\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

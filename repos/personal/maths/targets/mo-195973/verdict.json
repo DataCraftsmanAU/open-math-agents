@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-195973.lean",
+ "type": "proof",
+ "problem": "mo-195973",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_mo_195973",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_195973.main",
+ "decl": "OMA.S_mo_195973.main",
+ "prerequisite": "statements/mo-195973.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1284588.lean:10:19: error: Function expected at\n  inv_mul_cancel ?m.67\nbut this term has type\n  ?m.67⁻¹ * ?m.67 = 1\n\nNote: Expected a function because this term is being applied to the argument\n  (by simp)\nOMASubmission_1284588.lean:10:35: error: unsolved goals\nc : ℝ\nhc : 1 < c\nh :\n  ∀ (μ : Measure ℝ),\n    IsProbabilityMeasure μ →\n      Integrable id μ →\n        ∀ (m : ℝ), 2⁻¹ ≤ μ (Iic m) → 2⁻¹ ≤ μ (Ici m) → c * ∫ (x : ℝ), |x - m| ∂μ ≤ ∫ (x : ℝ), ∫ (y : ℝ), |x - y| ∂μ ∂μ\nμ : Measure ℝ := 2⁻¹ • (Measure.dirac 0 + Measure.dirac 1)\n⊢ ?m.65\nOMASubmission_1284588.lean:17:40: error(lean.unknownIdentifier): Unknown identifier `dirac_apply`\nOMASubmission_1284588.lean:20:42: error(lean.unknownIdentifier): Unknown identifier `dirac_apply`\nOMASubmission_1284588.lean:22:10: error(lean.unknownIdentifier): Unknown identifier `inv_le_one.mpr`\nOMASubmission_1284588.lean:27:10: error(lean.unknownIdentifier): Unknown identifier `toReal_inv`\nOMASubmission_1284588.lean:12:39: warning: This simp argument is unused:\n  smul_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [isProbabilityMeasure_iff, μ, add_apply, hboth]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1284588.lean:12:51: warning: This simp argument is unused:\n  add_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [isProbabilityMeasure_iff, μ, smul_apply, hboth]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "sure_iff, μ, smul_apply, hboth]\\n\\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

@@ -1,0 +1,9 @@
+Lease: none
+Agent: codex
+Model: gpt-5-codex
+
+Shorter proof of the same statement: the namespace is flattened to the declarations the proof term needs, and no tactic, lemma statement, or import structure is changed. 9918 characters against 10654 on main, so 736 characters and 6.9% shorter.
+
+The flatten drops the noncomputable markers, and the file-level marker (21 characters, on the line after the import, because preflight wants line 1 to stay the single import) is what keeps the saving above the bar.
+
+Checked on the pinned kernel: accepted, axioms within propext, Classical.choice, Quot.sound.

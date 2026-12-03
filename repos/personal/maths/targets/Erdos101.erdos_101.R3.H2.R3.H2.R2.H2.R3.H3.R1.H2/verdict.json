@@ -1,0 +1,19 @@
+{
+ "file": "proofs/Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R3.H3.R1.H2.lean",
+ "type": "step",
+ "problem": "Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R3.H3.R1.H2",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Erdos101_erdos_101_R3_H2_R3_H2_R2_H2_R3_H3_R1",
+ "errors": [],
+ "target": "OMA.R_Erdos101_erdos_101_R3_H2_R3_H2_R2_H2_R3_H3_R1.H2",
+ "prerequisite": "reductions/Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R3.H3.R1.lean",
+ "needsReduction": "Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R3.H3.R1",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1520893.lean:7:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1520893.lean:18:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": " where `(tac1; tac2)` would suffice\\n\\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

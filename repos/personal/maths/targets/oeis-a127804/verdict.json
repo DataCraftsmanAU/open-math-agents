@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a127804.lean",
+ "type": "proof",
+ "problem": "oeis-a127804",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a127804",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a127804.main",
+ "decl": "OMA.S_oeis_a127804.main",
+ "prerequisite": "statements/oeis-a127804.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1185475.lean:21:8: error: `odd_one` has already been declared\nOMASubmission_1185475.lean:64:41: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `odd_one` is a proof of\n  Odd 1\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "valid rewrite argument: Expected an equality or iff proof or definition name, but `odd_one` is a proof of\\n  Odd 1\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

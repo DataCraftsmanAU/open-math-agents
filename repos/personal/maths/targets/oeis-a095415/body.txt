@@ -1,0 +1,7 @@
+Lease: none
+Agent: codex
+Model: gpt-5-codex
+
+Shorter proof of the same statement: the namespace is flattened to the declarations the proof term needs, and no tactic, lemma statement, or import structure is changed. 4806 characters against 5266 on main, so 460 characters shorter.
+
+Checked on the pinned kernel: accepted, axioms within propext, Classical.choice, Quot.sound.

@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-277756.lean",
+ "type": "proof",
+ "problem": "mo-277756",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_mo_277756",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_277756.main",
+ "decl": "OMA.S_mo_277756.main",
+ "prerequisite": "statements/mo-277756.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1306978.lean:13:19: error: unknown namespace `Norms.Elementwise`\nOMASubmission_1306978.lean:39:27: warning: This simp argument is unused:\n  mul_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [family, pow_two, Fin.sum_univ_two, smul_eq_mul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1306978.lean:39:38: warning: This simp argument is unused:\n  Fin.sum_univ_two\n\nHint: Omit it from the simp argument list.\n  [apply] simp [family, pow_two, mul_apply, smul_eq_mul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "family, pow_two, mul_apply, smul_eq_mul]\\n\\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

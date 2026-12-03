@@ -1,0 +1,19 @@
+{
+ "file": "proofs/opg-funcolidal-products-inside-an-inward-reloid.lean",
+ "type": "proof",
+ "problem": "opg-funcolidal-products-inside-an-inward-reloid",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_opg_funcolidal_products_inside_an_inward_reloid",
+ "errors": [],
+ "target": "type_of% @OMA.S_opg_funcolidal_products_inside_an_inward_reloid.main",
+ "decl": "OMA.S_opg_funcolidal_products_inside_an_inward_reloid.main",
+ "prerequisite": "statements/opg-funcolidal-products-inside-an-inward-reloid.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "loid.lean\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

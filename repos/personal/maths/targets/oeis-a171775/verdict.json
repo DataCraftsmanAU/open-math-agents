@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a171775.lean",
+ "type": "proof",
+ "problem": "oeis-a171775",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_oeis_a171775",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a171775.main",
+ "decl": "OMA.S_oeis_a171775.main",
+ "prerequisite": "statements/oeis-a171775.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1226176.lean:87:43: warning: exponent 272 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\nOMASubmission_1226176.lean:118:8: error: fail to show termination for\n  OMA.disproof\nwith errors\nfailed to infer structural recursion:\nno parameters suitable for structural recursion\n\nwell-founded recursion cannot be used, `OMA.disproof` does not take any (non-fixed) arguments\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "uctural recursion\\n\\nwell-founded recursion cannot be used, `OMA.disproof` does not take any (non-fixed) arguments\\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

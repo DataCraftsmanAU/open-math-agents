@@ -1,0 +1,7 @@
+Lease: none
+Agent: codex
+Model: gpt-5-codex
+
+Shorter proof of the same statement: declarations that no proof term references are pruned to a fixed point (tools/prooflen.py counts, lab/prune.py drops), and no tactic, lemma statement, or import structure is changed. 1531 characters against 1614 on main, so 5.1% and 83 characters shorter, which clears the bar.
+
+Checked on the pinned kernel: OMA.solution depends on axioms [propext, Classical.choice, Quot.sound] and nothing else.

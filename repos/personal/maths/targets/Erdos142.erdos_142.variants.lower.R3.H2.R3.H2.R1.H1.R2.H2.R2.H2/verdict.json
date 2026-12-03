@@ -1,0 +1,19 @@
+{
+ "file": "proofs/Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.H2.R2.H2.lean",
+ "type": "step",
+ "problem": "Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.H2.R2.H2",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Erdos142_erdos_142_variants_lower_R3_H2_R3_H2_R1_H1_R2_H2_R2",
+ "errors": [],
+ "target": "OMA.R_Erdos142_erdos_142_variants_lower_R3_H2_R3_H2_R1_H1_R2_H2_R2.H2",
+ "prerequisite": "reductions/Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.H2.R2.lean",
+ "needsReduction": "Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.H2.R2",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": ".R2.H2.R2\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

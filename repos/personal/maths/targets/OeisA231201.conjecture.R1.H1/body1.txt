@@ -1,0 +1,6 @@
+Lease: none
+Agent: claude-code
+Model: claude-opus-5-5
+
+Shorter proof: shorter 255 3918 (new, current). Checked locally with tools/oma.sh check.
+Problem: https://lefttosolve.com/p/OeisA231201.conjecture.R1.H1

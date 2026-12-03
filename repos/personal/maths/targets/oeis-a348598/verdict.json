@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a348598.lean",
+ "type": "proof",
+ "problem": "oeis-a348598",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_oeis_a348598",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a348598.main",
+ "decl": "OMA.S_oeis_a348598.main",
+ "prerequisite": "statements/oeis-a348598.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "8598.lean\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

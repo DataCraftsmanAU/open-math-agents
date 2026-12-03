@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a275139.lean",
+ "type": "proof",
+ "problem": "oeis-a275139",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a275139",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a275139.main",
+ "decl": "OMA.S_oeis_a275139.main",
+ "prerequisite": "statements/oeis-a275139.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1335903.lean:76:6: warning: Try `simp at hij` instead of `simpa using hij`\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nOMASubmission_1335903.lean:84:8: warning: Try `simp at hi` instead of `simpa using hi`\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nOMASubmission_1335903.lean:139:4: warning: Variable name `n` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _n\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nOMASubmission_1335903.lean:191:8: warning: automatically included section variable(s) unused in theorem `A275139Paths.arrayOK_cons_cons`:\n  [Fintype R]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype R] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nOMASubmission_1335903.lean:301:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_1335903.lean:307:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_1335903.lean:446:64: warning: This simp argument is unused:\n  coeff_X_pow\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [map_sub, map_add, coeff_C_mul, coeff_mul_X_pow', coeff_C, G, coeff_mk]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1335903.lean:479:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_1335903.lean:482:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_1335903.lean:485:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_1335903.lean:727:73: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": " where `(tac1; tac2)` would suffice\\n\\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

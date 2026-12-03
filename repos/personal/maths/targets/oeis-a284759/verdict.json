@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a284759.lean",
+ "type": "proof",
+ "problem": "oeis-a284759",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_oeis_a284759",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a284759.main",
+ "decl": "OMA.S_oeis_a284759.main",
+ "prerequisite": "statements/oeis-a284759.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1134758.lean:154:72: warning: exponent 409407429 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\nOMASubmission_1134758.lean:214:12: error: unknown namespace `OMA.CubicCertificate284759`\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "old <num>` to set a new threshold\\nOMASubmission_1134758.lean:214:12: error: unknown namespace `OMA.CubicCertificate284759`\\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

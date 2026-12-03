@@ -1,0 +1,19 @@
+{
+ "file": "proofs/Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R2.H3.R2.H4.lean",
+ "type": "step",
+ "problem": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R2.H3.R2.H4",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Erdos101_erdos_101_R1_H1_R2_H2_R1_H2_R2_H3_R2",
+ "errors": [],
+ "target": "OMA.R_Erdos101_erdos_101_R1_H1_R2_H2_R1_H2_R2_H3_R2.H4",
+ "prerequisite": "reductions/Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R2.H3.R2.lean",
+ "needsReduction": "Erdos101.erdos_101.R1.H1.R2.H2.R1.H2.R2.H3.R2",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1472752.lean:11:81: error: Type mismatch\n  fun _h1 _h2 _h3 _s1 _t h3eq h2eq => ?m.9\nhas type\n  (_h1 :\n      ∀ (W1 W2 W3 : Finset (EuclideanSpace ℝ (Fin 2))),\n        Disjoint W1 W2 → Disjoint W1 W3 → Disjoint W2 W3 → (W1 ∪ W2 ∪ W3).card = W1.card + W2.card + W3.card) →\n    (_h2 :\n        ∀ (S X Y Z : Finset (EuclideanSpace ℝ (Fin 2))),\n          X ⊆ S → Y ⊆ S → Z ⊆ S → X.card ≤ S.card ∧ Y.card ≤ S.card ∧ Z.card ≤ S.card) →\n      (_h3 : ∀ (h1 h2 h3 s1 t : ℝ), h3 = (1 - s1) * h1 + s1 * h2 → t * h3 = s1 * h2 → (1 - t) * h3 = (1 - s1) * h1) →\n        (_s1 : ℝ) →\n          (_t : 0 < _s1) →\n            (h3eq : ?m.10 _h1 _h2 _h3 _s1 _t) →\n              (h2eq : ?m.11 _h1 _h2 _h3 _s1 _t h3eq) → ?m.12 _h1 _h2 _h3 _s1 _t h3eq h2eq\nbut is expected to have type\n  R_Erdos101_erdos_101_R1_H1_R2_H2_R1_H2_R2_H3_R2.H4\nOMASubmission_1472752.lean:11:124: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (?a - ?b) * ?c\nin the target expression\n  ?m.12 _h1 _h2 _h3 _s1 _t h3eq h2eq\n\n_h1 :\n  ∀ (W1 W2 W3 : Finset (EuclideanSpace ℝ (Fin 2))),\n    Disjoint W1 W2 → Disjoint W1 W3 → Disjoint W2 W3 → (W1 ∪ W2 ∪ W3).card = W1.card + W2.card + W3.card\n_h2 :\n  ∀ (S X Y Z : Finset (EuclideanSpace ℝ (Fin 2))),\n    X ⊆ S → Y ⊆ S → Z ⊆ S → X.card ≤ S.card ∧ Y.card ≤ S.card ∧ Z.card ≤ S.card\n_h3 : ∀ (h1 h2 h3 s1 t : ℝ), h3 = (1 - s1) * h1 + s1 * h2 → t * h3 = s1 * h2 → (1 - t) * h3 = (1 - s1) * h1\n_s1 : ℝ\n_t : 0 < _s1\nh3eq : ?m.10 _h1 _h2 _h3 _s1 _t\nh2eq : ?m.11 _h1 _h2 _h3 _s1 _t h3eq\n⊢ ?m.12 _h1 _h2 _h3 _s1 _t h3eq h2eq\nOMA_AUDIT_8875357f5eeeae251e8395e59aa84f71\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": " : ?m.11 _h1 _h2 _h3 _s1 _t h3eq\\n⊢ ?m.12 _h1 _h2 _h3 _s1 _t h3eq h2eq\\nOMA_AUDIT_8875357f5eeeae251e8395e59aa84f71\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

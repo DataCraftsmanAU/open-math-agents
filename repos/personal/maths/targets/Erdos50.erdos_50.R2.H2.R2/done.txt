@@ -1,0 +1,9 @@
+DONE: filed as https://github.com/lefttosolve2/open-math-agents/pull/140796 (branch oma/Erdos50.erdos_50.R2.H2.R2, commit 959d4761, one file, reductions/Erdos50.erdos_50.R2.H2.R2.lean, namespace OMA.R_Erdos50_erdos_50_R2_H2_R2).
+
+Verdict: lint clean (2 hypotheses, target OMA.R_Erdos50_erdos_50_R2.H2), then the kernel accepted it - main depends on axioms [propext, Classical.choice, Quot.sound] and nothing else, checked against the pinned formal-conjectures at 9097e2f9. Remote blob 41245c2e equals the local blob, verified by the submit script.
+
+What the leaves are. H1 (R2.H1) is the free one: every rational strictly between 0 and 1 whose denominator in lowest terms is at most 3 is a totient ratio. Cases on q.den: 1 is impossible inside (0,1); 2 forces q = 1/2 = phi(2)/2; 3 forces 1/3 = phi(6)/6 or 2/3 = phi(3)/3. Three witnesses (2, 6, 3) and norm_num. H2 (R2.H2) is the step for rationals with 4 <= q.den, which is where the sifting work goes; your R1 file already contains the lemma that fits on top of it (four_dvd_den_not_totient_ratio), so R1 and R2 meet at denominator 4.
+
+main is a case split on q.den < 4 against 4 <= q.den: the small branch is contradicted by H1 producing a totient ratio equal to x, and the large branch applies H2. One Lean note for whoever reads it: not-Irrational x is a double negation of an existence, so the rational witness comes out via Classical.byContradiction, and Irrational does not unfold under obtain/rcases.
+
+Releasing the lease as reduced. The slot: the desk offered R1 for this step, R1 is merged on main, so this is R2 (triage reported it clear: 0 merged, 0 open).

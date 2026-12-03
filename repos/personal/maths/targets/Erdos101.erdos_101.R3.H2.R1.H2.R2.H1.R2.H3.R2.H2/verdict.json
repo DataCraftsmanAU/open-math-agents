@@ -1,0 +1,19 @@
+{
+ "file": "proofs/Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R2.H3.R2.H2.lean",
+ "type": "step",
+ "problem": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R2.H3.R2.H2",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Erdos101_erdos_101_R3_H2_R1_H2_R2_H1_R2_H3_R2",
+ "errors": [],
+ "target": "OMA.R_Erdos101_erdos_101_R3_H2_R1_H2_R2_H1_R2_H3_R2.H2",
+ "prerequisite": "reductions/Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R2.H3.R2.lean",
+ "needsReduction": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R2.H3.R2",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\nOMASubmission_2196425.lean:13:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`",
+ "exit": 0,
+ "stdout_tail": ": warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\\n\\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\"}"
+}

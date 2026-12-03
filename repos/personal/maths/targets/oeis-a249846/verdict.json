@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a249846.lean",
+ "type": "proof",
+ "problem": "oeis-a249846",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a249846",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a249846.main",
+ "decl": "OMA.S_oeis_a249846.main",
+ "prerequisite": "statements/oeis-a249846.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1357506.lean:299:49: warning: This simp argument is unused:\n  or_assoc\n\nHint: Omit it from the simp argument list.\n  [apply] simp [good, goodB, split5, split5B, and_assoc]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1357506.lean:305:33: warning: Variable name `g` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _g\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": " to silence this warning:\\n  [apply] _g\\n\\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

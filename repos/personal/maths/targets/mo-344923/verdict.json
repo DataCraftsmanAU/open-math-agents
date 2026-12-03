@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-344923.lean",
+ "type": "proof",
+ "problem": "mo-344923",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_mo_344923",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_344923.main",
+ "decl": "OMA.S_mo_344923.main",
+ "prerequisite": "statements/mo-344923.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1276021.lean:10:39: error: unsolved goals\nh :\n  ∀ (A B : Type) [inst : MetricSpace A] [inst_1 : MeasurableSpace A] [BorelSpace A] [inst_3 : MetricSpace B]\n    [inst_4 : MeasurableSpace B] [BorelSpace B] (μ : Measure (A × A)),\n    IsProbabilityMeasure μ →\n      ∀ (f : A → B),\n        LipschitzWith 1 f → mutualInformation (Measure.map (fun z => (f z.1, f z.2)) μ) = mutualInformation μ\nμ : Measure (ℝ × ℝ) := 2⁻¹ • (Measure.dirac 0 + Measure.dirac 1)\n⊢ 2 * 2⁻¹ = 1\nOMASubmission_1276021.lean:12:38: error(lean.unknownIdentifier): Unknown identifier `fst`\nOMASubmission_1276021.lean:12:43: error(lean.unknownIdentifier): Unknown identifier `snd`\nOMASubmission_1276021.lean:12:48: error(lean.unknownIdentifier): Unknown identifier `map_dirac'`\nOMASubmission_1276021.lean:12:75: error(lean.unknownIdentifier): Unknown identifier `map_dirac'`\nOMASubmission_1276021.lean:12:102: error(lean.unknownIdentifier): Unknown identifier `dirac_prod_dirac`\nOMASubmission_1276021.lean:13:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  InformationTheory.klDiv ?m.65 ?m.66 = 0\nin the target expression\n  InformationTheory.klDiv (Measure.dirac (0, 0)) ((Measure.dirac (0, 0)).fst.prod (Measure.dirac (0, 0)).snd) =\n    InformationTheory.klDiv μ (μ.fst.prod μ.snd)\n\nh :\n  ∀ (A B : Type) [inst : MetricSpace A] [inst_1 : MeasurableSpace A] [BorelSpace A] [inst_3 : MetricSpace B]\n    [inst_4 : MeasurableSpace B] [BorelSpace B] (μ : Measure (A × A)),\n    IsProbabilityMeasure μ →\n      ∀ (f : A → B),\n        LipschitzWith 1 f → mutualInformation (Measure.map (fun z => (f z.1, f z.2)) μ) = mutualInformation μ\nμ : Measure (ℝ × ℝ) := 2⁻¹ • (Measure.dirac 0 + Measure.dirac 1)\nhp : IsProbabilityMeasure μ\nthis :\n  InformationTheory.klDiv (Measure.dirac (0, 0)) ((Measure.dirac (0, 0)).fst.prod (Measure.dirac (0, 0)).snd) =\n    InformationTheory.klDiv μ (μ.fst.prod μ.snd)\n⊢ False\nOMASubmission_1276021.lean:10:62: warning: This simp argument is unused:\n  mul_inv_cancel\n\nHint: Omit it from the simp argument list.\n  [apply] simp [μ, ← two_mul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1276021.lean:12:27: warning: This simp argument is unused:\n  map_const\n\nHint: Omit it from the simp argument list.\n  [apply] simp [mutualInformation, fst, snd, map_dirac' measurable_fst, map_dirac' measurable_snd, dirac_prod_dirac,\n    eq_comm (a := (0 : ℝ≥0∞))] at this\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1276021.lean:12:120: warning: This simp argument is unused:\n  eq_comm (a := (0 : ℝ≥0∞))\n\nHint: Omit it from the simp argument list.\n  [apply] simp [mutualInformation, map_const, fst, snd, map_dirac' measurable_fst, map_dirac' measurable_snd,\n    dirac_prod_dirac] at this\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "\\n    dirac_prod_dirac] at this\\n\\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

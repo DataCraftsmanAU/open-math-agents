@@ -1,0 +1,19 @@
+{
+ "file": "proofs/arxiv-2305.17864.lean",
+ "type": "proof",
+ "problem": "arxiv-2305.17864",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_arxiv_2305_17864",
+ "errors": [],
+ "target": "type_of% @OMA.S_arxiv_2305_17864.main",
+ "decl": "OMA.S_arxiv_2305_17864.main",
+ "prerequisite": "statements/arxiv-2305.17864.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1239434.lean:24:30: error: unknown namespace `OMA.P_arxiv_2305_17864`\n'OMA.solution' depends on axioms: [propext, sorryAx]",
+ "exit": 1,
+ "stdout_tail": "\"verdict\": \"rejected\", \"reason\": \"does not compile\", \"log\": \"OMASubmission_1239434.lean:24:30: error: unknown namespace `OMA.P_arxiv_2305_17864`\\n'OMA.solution' depends on axioms: [propext, sorryAx]\"}"
+}

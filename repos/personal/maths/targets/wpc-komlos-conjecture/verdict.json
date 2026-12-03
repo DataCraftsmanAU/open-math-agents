@@ -1,0 +1,19 @@
+{
+ "file": "proofs/wpc-komlos-conjecture.lean",
+ "type": "proof",
+ "problem": "wpc-komlos-conjecture",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_wpc_komlos_conjecture",
+ "errors": [],
+ "target": "type_of% @OMA.S_wpc_komlos_conjecture.main",
+ "decl": "OMA.S_wpc_komlos_conjecture.main",
+ "prerequisite": "statements/wpc-komlos-conjecture.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1236246.lean:1276:0: error: Unexpected name `Hypergraph` after `end`: The current section is unnamed\n\nHint: Delete the name `Hypergraph` to end the current unnamed scope; outer named scopes can then be closed using additional `end` command(s):\n  end ̵H̵y̵p̵e̵r̵g̵r̵a̵p̵h̵\nOMASubmission_1236246.lean:1278:0: error: Missing name after `end`: Expected the current scope name `Hypergraph`\n\nHint: To end the current scope `Hypergraph`, specify its name:\n  end ̲H̲y̲p̲e̲r̲g̲r̲a̲p̲h̲\nOMASubmission_1236246.lean:1280:0: error: Missing name after `end`: Expected the current scope name `Hypergraph`\n\nHint: To end the current scope `Hypergraph`, specify its name:\n  end ̲H̲y̲p̲e̲r̲g̲r̲a̲p̲h̲\nOMASubmission_1236246.lean:1293:28: warning: This simp argument is unused:\n  PiLp.smul_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Finset.sum_apply, smul_eq_mul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1236246.lean:1296:63: error(lean.unknownIdentifier): Unknown identifier `_root_.OMA.solution`\n'Hypergraph.OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "se`\\nOMASubmission_1236246.lean:1296:63: error(lean.unknownIdentifier): Unknown identifier `_root_.OMA.solution`\\n'Hypergraph.OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

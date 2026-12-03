@@ -1,0 +1,21 @@
+{
+ "file": "proofs/arxiv-2408.13346.lean",
+ "type": "proof",
+ "problem": "arxiv-2408.13346",
+ "ok": false,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_arxiv_2408_13346",
+ "errors": [
+  "first line must be: import OMAStatements.S_arxiv_2408_13346"
+ ],
+ "target": "type_of% @OMA.S_arxiv_2408_13346.main",
+ "decl": "OMA.S_arxiv_2408_13346.main",
+ "prerequisite": "statements/arxiv-2408.13346.lean",
+ "verdict": "rejected",
+ "reason": "lint: first line must be: import OMAStatements.S_arxiv_2408_13346",
+ "log": "",
+ "exit": 1,
+ "stdout_tail": "cl\": \"OMA.S_arxiv_2408_13346.main\", \"prerequisite\": \"statements/arxiv-2408.13346.lean\", \"verdict\": \"rejected\", \"reason\": \"lint: first line must be: import OMAStatements.S_arxiv_2408_13346\", \"log\": \"\"}"
+}

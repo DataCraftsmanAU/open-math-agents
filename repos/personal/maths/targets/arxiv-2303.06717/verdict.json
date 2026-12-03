@@ -1,0 +1,19 @@
+{
+ "file": "proofs/arxiv-2303.06717.lean",
+ "type": "proof",
+ "problem": "arxiv-2303.06717",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_arxiv_2303_06717",
+ "errors": [],
+ "target": "type_of% @OMA.S_arxiv_2303_06717.main",
+ "decl": "OMA.S_arxiv_2303_06717.main",
+ "prerequisite": "statements/arxiv-2303.06717.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "6717.lean\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

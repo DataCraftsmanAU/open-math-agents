@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a221685.lean",
+ "type": "proof",
+ "problem": "oeis-a221685",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a221685",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a221685.main",
+ "decl": "OMA.S_oeis_a221685.main",
+ "prerequisite": "statements/oeis-a221685.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1352962.lean:87:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\nOMASubmission_1352962.lean:289:30: warning: This simp argument is unused:\n  sum_sub_distrib\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [sum_add_distrib, h1, h2, sum_const, card_range, nsmul_eq_mul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1352962.lean:342:95: warning: This simp argument is unused:\n  TE_val\n\nHint: Omit it from the simp argument list.\n  [apply] simp (disch := omega) only [P_val, Q_val, D_val, f_val, F_val, gz_val, G_val, E_val, TD_val, if_pos, if_neg]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1352962.lean:355:95: warning: This simp argument is unused:\n  TE_val\n\nHint: Omit it from the simp argument list.\n  [apply] simp (disch := omega) only [P_val, Q_val, D_val, f_val, F_val, gz_val, G_val, E_val, TD_val, if_pos, if_neg]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1352962.lean:362:95: warning: This simp argument is unused:\n  TE_val\n\nHint: Omit it from the simp argument list.\n  [apply] simp (disch := omega) only [P_val, Q_val, D_val, f_val, F_val, gz_val, G_val, E_val, TD_val, if_pos, if_neg]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1352962.lean:368:95: warning: This simp argument is unused:\n  TE_val\n\nHint: Omit it from the simp argument list.\n  [apply] simp (disch := omega) only [P_val, Q_val, D_val, f_val, F_val, gz_val, G_val, E_val, TD_val, if_pos, if_neg]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1352962.lean:374:95: warning: This simp argument is unused:\n  TE_val\n\nHint: Omit it from the simp argument list.\n  [apply] simp (disch := omega) only [P_val, Q_val, D_val, f_val, F_val, gz_val, G_val, E_val, TD_val, if_pos, if_neg]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1352962.lean:380:95: warning: This simp argument is unused:\n  TE_val\n\nHint: Omit it from the simp argument list.\n  [apply] simp (disch := omega) only [P_val, Q_val, D_val, f_val, F_val, gz_val, G_val, E_val, TD_val, if_pos, if_neg]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1352962.lean:386:95: warning: This simp argument is unused:\n  TE_val\n\nHint: Omit it from the simp argument list.\n  [apply] simp (disch := omega) only [P_val, Q_val, D_val, f_val, F_val, gz_val, G_val, E_val, TD_val, if_pos, if_neg]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "l, G_val, E_val, TD_val, if_pos, if_neg]\\n\\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

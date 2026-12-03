@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-126666.lean",
+ "type": "proof",
+ "problem": "mo-126666",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_mo_126666",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_126666.main",
+ "decl": "OMA.S_mo_126666.main",
+ "prerequisite": "statements/mo-126666.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1184955.lean:44:52: error: Ambiguous term\n  smul_apply\nPossible interpretations:\n  _root_.smul_apply : ∀ (f : ?m.788) (r : ?m.787) (x : ?m.789), (r • f) x = r • f x\n  \n  Matrix.smul_apply : ∀ (r : ?m.790) (A : Matrix ?m.787 ?m.788 ?m.789) (i : ?m.787) (j : ?m.788),\n    (r • A) i j = r • A i j\nOMASubmission_1184955.lean:44:52: error: Ambiguous term\n  smul_apply\nPossible interpretations:\n  _root_.smul_apply : ∀ (f : ?m.788) (r : ?m.787) (x : ?m.789), (r • f) x = r • f x\n  \n  Matrix.smul_apply : ∀ (r : ?m.790) (A : Matrix ?m.787 ?m.788 ?m.789) (i : ?m.787) (j : ?m.788),\n    (r • A) i j = r • A i j\nOMASubmission_1184955.lean:44:52: error: Ambiguous term\n  smul_apply\nPossible interpretations:\n  _root_.smul_apply : ∀ (f : ?m.788) (r : ?m.787) (x : ?m.789), (r • f) x = r • f x\n  \n  Matrix.smul_apply : ∀ (r : ?m.790) (A : Matrix ?m.787 ?m.788 ?m.789) (i : ?m.787) (j : ?m.788),\n    (r • A) i j = r • A i j\nOMASubmission_1184955.lean:44:52: error: Ambiguous term\n  smul_apply\nPossible interpretations:\n  _root_.smul_apply : ∀ (f : ?m.788) (r : ?m.787) (x : ?m.789), (r • f) x = r • f x\n  \n  Matrix.smul_apply : ∀ (r : ?m.790) (A : Matrix ?m.787 ?m.788 ?m.789) (i : ?m.787) (j : ?m.788),\n    (r • A) i j = r • A i j\nOMASubmission_1184955.lean:57:6: error: Ambiguous term\n  smul_apply\nPossible interpretations:\n  _root_.smul_apply : ∀ (f : ?m.856) (r : ?m.855) (x : ?m.857), (r • f) x = r • f x\n  \n  Matrix.smul_apply : ∀ (r : ?m.858) (A : Matrix ?m.855 ?m.856 ?m.857) (i : ?m.855) (j : ?m.856),\n    (r • A) i j = r • A i j\nOMASubmission_1184955.lean:57:6: error: Ambiguous term\n  smul_apply\nPossible interpretations:\n  _root_.smul_apply : ∀ (f : ?m.856) (r : ?m.855) (x : ?m.857), (r • f) x = r • f x\n  \n  Matrix.smul_apply : ∀ (r : ?m.858) (A : Matrix ?m.855 ?m.856 ?m.857) (i : ?m.855) (j : ?m.856),\n    (r • A) i j = r • A i j\nOMASubmission_1184955.lean:57:6: error: Ambiguous term\n  smul_apply\nPossible interpretations:\n  _root_.smul_apply : ∀ (f : ?m.856) (r : ?m.855) (x : ?m.857), (r • f) x = r • f x\n  \n  Matrix.smul_apply : ∀ (r : ?m.858) (A : Matrix ?m.855 ?m.856 ?m.857) (i : ?m.855) (j : ?m.856),\n    (r • A) i j = r • A i j\nOMASubmission_1184955.lean:57:6: error: Ambiguous term\n  smul_apply\nPossible interpretations:\n  _root_.smul_apply : ∀ (f : ?m.856) (r : ?m.855) (x : ?m.857), (r • f) x = r • f x\n  \n  Matrix.smul_apply : ∀ (r : ?m.858) (A : Matrix ?m.855 ?m.856 ?m.857) (i : ?m.855) (j : ?m.856),\n    (r • A) i j = r • A i j\nOMASubmission_1184955.lean:64:55: error: Ambiguous term\n  card_fin\nPossible interpretations:\n  Fintype.card_fin 2 : Fintype.card (Fin 2) = 2\n  \n  Finset.card_fin 2 : #univ = 2\nOMASubmission_1184955.lean:66:15: error: Ambiguous term\n  card_fin\nPossible interpretations:\n  Fintype.card_fin 2 : Fintype.card (Fin 2) = 2\n  \n  Finset.card_fin 2 : #univ = 2\nOMASubmission_1184955.lean:66:40: error: Type mismatch\n  Finset.equivOfCardEq ?m.114\nhas type\n  ↥?m.110 ≃ ↥?m.111\nbut is expected to have type\n  Fin ?m.103 ≃ Fin 2\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "\\n  Finset.equivOfCardEq ?m.114\\nhas type\\n  ↥?m.110 ≃ ↥?m.111\\nbut is expected to have type\\n  Fin ?m.103 ≃ Fin 2\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

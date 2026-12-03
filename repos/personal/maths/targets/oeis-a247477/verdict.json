@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a247477.lean",
+ "type": "proof",
+ "problem": "oeis-a247477",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_oeis_a247477",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a247477.main",
+ "decl": "OMA.S_oeis_a247477.main",
+ "prerequisite": "statements/oeis-a247477.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1092142.lean:5:52: warning: exponent 300 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "old 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

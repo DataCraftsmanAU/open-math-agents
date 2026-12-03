@@ -1,0 +1,19 @@
+{
+ "file": "proofs/arxiv-2003.13166.lean",
+ "type": "proof",
+ "problem": "arxiv-2003.13166",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_arxiv_2003_13166",
+ "errors": [],
+ "target": "type_of% @OMA.S_arxiv_2003_13166.main",
+ "decl": "OMA.S_arxiv_2003_13166.main",
+ "prerequisite": "statements/arxiv-2003.13166.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1206758.lean:25:34: error: Application type mismatch: The argument\n  h1\nhas type\n  sr 1 ∈ Subgroup.closure ↑Sf\nof sort `Prop` but is expected to have type\n  Set D\nof sort `Type` in the application\n  mul_mem ?m.80 h0 h1\nOMASubmission_1206758.lean:29:20: error: Application type mismatch: The argument\n  hr1\nhas type\n  r 1 ∈ Subgroup.closure ↑Sf\nof sort `Prop` but is expected to have type\n  ℕ\nof sort `Type` in the application\n  pow_mem ?m.107 hr1\nOMASubmission_1206758.lean:35:34: error: Application type mismatch: The argument\n  hr i\nhas type\n  r i ∈ Subgroup.closure ↑Sf\nof sort `Prop` but is expected to have type\n  Set D\nof sort `Type` in the application\n  mul_mem ?m.166 h0 (hr i)\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "f sort `Prop` but is expected to have type\\n  Set D\\nof sort `Type` in the application\\n  mul_mem ?m.166 h0 (hr i)\\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

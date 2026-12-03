@@ -1,0 +1,19 @@
+{
+ "file": "proofs/erdos-486.lean",
+ "type": "proof",
+ "problem": "erdos-486",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_erdos_486",
+ "errors": [],
+ "target": "type_of% @OMA.S_erdos_486.main",
+ "decl": "OMA.S_erdos_486.main",
+ "prerequisite": "statements/erdos-486.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "-486.lean\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

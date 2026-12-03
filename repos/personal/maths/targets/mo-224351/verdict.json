@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-224351.lean",
+ "type": "proof",
+ "problem": "mo-224351",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_mo_224351",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_224351.main",
+ "decl": "OMA.S_mo_224351.main",
+ "prerequisite": "statements/mo-224351.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "4351.lean\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

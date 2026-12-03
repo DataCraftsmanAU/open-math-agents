@@ -1,0 +1,1 @@
+DEAD END: lease released unconsumed. This lane ran a selection loop over the prize list and took three leases in one lane, so the two not kept are released at once under the one-lease-per-lane rule. No work was done on Erdos30 here, and nothing is claimed. Desk facts read on this target: kind open, 119 points, difficulty 78, prize root.

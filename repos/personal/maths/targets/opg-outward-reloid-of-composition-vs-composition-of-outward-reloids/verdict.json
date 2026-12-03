@@ -1,0 +1,19 @@
+{
+ "file": "proofs/opg-outward-reloid-of-composition-vs-composition-of-outward-reloids.lean",
+ "type": "proof",
+ "problem": "opg-outward-reloid-of-composition-vs-composition-of-outward-reloids",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_opg_outward_reloid_of_composition_vs_composition_of_outward_reloids",
+ "errors": [],
+ "target": "type_of% @OMA.S_opg_outward_reloid_of_composition_vs_composition_of_outward_reloids.main",
+ "decl": "OMA.S_opg_outward_reloid_of_composition_vs_composition_of_outward_reloids.main",
+ "prerequisite": "statements/opg-outward-reloid-of-composition-vs-composition-of-outward-reloids.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "oids.lean\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

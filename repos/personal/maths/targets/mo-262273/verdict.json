@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-262273.lean",
+ "type": "proof",
+ "problem": "mo-262273",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_mo_262273",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_262273.main",
+ "decl": "OMA.S_mo_262273.main",
+ "prerequisite": "statements/mo-262273.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1330104.lean:63:4: error: Type mismatch: After simplification, term\n  e\n has type\n  @Eq ℂ ((C * C.adjugate) i i) C.det\nbut is expected to have type\n  @Eq ℂ (∑ j, C i j * C.adjugate j i) C.det\nOMASubmission_1330104.lean:66:4: error: Type mismatch: After simplification, term\n  e\n has type\n  (C.adjugate * C) j j = C.det\nbut is expected to have type\n  ∑ i, C i j * C.adjugate j i = C.det\nOMASubmission_1330104.lean:99:6: error(lean.unknownIdentifier): Unknown identifier `adjugate_fin_succ_eq_det_submatrix`\nOMASubmission_1330104.lean:78:57: error: unsolved goals\nn : ℕ\nz : Fin (n + 2) → ℂ\nhz : Function.Injective z\nt : Fin (n + 1) → ℂ := fun i => (z 0 - z i.succ)⁻¹\nC : Matrix (Fin (n + 1)) (Fin (n + 1)) ℂ := trummer fun i => z i.succ\nhdist : ∀ (i : Fin (n + 1)), z 0 - z i.succ ≠ 0\nhr : ∀ (i j : Fin (n + 1)), i ≠ j → t i * t j = (t i - t j) * C i j\nhn : ∀ (j : Fin (n + 1)), trummer z j.succ 0 = -t j\nhe : (trummer z).det = ∑ i, ∑ j, t i * C.adjugate i j * t j\nj : Fin (n + 1)\na✝ : j ∈ univ\n⊢ t j ^ 2 * C.adjugate j j = (z 0 - z j.succ)⁻¹ ^ 2 * (trummer fun i => z (j.succAbove i).succ).det\nOMASubmission_1330104.lean:114:16: error(lean.unknownIdentifier): Unknown identifier `sum_eq_zero`\nOMASubmission_1330104.lean:120:10: error(lean.unknownIdentifier): Unknown identifier `sum_congr`\nOMASubmission_1330104.lean:121:10: error: No goals to be solved\nOMASubmission_1330104.lean:173:46: error(lean.invalidField): Invalid field `succ`: The environment does not contain `Function.succ`, so it is not possible to project the field `succ` from an expression\n  z\nof type `Fin (2 * (k + 1)) → ℂ`\nOMASubmission_1330104.lean:183:46: error(lean.unknownIdentifier): Unknown identifier `sum_pos`\nOMASubmission_1330104.lean:185:32: error(lean.unknownIdentifier): Unknown identifier `mul_sum`\nOMASubmission_1330104.lean:198:23: error: Invalid projection: Projections cannot be used on functions, and\n  ih\nhas function type\n  ∀ (a : Pairing (2 * k + 1)), False\nOMASubmission_1330104.lean:203:8: error(lean.unknownIdentifier): Unknown identifier `sum_eq_zero`\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": " k + 1)), False\\nOMASubmission_1330104.lean:203:8: error(lean.unknownIdentifier): Unknown identifier `sum_eq_zero`\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

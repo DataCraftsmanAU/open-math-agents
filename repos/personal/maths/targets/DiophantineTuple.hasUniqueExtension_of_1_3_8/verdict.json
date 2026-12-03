@@ -1,0 +1,18 @@
+{
+ "file": "proofs/DiophantineTuple.hasUniqueExtension_of_1_3_8.lean",
+ "type": "proof",
+ "problem": "DiophantineTuple.hasUniqueExtension_of_1_3_8",
+ "ok": true,
+ "kind": "known",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "FormalConjectures.Wikipedia.DiophantineTuple",
+ "errors": [],
+ "target": "type_of% @DiophantineTuple.hasUniqueExtension_of_1_3_8",
+ "decl": "DiophantineTuple.hasUniqueExtension_of_1_3_8",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1216839.lean:10:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1216839.lean:16:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1216839.lean:126:8: error: `sq_le_sq` has already been declared\nOMASubmission_1216839.lean:132:40: error: Function expected at\n  sq_le_sq\nbut this term has type\n  2 ^ 2 ≤ ?m.171 ^ 2 ↔ |2| ≤ |?m.171|\n\nNote: Expected a function because this term is being applied to the argument\n  (by decide)\nOMASubmission_1216839.lean:136:15: error: Function expected at\n  sq_le_sq\nbut this term has type\n  ?m.201 ^ 2 ≤ ?m.202 ^ 2 ↔ |?m.201| ≤ |?m.202|\n\nNote: Expected a function because this term is being applied to the argument\n  (show 0 ≤ 2 * x by omega)\nOMASubmission_1216839.lean:141:15: error: Function expected at\n  sq_le_sq\nbut this term has type\n  ?m.221 ^ 2 ≤ ?m.222 ^ 2 ↔ |?m.221| ≤ |?m.222|\n\nNote: Expected a function because this term is being applied to the argument\n  (show 0 ≤ y by omega)\nOMASubmission_1216839.lean:146:15: error: Function expected at\n  sq_le_sq\nbut this term has type\n  ?m.253 ^ 2 ≤ ?m.254 ^ 2 ↔ |?m.253| ≤ |?m.254|\n\nNote: Expected a function because this term is being applied to the argument\n  (show 0 ≤ 2 * y by omega)\nOMASubmission_1216839.lean:561:5: error: unknown namespace `OMA.TupleIndexFactor`\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "nt\\n  (show 0 ≤ 2 * y by omega)\\nOMASubmission_1216839.lean:561:5: error: unknown namespace `OMA.TupleIndexFactor`\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

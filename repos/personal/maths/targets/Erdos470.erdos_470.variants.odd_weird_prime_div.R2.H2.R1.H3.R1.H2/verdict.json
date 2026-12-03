@@ -1,0 +1,19 @@
+{
+ "file": "proofs/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H3.R1.H2.lean",
+ "type": "step",
+ "problem": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H3.R1.H2",
+ "ok": true,
+ "kind": "known",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Erdos470_erdos_470_variants_odd_weird_prime_div_R2_H2_R1_H3_R1",
+ "errors": [],
+ "target": "OMA.R_Erdos470_erdos_470_variants_odd_weird_prime_div_R2_H2_R1_H3_R1.H2",
+ "prerequisite": "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H3.R1.lean",
+ "needsReduction": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H3.R1",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1358391.lean:15:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1358391.lean:17:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1358391.lean:1316:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1358391.lean:2557:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1358391.lean:3385:8: warning: Docstrings should use `$ $` or `$$ $$` for math formulas instead of `\\[ \\]` or `\\( \\)`.\n\nNote: This linter can be disabled with `set_option linter.style.latex_docstring false`\nOMASubmission_1358391.lean:4021:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1358391.lean:4460:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1358391.lean:4568:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1358391.lean:4707:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1358391.lean:4810:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "o regular comments (`/- ... -/`).\\n\\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

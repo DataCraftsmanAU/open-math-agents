@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a268947.lean",
+ "type": "proof",
+ "problem": "oeis-a268947",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a268947",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a268947.main",
+ "decl": "OMA.S_oeis_a268947.main",
+ "prerequisite": "statements/oeis-a268947.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1345164.lean:214:15: warning: This simp argument is unused:\n  h0m\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h01]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1345164.lean:217:12: warning: This simp argument is unused:\n  h1m\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Ne.symm h01]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1345164.lean:238:16: warning: This simp argument is unused:\n  if_pos rfl\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [κ, if_neg (Ne.symm h01), if_neg (Ne.symm h0m), if_neg (Ne.symm h1m), Fintype.card_fin,\n    nsmul_eq_mul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1345164.lean:425:81: warning: This simp argument is unused:\n  le_refl\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Nat.reduceAdd, Nat.reduceSub, Nat.reduceLeDiff, Nat.reduceEqDiff, if_true, if_false, v1, v2, v3,\n    v4, v5, v6, v7, v8]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "se, v1, v2, v3,\\n    v4, v5, v6, v7, v8]\\n\\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

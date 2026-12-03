@@ -1,0 +1,19 @@
+{
+ "file": "proofs/Erdos396.erdos_396.R3.H2.R2.H2.R3.H3.R3.H3.R3.H3.lean",
+ "type": "step",
+ "problem": "Erdos396.erdos_396.R3.H2.R2.H2.R3.H3.R3.H3.R3.H3",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Erdos396_erdos_396_R3_H2_R2_H2_R3_H3_R3_H3_R3",
+ "errors": [],
+ "target": "OMA.R_Erdos396_erdos_396_R3_H2_R2_H2_R3_H3_R3_H3_R3.H3",
+ "prerequisite": "reductions/Erdos396.erdos_396.R3.H2.R2.H2.R3.H3.R3.H3.R3.lean",
+ "needsReduction": "Erdos396.erdos_396.R3.H2.R2.H2.R3.H3.R3.H3.R3",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_2630100.lean:10:88: warning: Variable name `m` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _m\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": " to silence this warning:\\n  [apply] _m\\n\\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

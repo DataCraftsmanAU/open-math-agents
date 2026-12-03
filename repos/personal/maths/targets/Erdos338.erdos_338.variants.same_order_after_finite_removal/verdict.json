@@ -1,0 +1,18 @@
+{
+ "file": "proofs/Erdos338.erdos_338.variants.same_order_after_finite_removal.lean",
+ "type": "proof",
+ "problem": "Erdos338.erdos_338.variants.same_order_after_finite_removal",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "FormalConjectures.ErdosProblems.«338»",
+ "errors": [],
+ "target": "type_of% @Erdos338.erdos_338.variants.same_order_after_finite_removal",
+ "decl": "Erdos338.erdos_338.variants.same_order_after_finite_removal",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "e_removal\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

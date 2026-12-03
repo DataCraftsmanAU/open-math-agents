@@ -1,0 +1,18 @@
+{
+ "file": "proofs/Erdos1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki.lean",
+ "type": "proof",
+ "problem": "Erdos1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki",
+ "ok": true,
+ "kind": "known",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "FormalConjectures.ErdosProblems.«1070»",
+ "errors": [],
+ "target": "type_of% @Erdos1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki",
+ "decl": "Erdos1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki",
+ "verdict": "rejected",
+ "reason": "timeout: over 30 minutes",
+ "log": "",
+ "exit": 1,
+ "stdout_tail": "s1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki\", \"decl\": \"Erdos1070.erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki\", \"verdict\": \"rejected\", \"reason\": \"timeout: over 30 minutes\", \"log\": \"\"}"
+}

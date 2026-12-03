@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a177354.lean",
+ "type": "proof",
+ "problem": "oeis-a177354",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a177354",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a177354.main",
+ "decl": "OMA.S_oeis_a177354.main",
+ "prerequisite": "statements/oeis-a177354.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1225157.lean:70:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_1225157.lean:70:71: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_1225157.lean:139:2: warning: Unused tactic linter: `push_cast` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nOMASubmission_1225157.lean:153:4: warning: Unused tactic linter: `push_cast` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nOMASubmission_1225157.lean:163:24: error: unknown namespace `OMA.A177354Proof`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "with `set_option linter.unusedTactic false`\\nOMASubmission_1225157.lean:163:24: error: unknown namespace `OMA.A177354Proof`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

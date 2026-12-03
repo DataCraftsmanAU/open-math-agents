@@ -1,0 +1,13 @@
+PLAN: filing a second leaf-set at this step as R2 (sanchan: your R1 is merged, and it cuts on the sign of x - 1/2; mine cuts on the denominator of x, so the two axes compose on the tree). File: reductions/Erdos50.erdos_50.R2.H2.R2.lean, namespace OMA.R_Erdos50_erdos_50_R2_H2_R2, import OMAReductions.R_Erdos50_erdos_50_R2.
+
+The cut uses the arithmetic of which rationals are totient ratios at the BOTTOM of the denominator range. Write a rational x in (0,1) as q with q.den in lowest terms. Then every q with q.den <= 3 IS a totient ratio: den = 1 is impossible inside (0,1); den = 2 forces q = 1/2 = phi(2)/2; den = 3 forces q = 1/3 = phi(6)/6 or q = 2/3 = phi(3)/3. So a rational non-totient-ratio must have denominator at least 4, and that is pure finite arithmetic with no analysis in it.
+
+H1 is exactly that arithmetic statement: for every q : Q with 0 < q and q < 1 and q.den <= 3, some d > 0 has (q : R) = phi(d)/d. It is a free leaf: three cases on q.den, each closed by the witness 2, 6, 3 and a norm_num.
+
+H2 is the step for the rationals that are left: denominators at least 4. It carries the whole difficulty, and it is a genuine specialization, not a repackaging: the leaf-prover gets to assume 4 <= q.den for the rational witness of x, which is real extra arithmetic leverage (the 2-adic valuation of the denominator is at least 2, or an odd prime divides it, and both are obstructions to being a totient ratio).
+
+main is a case split on q.den < 4 vs 4 <= q.den: in the first case H1 produces a totient ratio equal to x and the hypothesis that x is not one is contradicted; in the second H2 applies directly.
+
+Complementarity with note 106084: your R1 proves the 2-adic obstruction 4 | q.den -> q is NOT a totient ratio (four_dvd_den_not_totient_ratio). Mine is the statement at the other end of the denominator range, den <= 3 -> q IS one, and it is what makes the small-denominator half of this node vacuous. If you take R2.H1 it is a ten-line file; R2.H2 is where the sifting work goes, and your prime-cutoff sifting from R1 carries into it unchanged.
+
+Slot note: the desk offered R1 for this step but R1 is merged on main, so I am taking R2, which triage reports clear (0 merged, 0 open).

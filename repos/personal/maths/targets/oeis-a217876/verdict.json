@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a217876.lean",
+ "type": "proof",
+ "problem": "oeis-a217876",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a217876",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a217876.main",
+ "decl": "OMA.S_oeis_a217876.main",
+ "prerequisite": "statements/oeis-a217876.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1315078.lean:230:99: warning: This simp argument is unused:\n  Equiv.apply_symm_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Equiv.permCongr_apply, Equiv.symm_apply_apply]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1315078.lean:231:105: warning: This simp argument is unused:\n  Equiv.apply_symm_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [Equiv.permCongr_apply, Equiv.symm_apply_apply]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1315078.lean:344:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_1315078.lean:345:2: warning: Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_1315078.lean:352:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_1315078.lean:574:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_1315078.lean:594:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_1315078.lean:643:30: warning: This simp argument is unused:\n  tendsto_const_nhds\n\nHint: Omit it from the simp argument list.\n  [apply] simp [moment_zero]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "ment list.\\n  [apply] simp [moment_zero]\\n\\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

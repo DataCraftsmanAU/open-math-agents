@@ -1,0 +1,19 @@
+{
+ "file": "proofs/Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R2.H3.R3.H1.lean",
+ "type": "step",
+ "problem": "Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R2.H3.R3.H1",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Erdos396_erdos_396_R3_H2_R2_H2_R2_H3_R2_H3_R3",
+ "errors": [],
+ "target": "OMA.R_Erdos396_erdos_396_R3_H2_R2_H2_R2_H3_R2_H3_R3.H1",
+ "prerequisite": "reductions/Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R2.H3.R3.lean",
+ "needsReduction": "Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R2.H3.R3",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_3325432.lean:33:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\nOMA_AUDIT_ebe027ff1efc08c7d882114b3730b0ca\nOMASubmission_3325432.lean:56:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\nOMASubmission_3325432.lean:58:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`",
+ "exit": 0,
+ "stdout_tail": ": warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\\n\\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\"}"
+}

@@ -1,0 +1,19 @@
+{
+ "file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R3.H2.R1.H3.R2.H4.lean",
+ "type": "step",
+ "problem": "Erdos1052.erdos_1052.R1.H2.R1.H1.R3.H2.R1.H3.R2.H4",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R3_H2_R1_H3_R2",
+ "errors": [],
+ "target": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R3_H2_R1_H3_R2.H4",
+ "prerequisite": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R3.H2.R1.H3.R2.lean",
+ "needsReduction": "Erdos1052.erdos_1052.R1.H2.R1.H1.R3.H2.R1.H3.R2",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1468202.lean:13:127: error: Application type mismatch: The argument\n  _e\nhas type\n  ∀ (n : ℕ), Erdos1052.IsUnitaryPerfect n → 0 < n ∧ ∏ p ∈ n.primeFactors, (1 + p ^ n.factorization p) = 2 * n\nof sort `Prop` but is expected to have type\n  ℕ\nof sort `Type` in the application\n  ?m.21 ^ _e\nOMA_AUDIT_96db64ce20ed568c78258f263f04ff4a\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "ted to have type\\n  ℕ\\nof sort `Type` in the application\\n  ?m.21 ^ _e\\nOMA_AUDIT_96db64ce20ed568c78258f263f04ff4a\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

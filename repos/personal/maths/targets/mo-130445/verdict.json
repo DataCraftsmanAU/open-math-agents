@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-130445.lean",
+ "type": "proof",
+ "problem": "mo-130445",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_mo_130445",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_130445.main",
+ "decl": "OMA.S_mo_130445.main",
+ "prerequisite": "statements/mo-130445.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1270146.lean:72:14: warning: This simp argument is unused:\n  DualNumber.snd_mul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [e, t] at hcomponent\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "st.\\n  [apply] simp [e, t] at hcomponent\\n\\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

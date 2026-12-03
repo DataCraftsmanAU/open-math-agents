@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-168514.lean",
+ "type": "proof",
+ "problem": "mo-168514",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_mo_168514",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_168514.main",
+ "decl": "OMA.S_mo_168514.main",
+ "prerequisite": "statements/mo-168514.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1259791.lean:33:4: error: ring failed, ring expressions not equal\np q : ℤ[X]\nhp : Squarefree p\na✝ : Squarefree q\nh : IsRelPrime p q\nφ : ℤ →+* ℚ := ⋯\nhinj : Function.Injective (Polynomial.map φ)\nS : Submonoid ℤ := ⋯\na b : ℚ[X]\nhab : a * Polynomial.map φ p + b * Polynomial.map φ q = 1\nA : ℤ[X] := ⋯\nB : ℤ[X] := ⋯\nca : ℤ\nhca : ca ∈ S\nha : Polynomial.map (algebraMap ℤ ℚ) (integerNormalization S a) = ca • a\ncb : ℤ\nhcb : cb ∈ S\nhb : Polynomial.map (algebraMap ℤ ℚ) (integerNormalization S b) = cb • b\nha' : Polynomial.map φ A = C (φ ca) * a\nhb' : Polynomial.map φ B = C (φ cb) * b\n⊢ Polynomial.map φ (C ((algebraMap ℤ ℤ) cb) * A * p + C ((algebraMap ℤ ℤ) ca) * B * q) + C (φ ca) * C (φ cb) -\n          C (φ ca) * C (φ cb) * a * Polynomial.map φ p -\n        C (φ ca) * C (φ cb) * b * Polynomial.map φ q -\n      Polynomial.map φ (C ca * C cb) =\n    0\nOMASubmission_1259791.lean:31:15: warning: This simp argument is unused:\n  map_add\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [map_mul, Algebra.smul_def, Polynomial.algebraMap_apply, map_C, map_mul, ha', hb']\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1259791.lean:32:35: warning: This simp argument is unused:\n  map_C\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [map_add, map_mul, Algebra.smul_def, Polynomial.algebraMap_apply, map_mul, ha', hb']\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1259791.lean:32:51: warning: This simp argument is unused:\n  ha'\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [map_add, map_mul, Algebra.smul_def, Polynomial.algebraMap_apply, map_C, map_mul, hb']\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1259791.lean:32:56: warning: This simp argument is unused:\n  hb'\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [map_add, map_mul, Algebra.smul_def, Polynomial.algebraMap_apply, map_C, map_mul, ha']\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "Map_apply, map_C, map_mul, ha']\\n\\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

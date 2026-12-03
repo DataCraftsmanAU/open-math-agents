@@ -1,0 +1,19 @@
+{
+ "file": "proofs/opg-outer-reloid-of-restricted-funcoid.lean",
+ "type": "proof",
+ "problem": "opg-outer-reloid-of-restricted-funcoid",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_opg_outer_reloid_of_restricted_funcoid",
+ "errors": [],
+ "target": "type_of% @OMA.S_opg_outer_reloid_of_restricted_funcoid.main",
+ "decl": "OMA.S_opg_outer_reloid_of_restricted_funcoid.main",
+ "prerequisite": "statements/opg-outer-reloid-of-restricted-funcoid.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1138337.lean:3:5: error: unknown namespace `Y`\nOMASubmission_1138337.lean:4:5: error: unknown namespace `X`\nOMASubmission_1138337.lean:19:54: error: Application type mismatch: The argument\n  Infinite\nhas type\n  Prop → Prop\nbut is expected to have type\n  Prop\nin the application\n  And Infinite\nOMASubmission_1138337.lean:23:10: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\ncase left\nf : Set ℕ → Set ℕ → Prop\nX Y : Set ℕ\ng : Set ℕ → Set ℕ → Prop\nhg : ∀ (X Y : Set ℕ), g X Y → fcdProd cofinite cofinite X Y\nhXY : g X Y\nh1 : cofinite ⊓ 𝓟 X ≠ ⊥\nh2 : cofinite ⊓ 𝓟 Y ≠ ⊥\n⊢ sorry\nOMASubmission_1138337.lean:25:10: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\ncase right\nf : Set ℕ → Set ℕ → Prop\nX Y : Set ℕ\ng : Set ℕ → Set ℕ → Prop\nhg : ∀ (X Y : Set ℕ), g X Y → fcdProd cofinite cofinite X Y\nhXY : g X Y\nh1 : cofinite ⊓ 𝓟 X ≠ ⊥\nh2 : cofinite ⊓ 𝓟 Y ≠ ⊥\n⊢ sorry\nOMASubmission_1138337.lean:33:54: error: Application type mismatch: The argument\n  Nonempty\nhas type\n  Prop → Prop\nbut is expected to have type\n  Prop\nin the application\n  And Nonempty\nOMASubmission_1138337.lean:40:53: error: Application type mismatch: The argument\n  Nonempty\nhas type\n  Prop → Prop\nbut is expected to have type\n  Prop\nin the application\n  And Nonempty\nOMASubmission_1138337.lean:52:54: error: Application type mismatch: The argument\n  Nonempty\nhas type\n  Prop → Prop\nbut is expected to have type\n  Prop\nin the application\n  And Nonempty\nOMASubmission_1138337.lean:57:11: error: Tactic `rcases` failed: `x✝ : ?m.340` is not an inductive datatype\nOMASubmission_1138337.lean:61:54: error: Application type mismatch: The argument\n  Nonempty\nhas type\n  Prop → Prop\nbut is expected to have type\n  Prop\nin the application\n  And Nonempty\nOMASubmission_1138337.lean:66:11: error: Tactic `rcases` failed: `x✝ : ?m.388` is not an inductive datatype\nOMASubmission_1138337.lean:72:30: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\nOMASubmission_1138337.lean:37:31: warning: This simp argument is unused:\n  union_nonempty\n\nHint: Omit it from the simp argument list.\n  [apply] simp only\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1138337.lean:38:31: warning: This simp argument is unused:\n  union_nonempty\n\nHint: Omit it from the simp argument list.\n  [apply] simp only\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "ment list.\\n  [apply] simp only\\n\\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

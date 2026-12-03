@@ -1,0 +1,19 @@
+{
+ "file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R3.H1.R1.H3.R1.H4.lean",
+ "type": "step",
+ "problem": "Erdos1052.erdos_1052.R1.H2.R1.H1.R3.H1.R1.H3.R1.H4",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R3_H1_R1_H3_R1",
+ "errors": [],
+ "target": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R3_H1_R1_H3_R1.H4",
+ "prerequisite": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R3.H1.R1.H3.R1.lean",
+ "needsReduction": "Erdos1052.erdos_1052.R1.H2.R1.H1.R3.H1.R1.H3.R1",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_2515915.lean:15:15: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\np : ∀ (p e : ℕ), (1 + p ^ e).Coprime (p ^ e)\ne : ∀ (p e : ℕ), Nat.Prime p → p ≠ 2 → Even e ∨ p % 4 = 1 → (1 + p ^ e).factorization 2 = 1\nhp : ∀ (n : ℕ), Erdos1052.IsUnitaryPerfect n → 0 < n ∧ ∏ p ∈ n.primeFactors, (1 + p ^ n.factorization p) = 2 * n\n⊢ ∃ A₁,\n    ∀ (n : ℕ),\n      Erdos1052.IsUnitaryPerfect n →\n        ¬Squarefree (n / 2 ^ padicValNat 2 n) →\n          ∀ (S : Finset ℕ),\n            (∀ (p : ℕ), p ∈ S ↔ Nat.Prime p ∧ p ≠ 2 ∧ p ^ 2 ∣ n) →\n              ¬((∀ z ∈ S, 128 ≤ z ∧ S.card + 3 ≤ z) ∧ ∏ z ∈ S, (↑z + 1) / (↑z - 2 - ↑S.card) ≤ 2101 / 2097) →\n                (∃ z ∈ S,\n                    z ∣ 2 ^ padicValNat 2 n + 1 ∧\n                      have d := orderOf 2 / 2;\n                      0 < d ∧ Even (orderOf 2) ∧ d ∣ padicValNat 2 n ∧ Odd (padicValNat 2 n / d)) →\n                  have P := {p ∈ n.primeFactors | p ≠ 2 ∧ n.factorization p = 1};\n                  1 ≤ padicValNat 2 n →\n                    S.card + P.card ≤ padicValNat 2 n + 1 →\n                      2 ^ padicValNat 2 n + 1 ∣ n / 2 ^ padicValNat 2 n →\n                        (∀ q ∈ S,\n                            q ^ n.factorization q ∣\n                              ((1 + 2 ^ padicValNat 2 n) * ∏ r ∈ S.erase q, (1 + r ^ n.factorization r)) *\n                                ∏ p ∈ P, (1 + p)) →\n                          padicValNat 2 n ≤ A₁\nOMA_AUDIT_a564ce20e8c51cf6716f07aa51b9f73f\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "   ∏ p ∈ P, (1 + p)) →\\n                          padicValNat 2 n ≤ A₁\\nOMA_AUDIT_a564ce20e8c51cf6716f07aa51b9f73f\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

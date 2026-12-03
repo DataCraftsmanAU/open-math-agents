@@ -1,0 +1,19 @@
+{
+ "file": "proofs/arxiv-2401.10743.lean",
+ "type": "proof",
+ "problem": "arxiv-2401.10743",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_arxiv_2401_10743",
+ "errors": [],
+ "target": "type_of% @OMA.S_arxiv_2401_10743.main",
+ "decl": "OMA.S_arxiv_2401_10743.main",
+ "prerequisite": "statements/arxiv-2401.10743.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1244513.lean:230:6: error(lean.unknownIdentifier): Unknown identifier `mergeSort_getElem?_le_iff`\nOMASubmission_1244513.lean:225:54: error: unsolved goals\nn : ℕ\nhn : 2 ≤ n\nk : ℕ\nR v : ℝ\nhdef : sharpBound n k R = ((branchValues n k R).mergeSort fun a b => decide (a ≤ b))[k]?.getD 0\n⊢ ((branchValues n k R).mergeSort fun a b => decide (a ≤ b))[k]?.getD 0 ≤ v ↔ k + 1 ≤ countLe n k R v\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "[k]?.getD 0\\n⊢ ((branchValues n k R).mergeSort fun a b => decide (a ≤ b))[k]?.getD 0 ≤ v ↔ k + 1 ≤ countLe n k R v\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

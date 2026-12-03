@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a256012.lean",
+ "type": "proof",
+ "problem": "oeis-a256012",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a256012",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a256012.main",
+ "decl": "OMA.S_oeis_a256012.main",
+ "prerequisite": "statements/oeis-a256012.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1215471.lean:12:97: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_1215471.lean:14:5: error: unknown namespace `OMA.P_oeis_a256012`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "et_option linter.unnecessarySeqFocus false`\\nOMASubmission_1215471.lean:14:5: error: unknown namespace `OMA.P_oeis_a256012`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

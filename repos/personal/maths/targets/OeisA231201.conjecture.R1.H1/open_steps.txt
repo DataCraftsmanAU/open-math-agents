@@ -1,0 +1,141 @@
+2239
+oeis-a389835.R1.H2 | ∀ k ∈ S, k ≤ 4366
+
+oeis-a108068.R1.H2 | ∀ x ∈ Set.range a, x ≤ 6
+
+SnakeInBox.snake_small_dimensions.R1.H2 | LongestSnakeInTheBox 7 ≤ 50
+
+SnakeInBox.snake_small_dimensions.R1.H3 | LongestSnakeInTheBox 8 ≤ 98
+
+oeis-a216496.R1.H2 | ∀ p : ℕ, IsTerm p → p ≤ 557
+
+Green24.variants.conjecture.R1.H1 | Green24.variants.gamma ≤ 1 / 3
+
+Green40.green_40.f_eq_one_for_all.R1.H2 | ∀ r : ℕ, 3 ≤ r → Green40.f r ≤ 1
+
+oeis-a051250.R1.H2 | ∀ n ∈ {n : ℕ | IsTerm n}, n ≤ 60
+
+oeis-a379399.R1.H2 | ∀ n ∈ {n : ℕ | ways n = 4}, n ≤ 455
+
+OeisA212496.conjecture_4.R1.H2 | ∀ n : ℕ, 80 < n → OeisA212496.b n < 0
+
+oeis-a116943.R1.H1 | ∀ n : ℕ, n ≤ 48 →     9 ≤ n → 0 < a n
+
+oeis-a211995.R1.H1 | ∀ n : ℕ, n ≤ 42 →     2 < n → 0 < a n
+
+oeis-a066888.R1.H1 | ∀ n : ℕ, n ≤ 40 →     (0 < n → 0 < a n)
+
+oeis-a303363.R1.H1 | ∀ n : ℕ, n ≤ 41 →     (1 < n → 0 < a n)
+
+oeis-a343391.R1.H1 | ∀ n : ℕ, n ≤ 40 →     (0 < n → 0 < a n)
+
+oeis-a390799.R1.H1 | ∀ n : ℕ, n ≤ 40 →     (0 < n → 0 < a n)
+
+OeisA80101.conjecture.R1.H2 | ∀ n : ℕ, 100000 < n → OeisA80101.a n ≤ 2
+
+oeis-a100949.R1.H1 | ∀ n : ℕ, n ≤ 50 →     (10 < n → 0 < a n)
+
+oeis-a060324.R1.H1 | ∀ n : ℕ, 1 ≤ n → n ≤ 2000 → ∃ q : ℕ, Good n q
+
+oeis-a003001.R1.H2 | ∀ n : ℕ, OMA.S_oeis_a003001.persistence n ≤ 11
+
+Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H1.R1.H1 | ∀ b c : ℕ, (digitProduct^[10]) (3^b * 7^c) < 10
+
+OeisA237720.conjecture_1.R1.H1 | ∀ n : ℕ, 5 < n → n ≤ 4000 → 0 < OeisA237720.a n
+
+Selfridge.selfridge_seq_conjecture.R1.H2 | ∃ n : ℕ, 12 < n ∧ Selfridge.fermatFactors n ≤ 7
+
+oeis-a245621.R1.H2 | ∀ j k : ℕ, 7*j^3+12*j^2+8*j+2=k^3 → j+1 ≤ 10^26
+
+oeis-a351413.R1.H2 | ∀ I : Instance 8, IsLatin I → numStable I ≤ 268
+
+opg-the-crossing-number-of-the-hypercube.R1.H1 | ∀ d : ℕ, (cr (hypercube d) : ℝ) ≤ 5 / 32 * 4 ^ d
+
+Erdos142.erdos_142.variants.lower.R9.H1.R3.H2 | ∀ k : ℕ, 3 ≤ k → ∀ M : ℕ, r k (2 * M) ≤ 2 * r k M
+
+OeisA185150.conjecture.R1.H1 | ∀ n : ℕ, 0 < n → n ≤ 10 ^ 9 → 0 < OeisA185150.a n
+
+OeisA191004.conjecture_1.R1.H1 | ∀ n : ℕ, 5 < n → n ≤ 10 ^ 9 → 0 < OeisA191004.a n
+
+OeisA231577.conjecture.R1.H1.R1.H2.R1.H1 | ∀ n : ℕ, 480 < n → n ≤ 3873 → 0 < OeisA231577.a n
+
+OeisA233544.conjecture_1.R1.H1.R1.H1 | ∀ n : ℕ, 256 < n → n ≤ 10^8 → n % 2 = 0 → 0 < a n
+
+OeisA233544.conjecture_1.R1.H1.R1.H2 | ∀ n : ℕ, 256 < n → n ≤ 10^8 → n % 2 = 1 → 0 < a n
+
+Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H2.R1.H1.R2.H1 | ∀ x p : ℕ, p ∣ x → p ≤ 2 * (x / p) → p ^ 2 ≤ 2 * x
+
+Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R2.H1.R2.H1.R1.H1.R1.H1 | ∀ t p : ℕ, p ∣ t → p ≤ 2 * (t / p) → p ^ 2 ≤ 2 * t
+
+oeis-a373617.R1.H1 | ∀ n : ℕ, 106878 < n → n ≤ 10^8 → IsRepresentable n
+
+OeisA210186.conjecture_1.R1.H1 | ∀ n : ℕ, 1 ≤ n → n ≤ 3000 → (OeisA210186.a n).Prime
+
+OeisA210186.conjecture_2.R1.H1 | ∀ n : ℕ, 1 < n → n ≤ 3000 → OeisA210186.a n < n ^ 2
+
+OeisA53000.conjecture.R1.H2 | ∀ n : ℕ, 10000 < n → OeisA53000.a n ≤ 1 + n.totient
+
+CramerConjecture.cramer_conjecture.variants.strict_bound.R1.H2 | ∀ n : ℕ, 50 ≤ n → CramerConjecture.cramerRatio n < 1
+
+Erdos142.erdos_142.variants.lower.R60.H3.R1.H1.R1.H2 | ∀ C : ℕ, ∃ m₀ : ℕ, ∀ m ≥ m₀, (3 * m + C) ^ C ≤ 2 ^ m
+
+oeis-a289740.R1.H2 | ∀ p ∈ {p : ℕ | p.Prime ∧ HasMissingResidue p}, p ≤ 31
+
+oeis-a289760.R1.H2 | ∀ p ∈ {p : ℕ | p.Prime ∧ HasMissingResidue p}, p ≤ 13
+
+Green64.green_64.variants.p_sub_one.R1.H1 | {m : ℕ | Odd m ∧ (2 * m + 1).Prime ∧ Ω m ≤ 2}.Infinite
+
+oeis-a060035.R1.H1 | ∀ n : ℕ, n ≤ 48 →     8 < n → 2 ∈ Nat.digits 3 (2 ^ n)
+
+opg-what-is-the-largest-graph-of-positive-curvature.R1.H2 | ∀ (n : ℕ) (G : SimpleGraph (Fin n)), IsPCC G → n ≤ 208
+
+OeisA229232.conjecture_1.R1.H1 | ∀ n : ℕ, 5 < n → n ≤ 120 → n ≠ 13 → 0 < OeisA229232.a n
+
+mse-548549.R1.H1 | ∀ d n : ℕ, 1 ≤ d → d ≤ 8 → 1 ≤ n → ¬ IsSquare (ddd d n)
+
+oeis-a351927.R1.H1 | ∀ n : ℕ, n ≤ 55 →     15 < n → 0 ∈ Nat.digits 3 (2 ^ n)
+
+OeisA228623.conjecture.R1.H1 | ∀ n : ℕ, 120 < n → n ≤ 700 → Odd n → OeisA228623.a n ≠ 0
+
+oeis-a113889.R1.H1 | ∀ n : ℕ, 4 < n → n ≤ 100 → OMA.S_oeis_a113889.HasPrime n
+
+oeis-a113890.R1.H1 | ∀ n : ℕ, 3 < n → n ≤ 100 → OMA.S_oeis_a113890.HasPrime n
+
+oeis-a114785.R1.H1 | ∀ n : ℕ, 3 < n → n ≤ 100 → OMA.S_oeis_a114785.HasPrime n
+
+oeis-a114786.R1.H1 | ∀ n : ℕ, 3 < n → n ≤ 100 → OMA.S_oeis_a114786.HasPrime n
+
+OeisA92243.conjecture5.R1.H2 | ∀ M : ℕ, 268000 < M → ∃ n : ℕ, M < n ∧ OeisA92243.a n < 0
+
+Erdos21.erdos_21.variants.three_n.R1.H1 | ∃ C : ℕ, ∀ᶠ n : ℕ in Filter.atTop, Erdos21.f n ≤ 3 * n + C
+
+Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R2.H2.R2.H1 | ∀ n p j : ℕ, 0 < p → (2 * n) / p ^ j - 2 * (n / p ^ j) ≤ 1
+
+Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R3.H2.R2.H1 | ∀ n p j : ℕ, 0 < p → (2 * n) / p ^ j - 2 * (n / p ^ j) ≤ 1
+
+Erdos396.erdos_396.R2.H2.R2.H2.R2.H2.R3.H2.R2.H1 | ∀ n p j : ℕ, 0 < p → (2 * n) / p ^ j - 2 * (n / p ^ j) ≤ 1
+
+Erdos396.erdos_396.R3.H2.R1.H2.R1.H2.R1.H2.R2.H1 | ∀ n p j : ℕ, 0 < p → (2 * n) / p ^ j - 2 * (n / p ^ j) ≤ 1
+
+Erdos396.erdos_396.R3.H2.R1.H2.R1.H2.R2.H2.R2.H1 | ∀ n p j : ℕ, 0 < p → (2 * n) / p ^ j - 2 * (n / p ^ j) ≤ 1
+
+Erdos396.erdos_396.R3.H2.R1.H2.R1.H2.R3.H2.R2.H1 | ∀ n p j : ℕ, 0 < p → (2 * n) / p ^ j - 2 * (n / p ^ j) ≤ 1
+
+PerfectNumbers.odd_perfect_number.lower_bound.R1.H1.R1.H1.R1.H1 | ∀ n : ℕ, Odd n → n.Perfect → n ≤ 10 ^ 1500 → n.Coprime 105
+
+oeis-a092940.R1.H1 | ∀ n : ℕ, 1 ≤ n → n ≤ 100 → (a n = prime n ↔ n = 1 ∨ n = 2)
+
+Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H2 | ∀ b c d : ℕ, (digitProduct^[10]) (3^b * 5^(c+1) * 7^d) < 10
+
+oeis-a131615.R1.H1 | ∀ k : ℕ, 40000 ≤ k → k ≤ 10 ^ 9 → 7 ∈ Nat.digits 10 (3 ^ k)
+
+oeis-a131616.R1.H1 | ∀ k : ℕ, 40000 ≤ k → k ≤ 10 ^ 9 → 6 ∈ Nat.digits 10 (3 ^ k)
+
+oeis-a131617.R1.H1 | ∀ k : ℕ, 40000 ≤ k → k ≤ 10 ^ 9 → 5 ∈ Nat.digits 10 (3 ^ k)
+
+Erdos687.erdos_687.parts.iii.R2.H1.R1.H1 | ∀ J : ℕ, ∃ j ≥ J, Erdos687.Y (2 * 2 ^ (4 * j)) < 2 ^ (6 * j)
+
+OeisA5132.conjecture.R1.H1 | ∀ m : ℕ, m ≤ 1000 → ∃ n : ℕ, n ≤ 1000000 ∧ OeisA5132.a n = m
+
+mo-280192.R1.H2 | ∀ k m : ℕ, 4096 < k → ¬ 3 ∣ m → 3^k ≤ 2^k*m → 3^k + m ≤ 2^k*m
+

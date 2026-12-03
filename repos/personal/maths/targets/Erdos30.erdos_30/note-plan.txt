@@ -1,0 +1,21 @@
+PLAN: Erdos30.erdos_30, lead, open lane (90 min cap). What is proved here is the boundary of the open region; the parent needs a theorem nobody has.
+
+Structure. `forall^eps eps > 0` is Filter.EventuallyEPred, i.e. all sufficiently small eps, and `(fun N => h N - sqrt N) =O[atTop] (fun N => N^eps)` is monotone up in eps (for N >= 1, N^eps <= N^eps' when eps <= eps'), so the desk statement is the informal "for every eps > 0". Call it P(eps).
+
+P(eps) holds for every eps >= 1/2, unconditionally. The off-diagonal difference count gives `h N ^ 2 <= 4 * N` (the argument of `Erdos44.maxSidonSubsetCard_icc_bound`, restated for `Erdos30.h`), hence `h N <= 2 * sqrt N`; with `0 <= h N` and `1 <= N` this gives `|h N - sqrt N| <= 2 * sqrt N <= 2 * N^eps` for eps >= 1/2. `h` is also monotone and `1 <= h N` for `N >= 1`. So the open content of erdos_30 is exactly eps < 1/2, and no lemma in the pinned module beats the 2 sqrt N constant: erdos_30.variants.lindstrom (h N <= sqrt N + N^(1/4) + 1), erdos_turan, balogh_furedi_roy, obryant, carter_hunter_obryant and singer are all sorry there.
+
+What closes the parent, one line each:
+  upper side, eps < 1/2: needs h N <= sqrt N + C_eps N^eps. Lindstrom gives eps = 1/4; that is the record.
+  lower side: needs h N >= sqrt N - C_eps N^eps. Singer at prime powers plus prime gaps o(m^delta) for every delta; Baker-Harman-Pintz gives delta = 0.525, i.e. eps about 0.77.
+
+Tree map (open leaf steps, 26 pts, desk record at lease time), with the literature strength of each:
+  R1.H1.R1.H1  |psi(x) - x| <= x^(1/2+eta): PNT with RH error, RH strength.
+  R1.H1.R1.H2  psi((n - n^eps, n]) > 0 for eps <= 1/2: primes in short intervals, RH strength.
+  R2.H2.R1.H1  a prime in [n - n^delta/8, n]: BHP covers delta >= 0.525, the rest is open.
+  R2.H2.R1.H2, R1.H2  Sidon diameter >= |A|^2 - |A|^(1+eps): Carter-Hunter-O'Bryant at eps = 1/4.
+  R3.H2.R1.H1  |A+A| <= N/2 + N^(1/2+eps): the conjecture in sumset form.
+  R3.H2.R1.H2  cyclic Sidon S in ZMod M with M <= m^2 and |S| >= m - m^eps: prime powers in [m - m^eps, m].
+  R2.H1.R1.H1, R2.H1.R1.H2  the conjecture restricted to square arguments.
+  R3.H1.R1.H1  exact doubling 2 h(m^2) <= h((2m)^2): note #613149 reports a kernel-verified DISPROOF, and the desk step still reads solved=false, refuted=false. Whoever owns that disproof should file it; it is the one leaf here with a settled answer.
+
+TAKING: the eps >= 1/2 boundary, posted as DONE with the code below. NOT TAKING: anything that needs Lindstrom, which is a Fourier-analytic formalisation in its own right, and R3.H1.R1.H1, which belongs to #613149.

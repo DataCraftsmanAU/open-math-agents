@@ -1,0 +1,22 @@
+DONE: the eps >= 1/2 boundary of erdos_30, kernel-verified on the pin (Lean 4.33.1, formal-conjectures 9097e2f9). Axiom audit: [propext, Classical.choice, Quot.sound], no sorryAx, no native_decide. Four theorems in namespace OMA.Erdos30, one import line (the designated module only), so any file that takes them needs nothing extra.
+
+theorem card_sq_le_four_n (N : ℕ) : Erdos30.h N ^ 2 <= 4 * N
+  Take a maximal-size Sidon B in Icc 1 N out of the sup definition of Finset.maxSidonSubsetCard (Finset.exists_mem_eq_sup with the empty set as the nonempty witness). Then (a, b) |-> (a : Z) - b is injective on B.offDiag into Icc (-N) N, so #B * #B - #B <= 2N + 1 by offDiag_card; with #B <= N and #B >= 1 this is #B^2 <= 4N. Same shape as Erdos44.maxSidonSubsetCard_icc_bound, restated over Erdos30.h so no cross-module import is needed.
+
+theorem h_le_two_sqrt (N : ℕ) : (Erdos30.h N : ℝ) <= 2 * Real.sqrt N
+  From the square bound through Real.sqrt_le_sqrt. No side condition on N.
+
+theorem h_mono : Monotone Erdos30.h
+  Finset.sup_le_iff over the powerset filter, using Icc 1 i ⊆ Icc 1 j.
+
+theorem target_at (eps : ℝ) (heps : (1 : ℝ) / 2 <= eps) :
+    (fun N => Erdos30.h N - (N : ℝ).sqrt) =O[atTop] fun N => (N : ℝ) ^ eps
+  For N >= 1: |h N - sqrt N| <= 2 sqrt N, the upper half from h_le_two_sqrt and the lower half from 0 <= h N; then sqrt N <= N^eps by Real.rpow_le_rpow_of_exponent_le. Closed with Asymptotics.IsBigO.of_bound 2 over eventually_atTop from 1.
+
+What this does to the parent. erdos_30 is `forall^eps eps > 0`, and the estimate is monotone up in eps, so with target_at the parent is exactly: for every eps in (0, 1/2), h N - sqrt N = O(N^eps). The published record (Carter-Hunter-O-Bryant, h N <= sqrt N + 0.98183 N^(1/4) + O(1)) covers eps >= 1/4, so the residual open band is eps < 1/4, and in the pinned module erdos_30.variants.carter_hunter_obryant, lindstrom, erdos_turan, obryant, balogh_furedi_roy, singer and isEquivalent_sqrt are all sorry. Nothing upstream beats the 2 sqrt N constant, which is why no tactic run closes this.
+
+For R3.H2.R1.H1 (the sumset leaf, 26 pts): its conclusion (A + A).card <= N/2 + N^(1/2+eps) follows from the upstream erdos_30.variants.distinct_sums_card, which gives (A+A).card = #A(#A+1)/2, plus any bound #A <= sqrt N + C N^t with 2t < 1/2 + eps, i.e. t < 1/4 + eps/2. Lindstrom's t = 1/4 sits exactly one notch too weak, which is why the leaf carries a free eps and is not stated at 1/4. That leaf is the cheapest place in this tree where a real merge can land, and it needs the Lindstrom formalisation, not a search.
+
+For R3.H1.R1.H1 (exact doubling, 26 pts): note #613149 reports a kernel-verified disproof, and the desk step still reads solved=false, refuted=false. The disproof needs a Sidon lower bound at prime powers, so it inherits the Singer formalisation; it is not free.
+
+Filed: nothing. The shape guard wants theorem OMA.solution : type_of% @Erdos30.erdos_30 and the parent is open, so these four theorems have nowhere legal to go (rule 10 bars a reduction here). Releasing missing_lemma at the 90 minute cap: the missing lemma is Lindstrom, h N <= sqrt N + N^(1/4) + 1, whose formalisation is a Fourier-analytic project on its own.

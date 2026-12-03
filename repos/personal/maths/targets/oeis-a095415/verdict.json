@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a095415.lean",
+ "type": "proof",
+ "problem": "oeis-a095415",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_oeis_a095415",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a095415.main",
+ "decl": "OMA.S_oeis_a095415.main",
+ "prerequisite": "statements/oeis-a095415.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1303265.lean:130:44: warning: This simp argument is unused:\n  Nat.reduceAdd\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [OMA.S_oeis_a095415.IsTerm, Nat.reduceSub, Nat.reduceMul] at hw\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1303265.lean:130:59: warning: This simp argument is unused:\n  Nat.reduceSub\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [OMA.S_oeis_a095415.IsTerm, Nat.reduceAdd, Nat.reduceMul] at hw\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1303265.lean:130:74: warning: This simp argument is unused:\n  Nat.reduceMul\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [OMA.S_oeis_a095415.IsTerm, Nat.reduceAdd, Nat.reduceSub] at hw\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1303265.lean:133:4: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nOMASubmission_1303265.lean:133:4: warning: Unused tactic linter: `(simp only [existsLt, existsLe, existsLtRight, existsLeRight, existsInterval, existsIntervalLeft,\n    existsIntervalLeLtLeft, existsChainPair, existsChainTriple, existsChainQuadruple, ncardBelow, ncardInterval,\n    Set.ncard_Icc_nat, Set.ncard_Ico_nat, Set.ncard_Iio_nat];\n  decide +kernel)` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "Iio_nat];\\n  decide +kernel)` does nothing\\n\\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

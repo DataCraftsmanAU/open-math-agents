@@ -1,0 +1,24 @@
+{
+ "file": "reductions/Erdos592.erdos_592.R1.lean",
+ "type": "reduction",
+ "problem": "Erdos592.erdos_592.R1",
+ "hypotheses": [
+  "∀ β : Ordinal.{u}, β.card ≤ ℵ₀ -> β ≤ 2 ∨ (∃ γ : Ordinal.{u}, β = ω ^ γ) -> OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3",
+  "∀ β : Ordinal.{u}, β.card ≤ ℵ₀ -> OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 -> β ≤ 2 ∨ (∃ γ : Ordinal.{u}, β = ω ^ γ)",
+  "erdos_592.answer = fun β : Ordinal.{u} => β ≤ 2 ∨ ∃ γ : Ordinal.{u}, β = ω ^ γ"
+ ],
+ "module": "OMAReductions.R_Erdos592_erdos_592_R1",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.R_Erdos592_erdos_592_R1.main",
+ "imports": "FormalConjectures.ErdosProblems.«592»",
+ "errors": [],
+ "target": "type_of% @Erdos592.erdos_592",
+ "decl": "Erdos592.erdos_592",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1101269.lean:23:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1101269.lean:24:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1101269.lean:46:67: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  HPow Ordinal.{u_4} Ordinal.{u} ?m.19\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nOMASubmission_1101269.lean:47:16: error: Application type mismatch: The argument\n  β\nhas type\n  Ordinal.{u_4}\nof sort `Type (u_4 + 1)` but is expected to have type\n  Ordinal.{u_3}\nof sort `Type (u_3 + 1)` in the application\n  congrFun h3 β\nOMASubmission_1101269.lean:49:8: error: Function expected at\n  ?h2\nbut this term has type\n  ?m.30\n\nNote: Expected a function because this term is being applied to the argument\n  β\nOMASubmission_1101269.lean:44:0: error: AddConstAsyncResult.commitConst: constant has level params [u, u_1, u_2, u_3, u_4] but expected [u_1, u_2, u_3, u_4]\nOMASubmission_1101269.lean:49:16: error: unexpected token ','; expected command\nOMASubmission_1101269.lean:53:0: error: (kernel) unknown constant 'OMA.R_Erdos592_erdos_592_R1.main'\n'OMA.R_Erdos592_erdos_592_R1.main' does not depend on any axioms",
+ "exit": 1,
+ "stdout_tail": "ed token ','; expected command\\nOMASubmission_1101269.lean:53:0: error: (kernel) unknown constant 'OMA.R_Erdos592_erdos_592_R1.main'\\n'OMA.R_Erdos592_erdos_592_R1.main' does not depend on any axioms\"}"
+}

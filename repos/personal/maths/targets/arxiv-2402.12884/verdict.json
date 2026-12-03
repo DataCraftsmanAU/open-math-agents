@@ -1,0 +1,8 @@
+{
+ "verdict": "PREFLIGHT",
+ "id": "arxiv-2402.12884",
+ "file": "tmp/shorten/arxiv-2402.12884.lean",
+ "problems": [
+  "banned form: open Classical (use open scoped Classical)"
+ ]
+}

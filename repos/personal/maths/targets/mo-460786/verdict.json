@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-460786.lean",
+ "type": "proof",
+ "problem": "mo-460786",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_mo_460786",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_460786.main",
+ "decl": "OMA.S_mo_460786.main",
+ "prerequisite": "statements/mo-460786.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "0786.lean\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

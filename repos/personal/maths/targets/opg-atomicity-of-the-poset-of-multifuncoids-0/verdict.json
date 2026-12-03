@@ -1,0 +1,19 @@
+{
+ "file": "proofs/opg-atomicity-of-the-poset-of-multifuncoids-0.lean",
+ "type": "proof",
+ "problem": "opg-atomicity-of-the-poset-of-multifuncoids-0",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_opg_atomicity_of_the_poset_of_multifuncoids_0",
+ "errors": [],
+ "target": "type_of% @OMA.S_opg_atomicity_of_the_poset_of_multifuncoids_0.main",
+ "decl": "OMA.S_opg_atomicity_of_the_poset_of_multifuncoids_0.main",
+ "prerequisite": "statements/opg-atomicity-of-the-poset-of-multifuncoids-0.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "ds-0.lean\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

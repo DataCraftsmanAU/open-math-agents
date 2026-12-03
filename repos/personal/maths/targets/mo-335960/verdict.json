@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-335960.lean",
+ "type": "proof",
+ "problem": "mo-335960",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_mo_335960",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_335960.main",
+ "decl": "OMA.S_mo_335960.main",
+ "prerequisite": "statements/mo-335960.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMA_AUDIT_64bb5d5224baa77ee03d701f80e6a01f\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": " \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"OMA_AUDIT_64bb5d5224baa77ee03d701f80e6a01f\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

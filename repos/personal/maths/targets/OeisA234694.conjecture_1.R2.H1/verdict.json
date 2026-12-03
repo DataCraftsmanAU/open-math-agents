@@ -1,0 +1,19 @@
+{
+ "file": "proofs/OeisA234694.conjecture_1.R2.H1.lean",
+ "type": "step",
+ "problem": "OeisA234694.conjecture_1.R2.H1",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_OeisA234694_conjecture_1_R2",
+ "errors": [],
+ "target": "OMA.R_OeisA234694_conjecture_1_R2.H1",
+ "prerequisite": "reductions/OeisA234694.conjecture_1.R2.lean",
+ "needsReduction": "OeisA234694.conjecture_1.R2",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1680251.lean:7:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1680251.lean:13:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1680251.lean:19:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMA_AUDIT_63b649a9f43d9532267c60fdc0c74422\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "his linter can be disabled with `set_option linter.style.moduleDocstring false`\\nOMA_AUDIT_63b649a9f43d9532267c60fdc0c74422\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

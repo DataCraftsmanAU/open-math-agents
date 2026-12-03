@@ -1,0 +1,18 @@
+{
+ "file": "proofs/Green39.green_39.variant_101.lean",
+ "type": "proof",
+ "problem": "Green39.green_39.variant_101",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "FormalConjectures.GreensOpenProblems.«39»",
+ "errors": [],
+ "target": "type_of% @Green39.green_39.variant_101",
+ "decl": "Green39.green_39.variant_101",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1279102.lean:5960:0: error: cannot omit referenced section variable `inst✝`\nOMASubmission_1279102.lean:6525:8: warning: declaration uses `sorry`\nOMASubmission_1279102.lean:6527:53: warning: Variable name `hR` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hR\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nOMASubmission_1279102.lean:6528:5: warning: Variable name `hL` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hL\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nOMASubmission_1279102.lean:6533:2: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nOMASubmission_1279102.lean:6534:2: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nOMASubmission_1279102.lean:6532:2: warning: Unused tactic linter: `apply Stage.outputContainer_mem` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nOMASubmission_1279102.lean:6533:2: warning: Unused tactic linter: `· simpa using hR` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nOMASubmission_1279102.lean:6534:2: warning: Unused tactic linter: `·\n  intro word hw\n  obtain ⟨source, hsource, rfl⟩ := List.mem_map.mp hw\n  exact ⟨(encodeFittingWord_length hσ source).trans_le (hL source hsource), fun _ _ => mem_univ _⟩` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": " _ _ => mem_univ _⟩` does nothing\\n\\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

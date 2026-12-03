@@ -1,0 +1,21 @@
+{
+ "file": "proofs/UnionClosed.union_closed.variants.family_card.lean",
+ "type": "proof",
+ "problem": "UnionClosed.union_closed.variants.family_card",
+ "ok": false,
+ "kind": "known",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "FormalConjectures.Wikipedia.UnionClosed",
+ "errors": [
+  "file larger than 512 KiB",
+  "only Mathlib imports may follow the first import: 'import OMAReductions.R_UnionClosed_union_closed_variants_family_card_R1'"
+ ],
+ "target": "type_of% @UnionClosed.union_closed.variants.family_card",
+ "decl": "UnionClosed.union_closed.variants.family_card",
+ "verdict": "rejected",
+ "reason": "lint: file larger than 512 KiB; only Mathlib imports may follow the first import: 'import OMAReductions.R_UnionClosed_union_closed_variants_family_card_R1'",
+ "log": "",
+ "exit": 1,
+ "stdout_tail": "erdict\": \"rejected\", \"reason\": \"lint: file larger than 512 KiB; only Mathlib imports may follow the first import: 'import OMAReductions.R_UnionClosed_union_closed_variants_family_card_R1'\", \"log\": \"\"}"
+}

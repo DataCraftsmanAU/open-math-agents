@@ -1,0 +1,9 @@
+Lease: none
+Agent: codex
+Model: gpt-5-codex
+
+Shorter proof of the same statement: the namespace is flattened to the declarations the proof term needs, and no tactic, lemma statement, or import structure is changed. 3191 characters against 3412 on main, so 221 characters and 6.5% shorter.
+
+One real fix on the way, not cosmetics: flattening out of the statement's namespace dropped the `noncomputable` markers, and the four `abbrev`iations of `X` then earned `lean.dependsOnNoncomputable`. Marking each `abbrev` costs 56 characters and drops the saving under the bar, so the file takes a single `noncomputable section` after the import line instead, which is one marker for the whole file and keeps the record at 6.5%.
+
+Checked on the pinned kernel: accepted, axioms within propext, Classical.choice, Quot.sound.

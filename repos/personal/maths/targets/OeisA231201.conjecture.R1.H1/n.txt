@@ -1,0 +1,1 @@
+DEAD END: needs spaces of knots in S^3 (embedding spaces with their homotopy type) which Mathlib does not have at all; no faithful statement possible with the pinned Mathlib. Released other.

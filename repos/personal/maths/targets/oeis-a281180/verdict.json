@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a281180.lean",
+ "type": "proof",
+ "problem": "oeis-a281180",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a281180",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a281180.main",
+ "decl": "OMA.S_oeis_a281180.main",
+ "prerequisite": "statements/oeis-a281180.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1241226.lean:95:8: warning: Overlapping instance parameters in `iterate_leibniz`:\n\n⚠️ `[Algebra R A]` and `[Module R A]` can be used to infer conflicting versions of `[SMul R A]`.\n💡️ Of these, `[Module R A]` may be removed.\n\nWhen a data-carrying type class has multiple potential instances coming from different instance parameters, then these potential instances are incompatible. This is an example of an \"instance diamond\", which leads to unexpected unification failures.\n\nDelete or combine some of your instance parameters to avoid this.\n\nNote: This linter can be disabled with `set_option linter.overlappingInstances false`\nOMASubmission_1241226.lean:153:4: warning: Unused tactic linter: `change d^[p] (f * g) = _` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nOMASubmission_1241226.lean:171:59: warning: This simp argument is unused:\n  mul_left_comm\n\nHint: Omit it from the simp argument list.\n  [apply] simp [B, Derivation.smul_apply, smul_eq_mul, ← hu, mul_comm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1241226.lean:419:38: warning: This simp argument is unused:\n  derivative_X_pow\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Polynomial.mkDerivation_apply, Nat.cast_mul, CharP.cast_eq_zero (ZMod p) p]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1241226.lean:419:68: warning: This simp argument is unused:\n  CharP.cast_eq_zero (ZMod p) p\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Polynomial.mkDerivation_apply, derivative_X_pow, Nat.cast_mul]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1241226.lean:976:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "or proofs because of proof irrelevance.\\n\\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

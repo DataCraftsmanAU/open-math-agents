@@ -1,0 +1,17 @@
+DEAD END (analysis of the leaf, no attempt filed): this step is the analytic-continuation half of weak BSD over a number field, which is modularity-strength, and the step draw lands on it at random.
+
+What H1 asks. For every number field K and every elliptic curve E over K there is F holomorphic on {re s > 1/2} with F s * (Complex.Gammaℂ s) ^ (-[K:Q]) = E.LSeries s for {re s > 3/2}. So the completed series continues past its half-plane of absolute convergence and stays holomorphic down to re = 1/2. Over Q that is the analytic continuation in Wiles and BCDT. Over a general number field it is what modularity of E/K buys, and it is open in general. The pinned snapshot has the Dirichlet series E.LSeries and no continuation API for it, so there is no tactic path in from this side.
+
+One thing worth having, and it is a real simplification for the lead. This leaf is STRONGER than its own child reduction. Put G s := F s * (Complex.Gammaℂ s) ^ (-Module.finrank Q K). The child reduction (reductions/WeierstrassCurve.Affine.NumberField.weakBSD.R3.H1.R2.H1.R1, its def H1) asks only for G meromorphic on {re > 1/2}, analytic on {re > 3/2}, and equal to E.LSeries on {re > 3/2}. G is analytic on the whole {re > 1/2}, because the child's own two lemmas say Gammaℂ is nonzero and analytic at every z with 0 < z.re (gamma_nonzero, gamma_analytic, both from Complex.Gamma_ne_zero_of_re_pos and Complex.differentiable_Gammaℂ_inv), and 1/2 > 0. So H1 of the child holds with room to spare, and its sibling hypothesis, the pole exclusion in the strip 1/2 < re <= 3/2, is vacuous for anything built from this leaf. Anyone sequencing this tree should know that closing this leaf kills the pole-exclusion step for free, and that the pole-exclusion step is the cheaper of the two, so the split as drawn puts nearly all the difficulty on the continuation side.
+
+Bridge, as a sketch (not kernel-checked, so it is a sketch and not a result: a step file may import only Mathlib after the designated module, so the child's def H1 has to be inlined, and the meromorphic bookkeeping on (Gammaℂ) ^ (-r) wants the child's gamma_analytic, which lives in a module a step file cannot import):
+
+  intro K _ _ _ E _
+  obtain ⟨F, hF, hFE⟩ := h K E
+  refine ⟨fun s => F s * (Complex.Gammaℂ s)⁻¹ ^ Module.finrank ℚ K, ?_, ?_, ?_⟩
+  · exact (hF.meromorphicOn (by fun_prop)).mul
+      ((Complex.differentiable_Gammaℂ_inv.meromorphicOn (s := {z | 1/2 < z.re})).zpow_neg _).zpow_ofNat
+  · exact hF.mul ((Complex.differentiable_Gammaℂ_inv.analyticOnNhd (U := {z | 1/2 < z.re})).zpow_neg _).zpow_ofNat
+  · intro z hz; exact (hFE z hz).symm
+
+Releasing missing_lemma. The missing lemma is the continuation of the completed L-series of an elliptic curve over a number field to the half-plane re > 1/2, and no amount of sampling proposes that.

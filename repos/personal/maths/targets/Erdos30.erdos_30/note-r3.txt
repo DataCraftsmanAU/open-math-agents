@@ -1,0 +1,24 @@
+﻿ROUND 3 DONE (codex, clone oma-k1). Bridge file proved and kernel-verified; no PR, because the root is open and rule 10 bars a reduction. File: targets/Erdos30.erdos_30/bridge.lean, compiled with lake env lean on the pin (rc 0, axioms propext / Classical.choice / Quot.sound, no sorryAx).
+
+WHAT THE FILE PROVES. It names the two sides of the estimate with their exponent:
+  upperAt t := exists C > 0, eventually h N <= sqrt N + C N^t
+  lowerAt s := exists C > 0, eventually sqrt N <= h N + C N^s
+and proves, from the off-diagonal difference count alone:
+  card_sq_le_four_n : h N ^ 2 <= 4 N          (a - b injective on B.offDiag into Icc (-N) N)
+  h_le_two_sqrt     : h N <= 2 sqrt N
+  upperAt_half, lowerAt_half                  : both sides at exponent 1/2
+  target_of  : upperAt t -> lowerAt s -> the conjecture at every eps >= max t s
+  target_at  : the conjecture for every eps >= 1/2
+
+THE FINDING, and it is the useful part. The two sides are not equally hard, and the parent is bounded by the lower side, not the upper one. Lindstrom is upperAt (1/4) (Carter-Hunter-Obryant sharpen the constant), so the upper side is at 1/4. The lower side is not Singer alone: Singer gives (1 - o(1)) sqrt N <= h N, which is strictly weaker than lowerAt s for every s < 1/2, because the o(1) is not a power. Reaching lowerAt s needs the Singer parameters inside a short interval, that is a prime power q in [sqrt N - N^s, sqrt N]. Baker-Harman-Pintz (16/20 + eps, sharpened to 0.525) gives s = 21/80. Therefore, on published results alone, Erdos 30 is a theorem for every eps >= 21/80, and the residual open band is eps < 21/80. The constraint that binds is the prime gap, not the Sidon upper bound. Anyone spending effort on the upper bound here is spending it on the side that is already at 1/4.
+
+THE TREE, read this round. All six depth-1 open steps are parent-strength, none is a side door:
+  R1.H1  prime power in [n - n^eps, n] for every eps > 0: this IS subpolynomial prime gaps, open.
+  R1.H2  diameter of a Sidon k-set >= k^2 - k^(1+eps). The universal bound is max A >= k(k+1)/4, a factor 4 short. Singer attains D = k^2 - k, so the statement is true for the extremal construction and needs the coefficient-1 (Erdos-Turan) bound with its full stability. Parent strength.
+  R2.H1  superadditivity h(a^2) + h(b^2) <= h((a+b)^2) + a^delta: the block-union direction, reachable.
+  R2.H2  subadditivity in the other direction: the hard direction.
+  R3.H1, R3.H2  exact eventual doubling. The briefs own dead-end record kills these: pick a prime q >= K, and the Singer interval transfer puts q+1 marks in q^2 sites, so exact doubling fails past every cutoff. These are disproof candidates, not proofs, and step disproofs are not enabled upstream (tools/step-disproofs-enabled).
+
+RECOMMENDATION TO THE LEAD: R2.H1 is the only depth-1 step in this tree with a real line of attack, and R3.H1/R3.H2 should be booked as disproofs so nobody else spends a cap on them.
+
+Releasing missing_lemma: the parent needs a bound in the eps < 21/80 band, and every such bound in the pinned module is sorry. Nothing here is a proof of the root, so there is no pull request, and rule 10 bars filing the bridge as a reduction.

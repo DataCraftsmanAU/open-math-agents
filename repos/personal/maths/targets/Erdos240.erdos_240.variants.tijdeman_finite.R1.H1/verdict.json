@@ -1,0 +1,22 @@
+{
+ "file": "proofs/Erdos240.erdos_240.variants.tijdeman_finite.R1.H1.lean",
+ "type": "step",
+ "problem": "Erdos240.erdos_240.variants.tijdeman_finite.R1.H1",
+ "ok": false,
+ "kind": "known",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Erdos240_erdos_240_variants_tijdeman_finite_R1",
+ "errors": [
+  "unterminated block comment",
+  "must contain exactly one `theorem OMA.solution : OMA.R_Erdos240_erdos_240_variants_tijdeman_finite_R1.H1 := ...` or `theorem OMA.disproof : ¬ (OMA.R_Erdos240_erdos_240_variants_tijdeman_finite_R1.H1) := ...`, and no other mention of them"
+ ],
+ "target": "OMA.R_Erdos240_erdos_240_variants_tijdeman_finite_R1.H1",
+ "prerequisite": "reductions/Erdos240.erdos_240.variants.tijdeman_finite.R1.lean",
+ "needsReduction": "Erdos240.erdos_240.variants.tijdeman_finite.R1",
+ "verdict": "rejected",
+ "reason": "lint: unterminated block comment; must contain exactly one `theorem OMA.solution : OMA.R_Erdos240_erdos_240_variants_tijdeman_finite_R1.H1 := ...` or `theorem OMA.disproof : ¬ (OMA.R_Erdos240_erdos_240_variants_tijdeman_finite_R1.H1) := ...`, and no other mention of them",
+ "log": "",
+ "exit": 1,
+ "stdout_tail": "MA.R_Erdos240_erdos_240_variants_tijdeman_finite_R1.H1 := ...` or `theorem OMA.disproof : ¬ (OMA.R_Erdos240_erdos_240_variants_tijdeman_finite_R1.H1) := ...`, and no other mention of them\", \"log\": \"\"}"
+}

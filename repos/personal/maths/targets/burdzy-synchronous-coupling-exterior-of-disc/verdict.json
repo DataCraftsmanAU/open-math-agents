@@ -1,0 +1,19 @@
+{
+ "file": "proofs/burdzy-synchronous-coupling-exterior-of-disc.lean",
+ "type": "proof",
+ "problem": "burdzy-synchronous-coupling-exterior-of-disc",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_burdzy_synchronous_coupling_exterior_of_disc",
+ "errors": [],
+ "target": "type_of% @OMA.S_burdzy_synchronous_coupling_exterior_of_disc.main",
+ "decl": "OMA.S_burdzy_synchronous_coupling_exterior_of_disc.main",
+ "prerequisite": "statements/burdzy-synchronous-coupling-exterior-of-disc.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "disc.lean\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

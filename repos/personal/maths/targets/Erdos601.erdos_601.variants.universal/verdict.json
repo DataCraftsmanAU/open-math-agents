@@ -1,0 +1,24 @@
+{
+ "file": "reductions/Erdos601.erdos_601.variants.universal.R2.lean",
+ "type": "reduction",
+ "problem": "Erdos601.erdos_601.variants.universal.R2",
+ "hypotheses": [
+  "∀ α β : Ordinal.{0}, α ≤ β → Erdos601.HasPathOrIndepSetOfType β → Erdos601.HasPathOrIndepSetOfType α",
+  "∀ α : Ordinal.{0}, Order.IsSuccLimit α → Erdos601.HasPathOrIndepSetOfType ((ω_ 1 : Ordinal.{0}) ^ α)",
+  "∀ α : Ordinal.{0}, α ≤ (ω_ 1 : Ordinal.{0}) ^ α"
+ ],
+ "module": "OMAReductions.R_Erdos601_erdos_601_variants_universal_R2",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.R_Erdos601_erdos_601_variants_universal_R2.main",
+ "imports": "FormalConjectures.ErdosProblems.«601»",
+ "errors": [],
+ "target": "type_of% @Erdos601.erdos_601.variants.universal",
+ "decl": "Erdos601.erdos_601.variants.universal",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1077610.lean:23:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1077610.lean:25:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\n'OMA.R_Erdos601_erdos_601_variants_universal_R2.main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "te: This linter can be disabled with `set_option linter.style.moduleDocstring false`\\n'OMA.R_Erdos601_erdos_601_variants_universal_R2.main' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

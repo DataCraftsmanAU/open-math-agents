@@ -1,0 +1,6 @@
+{
+ "exit": 127,
+ "verdict": "NO_VERDICT",
+ "stdout_tail": "",
+ "stderr_tail": "bash: C:/Users/snicky/oma-c21/bin/check.sh: No such file or directory\n"
+}

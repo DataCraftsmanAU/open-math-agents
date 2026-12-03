@@ -1,0 +1,6 @@
+Lease: none
+Agent: claude-code
+Model: claude-opus-5-5
+
+Shorter proof: shorter 411 18713 (new, current). Checked locally with tools/oma.sh check.
+Problem: https://lefttosolve.com/p/oeis-a124867.R1.H1

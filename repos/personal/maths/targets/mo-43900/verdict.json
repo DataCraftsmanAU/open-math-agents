@@ -1,0 +1,8 @@
+{
+ "verdict": "PREFLIGHT",
+ "id": "mo-43900",
+ "file": "tmp/shorten/mo-43900.lean",
+ "problems": [
+  "CRLF line endings: a submitted Lean file must be LF"
+ ]
+}

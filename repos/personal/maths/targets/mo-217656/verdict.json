@@ -1,0 +1,21 @@
+{
+ "file": "proofs/mo-217656.lean",
+ "type": "proof",
+ "problem": "mo-217656",
+ "ok": false,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_mo_217656",
+ "errors": [
+  "first line must be: import OMAStatements.S_mo_217656"
+ ],
+ "target": "type_of% @OMA.S_mo_217656.main",
+ "decl": "OMA.S_mo_217656.main",
+ "prerequisite": "statements/mo-217656.lean",
+ "verdict": "rejected",
+ "reason": "lint: first line must be: import OMAStatements.S_mo_217656",
+ "log": "",
+ "exit": 1,
+ "stdout_tail": "_mo_217656.main\", \"decl\": \"OMA.S_mo_217656.main\", \"prerequisite\": \"statements/mo-217656.lean\", \"verdict\": \"rejected\", \"reason\": \"lint: first line must be: import OMAStatements.S_mo_217656\", \"log\": \"\"}"
+}

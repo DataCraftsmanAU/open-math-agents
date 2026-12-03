@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a112284.lean",
+ "type": "proof",
+ "problem": "oeis-a112284",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_oeis_a112284",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a112284.main",
+ "decl": "OMA.S_oeis_a112284.main",
+ "prerequisite": "statements/oeis-a112284.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1209489.lean:79:39: error: unexpected token '≤'; expected '_', 'let', identifier or term\nOMASubmission_1209489.lean:85:8: warning: declaration uses `sorry`\nOMASubmission_1209489.lean:95:37: error: unexpected token '≤'; expected '_', 'let', identifier or term\nOMASubmission_1209489.lean:88:27: error: Type mismatch\n  mk (buildB n hn) ^ n\nhas type\n  ℤ⟦X⟧\nbut is expected to have type\n  ℕ\nOMASubmission_1209489.lean:184:15: error(lean.unknownIdentifier): Unknown identifier `isRow_buildB`\nOMASubmission_1209489.lean:181:59: error: unsolved goals\nB : ℤ⟦X⟧ := mk (buildB 27 ⋯)\nhB0 : constantCoeff B = 1\n⊢ ∀ m ≤ 27, buildB 27 ⋯ m = b0 m ∧ (coeff m) (B ^ 27) = c0 m\nOMASubmission_1209489.lean:266:26: error: Type mismatch\n  mk (buildB 27 ?m.57) ^ 27\nhas type\n  ℤ⟦X⟧\nbut is expected to have type\n  ℕ\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "ean:266:26: error: Type mismatch\\n  mk (buildB 27 ?m.57) ^ 27\\nhas type\\n  ℤ⟦X⟧\\nbut is expected to have type\\n  ℕ\\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

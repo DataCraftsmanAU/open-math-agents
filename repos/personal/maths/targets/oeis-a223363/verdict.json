@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a223363.lean",
+ "type": "proof",
+ "problem": "oeis-a223363",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a223363",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a223363.main",
+ "decl": "OMA.S_oeis_a223363.main",
+ "prerequisite": "statements/oeis-a223363.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1362476.lean:211:56: warning: This simp argument is unused:\n  show ¬m + 4 = 1 by omega\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [show m + 4 - 1 = m + 3 by omega, show m + 4 - 2 = m + 2 by omega, show m + 4 - 3 = m + 1 by omega,\n    show ¬m + 4 = 0 by omega, show ¬m + 3 = 0 by omega, show ¬m + 2 = 0 by omega, show ¬m + 1 = 0 by omega,\n    show 1 ≤ m + 4 by omega, show 2 ≤ m + 4 by omega, show 3 ≤ m + 4 by omega, show ¬m + 4 = 2 by omega,\n    show ¬m + 4 = 3 by omega, if_true, if_false]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1362476.lean:212:6: warning: This simp argument is unused:\n  show ¬m + 4 = 2 by omega\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [show m + 4 - 1 = m + 3 by omega, show m + 4 - 2 = m + 2 by omega, show m + 4 - 3 = m + 1 by omega,\n    show ¬m + 4 = 0 by omega, show ¬m + 3 = 0 by omega, show ¬m + 2 = 0 by omega, show ¬m + 1 = 0 by omega,\n    show 1 ≤ m + 4 by omega, show 2 ≤ m + 4 by omega, show 3 ≤ m + 4 by omega, show ¬m + 4 = 1 by omega,\n    show ¬m + 4 = 3 by omega, if_true, if_false]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1362476.lean:212:33: warning: This simp argument is unused:\n  show ¬m + 4 = 3 by omega\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [show m + 4 - 1 = m + 3 by omega, show m + 4 - 2 = m + 2 by omega, show m + 4 - 3 = m + 1 by omega,\n    show ¬m + 4 = 0 by omega, show ¬m + 3 = 0 by omega, show ¬m + 2 = 0 by omega, show ¬m + 1 = 0 by omega,\n    show 1 ≤ m + 4 by omega, show 2 ≤ m + 4 by omega, show 3 ≤ m + 4 by omega, show ¬m + 4 = 1 by omega,\n    show ¬m + 4 = 2 by omega, if_true, if_false]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": " ¬m + 4 = 2 by omega, if_true, if_false]\\n\\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

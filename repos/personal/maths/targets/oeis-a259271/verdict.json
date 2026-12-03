@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a259271.lean",
+ "type": "proof",
+ "problem": "oeis-a259271",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a259271",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a259271.main",
+ "decl": "OMA.S_oeis_a259271.main",
+ "prerequisite": "statements/oeis-a259271.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1340934.lean:33:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_1340934.lean:48:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_1340934.lean:545:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_1340934.lean:553:10: warning: This simp argument is unused:\n  e.mpr yes\n\nHint: Omit it from the simp argument list.\n  [apply] simp [yes]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1340934.lean:554:10: warning: This simp argument is unused:\n  fun h => yes (e.mp h)\n\nHint: Omit it from the simp argument list.\n  [apply] simp [yes]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "imp argument list.\\n  [apply] simp [yes]\\n\\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

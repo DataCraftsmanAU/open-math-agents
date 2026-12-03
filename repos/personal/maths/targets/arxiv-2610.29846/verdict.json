@@ -1,0 +1,19 @@
+{
+ "file": "proofs/arxiv-2610.29846.lean",
+ "type": "proof",
+ "problem": "arxiv-2610.29846",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_arxiv_2610_29846",
+ "errors": [],
+ "target": "type_of% @OMA.S_arxiv_2610_29846.main",
+ "decl": "OMA.S_arxiv_2610_29846.main",
+ "prerequisite": "statements/arxiv-2610.29846.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1143088.lean:72:5: warning: Variable name `h9` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _h9\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "to silence this warning:\\n  [apply] _h9\\n\\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

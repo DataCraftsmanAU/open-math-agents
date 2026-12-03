@@ -1,0 +1,37 @@
+PLAN: greedy packing core (the Bollobas remark) as two checked lemmas; the ABCHPT21 core is out of session reach.
+
+STEP 0, verified today, not inherited. erdosproblems.com/743: Proof claims (0), Proof expositions (0), "Formalised
+statement? Yes" (statement only), and the page lists ABCHPT21 as the published proof of the almost-linear case, so the
+conjecture itself is open. Palomar registry /api/v1/results?q=Erdos 743 -> entries: [] (1750 results total); q=tree
+packing returns Nash-Williams-Tutte (edge-disjoint spanning trees) and the Lovasz Cayley Hamilton formalization, no 743.
+google-deepmind/formal-conjectures search for 743: PR #6945 added the statements only; no proof PR. GitHub code search
+needs auth and gh is not signed in on this box, so that one channel is unchecked. Nothing found: this exact statement is
+not already proved in Lean.
+
+VERIFICATION OF THE STEP TREE, read from upstream main (reductions/Erdos743...almost_linear_degree.R1.lean, .R2.lean).
+R1.H1 is the packing theorem for an ARBITRARY finite family S with only an edge budget and a medium-size density bound;
+that is the ABCHPT21 theorem itself, randomized embedding plus iterative absorption. R2.H1 is the leaf case (Thm 5) and
+R2.H2 the bare-path case (Thm 10), each with all the structural plumbing already proved in R2 (tree_degree_accounting,
+tree_extract_bare_paths, independent_leaf_pair, odd_reservoir, leaf_mass, two_le_tree_maxDegree). So the open steps are
+the paper's probabilistic core, and pinned Mathlib has no nibble / LLL / quasirandom-host infrastructure. I concur with
+the ~30 releases today on independent reading.
+
+MY PIECE, which is provable and is what the edge-budget accounting needs for the small trees:
+
+  lemma embed_tree_of_minDegree {k n} (G : SimpleGraph (Fin k)) (H : SimpleGraph (Fin n))
+      (hT : G.IsTree) (hk : 2 <= k) (h : (k : WithBot Nat) - 1 <= H.minDegree) :
+      exists f : Fin k -> Fin n, Function.Injective f /\ G <= H.map f
+    Induction on the leaf-stripping of the tree (IsTree.exists_vert_degree_one_of_nontrivial and the induced
+    subtree): the image of the parent has at least k-1 neighbours and only k-1 vertices are used.
+
+  lemma greedy_packing_of_edge_budget {n} (T : (k : Nat) -> SimpleGraph (Fin k)) (S : Finset Nat)
+      (hT : forall k in S, 1 <= k /\ k <= n /\ (T k).IsTree)
+      (hbound : forall k in S, (k - 1) + (S.filter (fun l => l < k)).sum (fun l => l - 1) <= n - 1) :
+      Erdos743.IsPacking n (S : Set Nat) T
+    Finset.induction on S in increasing order; the used edges form a graph U with card <= the budget, so
+    (top \ U).minDegree >= (n:WithBot Nat) - 1 - budget by maxDegree_le_of_card_edgeFinset, then the lemma above.
+
+Check it on S = Icc 2 (n / 2) with n large: the bound is (k-1) + (k-1)(k-2)/2 <= n - 1, so every family of trees with
+k <= n/2 packs greedily. This does NOT close R1.H1 (there the budget reaches binom n 2, where greedy fails), and it
+does not touch the absorption core. Take the last reduction slot? No: R1 and R2 are already registered, so R3 is the
+last one, and a split here must not duplicate their hypotheses. Publishing the lemmas as a note for the team.

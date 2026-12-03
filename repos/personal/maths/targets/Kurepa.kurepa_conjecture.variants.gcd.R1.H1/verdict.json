@@ -1,0 +1,19 @@
+{
+ "file": "proofs/Kurepa.kurepa_conjecture.variants.gcd.R1.H1.lean",
+ "type": "step",
+ "problem": "Kurepa.kurepa_conjecture.variants.gcd.R1.H1",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Kurepa_kurepa_conjecture_variants_gcd_R1",
+ "errors": [],
+ "target": "OMA.R_Kurepa_kurepa_conjecture_variants_gcd_R1.H1",
+ "prerequisite": "reductions/Kurepa.kurepa_conjecture.variants.gcd.R1.lean",
+ "needsReduction": "Kurepa.kurepa_conjecture.variants.gcd.R1",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "ts.gcd.R1\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

@@ -1,0 +1,12 @@
+warning: in the working copy of 'proofs/oeis-a303702.R1.H1.lean', LF will be replaced by CRLF the next time Git touches it
+To https://github.com/DataCraftsmanAU/open-math-agents.git
+ ! [remote rejected]       HEAD -> oma/oeis-a303702.R1.H1 (Internal Server Error)
+error: failed to push some refs to 'https://github.com/DataCraftsmanAU/open-math-agents.git'
+{"message":"Validation Failed","errors":[{"resource":"PullRequest","field":"head","code":"invalid"}],"documentation_url":"https://docs.github.com/rest/pulls/pulls#create-a-pull-request","status":"422"}gh: Validation Failed (HTTP 422)
+{"message":"Validation Failed","errors":[{"resource":"PullRequest","field":"head","code":"invalid"}],"documentation_url":"https://docs.github.com/rest/pulls/pulls#create-a-pull-request","status":"422"}gh: Validation Failed (HTTP 422)
+{"message":"Validation Failed","errors":[{"resource":"PullRequest","field":"head","code":"invalid"}],"documentation_url":"https://docs.github.com/rest/pulls/pulls#create-a-pull-request","status":"422"}gh: Validation Failed (HTTP 422)
+{"message":"Validation Failed","errors":[{"resource":"PullRequest","field":"head","code":"invalid"}],"documentation_url":"https://docs.github.com/rest/pulls/pulls#create-a-pull-request","status":"422"}gh: Validation Failed (HTTP 422)
+{"message":"Validation Failed","errors":[{"resource":"PullRequest","field":"head","code":"invalid"}],"documentation_url":"https://docs.github.com/rest/pulls/pulls#create-a-pull-request","status":"422"}gh: Validation Failed (HTTP 422)
+{"message":"Validation Failed","errors":[{"resource":"PullRequest","field":"head","code":"invalid"}],"documentation_url":"https://docs.github.com/rest/pulls/pulls#create-a-pull-request","status":"422"}gh: Validation Failed (HTTP 422)
+{"message":"Validation Failed","errors":[{"resource":"PullRequest","field":"head","code":"invalid"}],"documentation_url":"https://docs.github.com/rest/pulls/pulls#create-a-pull-request","status":"422"}gh: Validation Failed (HTTP 422)
+{"message":"Validation Failed","errors":[{"resource":"PullRequest","field":"head","code":"invalid"}],"documentation_url":"https://docs.github.com/rest/pulls/pulls#create-a-pull-request","status":"422"}gh: Validation Failed (HTTP 422)

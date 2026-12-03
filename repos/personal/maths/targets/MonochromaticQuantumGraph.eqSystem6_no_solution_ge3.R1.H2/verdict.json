@@ -1,0 +1,19 @@
+{
+ "file": "proofs/MonochromaticQuantumGraph.eqSystem6_no_solution_ge3.R1.H2.lean",
+ "type": "step",
+ "problem": "MonochromaticQuantumGraph.eqSystem6_no_solution_ge3.R1.H2",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_MonochromaticQuantumGraph_eqSystem6_no_solution_ge3_R1",
+ "errors": [],
+ "target": "OMA.R_MonochromaticQuantumGraph_eqSystem6_no_solution_ge3_R1.H2",
+ "prerequisite": "reductions/MonochromaticQuantumGraph.eqSystem6_no_solution_ge3.R1.lean",
+ "needsReduction": "MonochromaticQuantumGraph.eqSystem6_no_solution_ge3.R1",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1263252.lean:112:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1263252.lean:114:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nOMASubmission_1263252.lean:2112:0: warning: automatically included section variable(s) unused in theorem `KrennAllOrders.OddResponseVanishing.mixed_response_zero_of_reflection`:\n  [CharZero K]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [CharZero K] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": ":\\n  omit [CharZero K] in theorem ...\\n\\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

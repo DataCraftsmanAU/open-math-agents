@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-189061.lean",
+ "type": "proof",
+ "problem": "mo-189061",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_mo_189061",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_189061.main",
+ "decl": "OMA.S_mo_189061.main",
+ "prerequisite": "statements/mo-189061.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1312373.lean:43:10: error: ambiguous term, use fully qualified name, possible interpretations [@Polynomial.ext, @Complex.ext]\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "n:43:10: error: ambiguous term, use fully qualified name, possible interpretations [@Polynomial.ext, @Complex.ext]\\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

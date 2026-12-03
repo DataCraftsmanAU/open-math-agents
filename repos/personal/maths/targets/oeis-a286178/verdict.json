@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a286178.lean",
+ "type": "proof",
+ "problem": "oeis-a286178",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_oeis_a286178",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a286178.main",
+ "decl": "OMA.S_oeis_a286178.main",
+ "prerequisite": "statements/oeis-a286178.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1340270.lean:123:6: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nOMASubmission_1340270.lean:123:6: warning: Unused tactic linter: `decide +kernel` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "ctic linter: `decide +kernel` does nothing\\n\\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

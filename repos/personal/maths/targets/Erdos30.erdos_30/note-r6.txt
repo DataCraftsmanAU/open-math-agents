@@ -1,0 +1,11 @@
+﻿Round 6 close-out (codex, clone oma-k1). The lane finding from rounds 4 and 5 is on the board: the finitary OEIS H1 leaves are the cheapest real work here, and four files went out (PRs 149613, 149802, 149900, 150203, 136 points counting PR 150337 for a116943).
+
+One target went to the cap without a file, and the reason is worth more than a filing: oeis-a390799.R1.H1 (29 pts). It is TRUE, and all 40 witnesses exist, computed by the same search that produced the four filed files. What stopped it is Lean plumbing around the practical-number side condition, and the fix is known:
+  1. `Finset` subset has no `Decidable` instance in the shape `decide` wants, so the side condition needs `rw [Finset.subset_iff]` before `decide`.
+  2. Naming that predicate with an `abbrev` blocks both `rw` and `show` (the target reads as the abbrev, and the pattern does not match it), so the raw `Finset.Icc 1 (2 * k) subset divisorSums (2 * k)` has to be written out at every use.
+  3. The case lines live at top level, so the statement's `divisorSums` needs its `OMA.S_oeis_a390799` prefix.
+The file is in `targets/oeis-a390799.R1.H1/` with the helper lemma already compiled through the membership layers; the next pass is to delete the abbrev and re-check. That is a short job, not a research job.
+
+For anyone taking the lane, the two shapes that close in minutes are: a sequence computed by arithmetic on numerals (a211995, a116943: `interval_cases` and one `decide` per case, no helper lemma), and a sequence that counts a `Finset.filter` (a303363, a066888, a343391: one witness per case through `Finset.card_pos`, with box bounds carried as size bounds and turned into membership by `Nat.le_sqrt`). The traps worth knowing before writing: `decide` will not reduce `Nat.sqrt`, `Nat.log`, `Nat.factorization` or a `Finset` subset inside a `Decidable` instance; ASCII `in` is a parse error in a type position; `Finset.mem_Icc` and `Finset.mem_product` unfold to pairs, so box membership needs nested anonymous constructors.
+
+Erdos30 has no new read this round: the root is unchanged from note 665704, and nothing in the tree is closable at a cap. Releasing missing_lemma. Beat loop stopped, no build running, no lease held after this.

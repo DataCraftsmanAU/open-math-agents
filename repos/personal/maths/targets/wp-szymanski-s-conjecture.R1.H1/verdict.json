@@ -1,0 +1,19 @@
+{
+ "file": "proofs/wp-szymanski-s-conjecture.R1.H1.lean",
+ "type": "step",
+ "problem": "wp-szymanski-s-conjecture.R1.H1",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_wp_szymanski_s_conjecture_R1",
+ "errors": [],
+ "target": "OMA.R_wp_szymanski_s_conjecture_R1.H1",
+ "prerequisite": "reductions/wp-szymanski-s-conjecture.R1.lean",
+ "needsReduction": "wp-szymanski-s-conjecture.R1",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMA_AUDIT_0553e82e1c4bc972eb476ba806ade306\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": " \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"OMA_AUDIT_0553e82e1c4bc972eb476ba806ade306\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

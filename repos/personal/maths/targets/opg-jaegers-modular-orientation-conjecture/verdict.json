@@ -1,0 +1,19 @@
+{
+ "file": "proofs/opg-jaegers-modular-orientation-conjecture.lean",
+ "type": "proof",
+ "problem": "opg-jaegers-modular-orientation-conjecture",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_opg_jaegers_modular_orientation_conjecture",
+ "errors": [],
+ "target": "type_of% @OMA.S_opg_jaegers_modular_orientation_conjecture.main",
+ "decl": "OMA.S_opg_jaegers_modular_orientation_conjecture.main",
+ "prerequisite": "statements/opg-jaegers-modular-orientation-conjecture.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "ture.lean\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

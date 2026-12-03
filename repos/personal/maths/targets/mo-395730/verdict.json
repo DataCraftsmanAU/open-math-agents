@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-395730.lean",
+ "type": "proof",
+ "problem": "mo-395730",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_mo_395730",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_395730.main",
+ "decl": "OMA.S_mo_395730.main",
+ "prerequisite": "statements/mo-395730.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1316295.lean:97:38: error: Application type mismatch: The argument\n  i\nhas type\n  ℝ\nbut is expected to have type\n  Fin n\nin the application\n  D i\nOMASubmission_1316295.lean:97:16: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  NontriviallyNormedField (Fin n)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nOMASubmission_1316295.lean:103:31: error: Function expected at\n  hasDerivAt_pi.mpr ?m.122\nbut this term has type\n  HasDerivAt ?m.117 ?m.118 ?m.112\n\nNote: Expected a function because this term is being applied to the argument\n  i\nOMASubmission_1316295.lean:201:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (?x * ?y) • ?b\nin the target expression\n  K.det • (K⁻¹ * (θ ^ 3)⁻¹ • C).trace / K.det ≤ 0\n\nn : ℕ\nx : Fin n → ℝ\nhx : Function.Injective x\nσ θ : ℝ\nhσ : 0 < σ\nhθ : 0 < θ\nK : Matrix (Fin n) (Fin n) ℝ := gaussian x σ θ\nX : Matrix (Fin n) (Fin n) ℝ := diagonal x\nC : Matrix (Fin n) (Fin n) ℝ := X * (X * K - K * X) - (X * K - K * X) * X\nD : Matrix (Fin n) (Fin n) ℝ := (θ ^ 3)⁻¹ • C\nhK : K.PosDef\nhD : ∀ (i j : Fin n), D i j = (θ ^ 3)⁻¹ * ((x i - x j) ^ 2 * K i j)\nhd : ∀ (i j : Fin n), HasDerivAt (fun s => gaussian x σ s i j) (D i j) θ\nhe : HasDerivAt (fun y => log (gaussian x σ y).det) (((gaussian x σ θ).adjugate * D).trace / (gaussian x σ θ).det) θ\nhi : K * K⁻¹ = 1\nha : K.adjugate = K.det • K⁻¹\nhn : (K⁻¹ * C).trace ≤ 0\n⊢ K.det • (K⁻¹ * (θ ^ 3)⁻¹ • C).trace / K.det ≤ 0\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "⁻¹ = 1\\nha : K.adjugate = K.det • K⁻¹\\nhn : (K⁻¹ * C).trace ≤ 0\\n⊢ K.det • (K⁻¹ * (θ ^ 3)⁻¹ • C).trace / K.det ≤ 0\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

@@ -1,0 +1,19 @@
+{
+ "file": "proofs/mo-472069.lean",
+ "type": "proof",
+ "problem": "mo-472069",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "OMAStatements.S_mo_472069",
+ "errors": [],
+ "target": "type_of% @OMA.S_mo_472069.main",
+ "decl": "OMA.S_mo_472069.main",
+ "prerequisite": "statements/mo-472069.lean",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1279792.lean:34:41: error: overloaded, errors \n  failed to synthesize instance of type class\n    TopologicalSpace G\n  \n  Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\n  \n  Type mismatch\n    Subgroup.subset_closure hb\n  has type\n    b ∈ ↑(Subgroup.closure ↑A)\n  of sort `Prop` but is expected to have type\n    Set G\n  of sort `Type`\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": "s type\\n    b ∈ ↑(Subgroup.closure ↑A)\\n  of sort `Prop` but is expected to have type\\n    Set G\\n  of sort `Type`\\n'OMA.disproof' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

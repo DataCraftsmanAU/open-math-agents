@@ -1,0 +1,18 @@
+{
+ "file": "proofs/Erdos174.erdos_174.variants.leader_russell_walters.lean",
+ "type": "proof",
+ "problem": "Erdos174.erdos_174.variants.leader_russell_walters",
+ "ok": true,
+ "kind": "open",
+ "polarity": "disproof",
+ "theorem": "OMA.disproof",
+ "imports": "FormalConjectures.ErdosProblems.«174»",
+ "errors": [],
+ "target": "type_of% @Erdos174.erdos_174.variants.leader_russell_walters",
+ "decl": "Erdos174.erdos_174.variants.leader_russell_walters",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "l_walters\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

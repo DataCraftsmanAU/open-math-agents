@@ -1,0 +1,19 @@
+{
+ "file": "proofs/Erdos349.erdos_349.variants.floor_3_halves_odd.R1.H1.lean",
+ "type": "step",
+ "problem": "Erdos349.erdos_349.variants.floor_3_halves_odd.R1.H1",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Erdos349_erdos_349_variants_floor_3_halves_odd_R1",
+ "errors": [],
+ "target": "OMA.R_Erdos349_erdos_349_variants_floor_3_halves_odd_R1.H1",
+ "prerequisite": "reductions/Erdos349.erdos_349.variants.floor_3_halves_odd.R1.lean",
+ "needsReduction": "Erdos349.erdos_349.variants.floor_3_halves_odd.R1",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "es_odd.R1\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

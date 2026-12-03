@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a285473.lean",
+ "type": "proof",
+ "problem": "oeis-a285473",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a285473",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a285473.main",
+ "decl": "OMA.S_oeis_a285473.main",
+ "prerequisite": "statements/oeis-a285473.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMASubmission_1179589.lean:96:60: warning: This simp argument is unused:\n  mul_assoc\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [map_add, map_sub, coefficients, coeff_C_mul, coeff_succ_X_mul, coeff_zero_X_mul, coeff_A, pow_succ,\n    pow_zero, one_mul, coeff_X, coeff_one]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "  pow_zero, one_mul, coeff_X, coeff_one]\\n\\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

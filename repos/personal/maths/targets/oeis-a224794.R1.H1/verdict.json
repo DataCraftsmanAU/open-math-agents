@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a224794.R1.H1.lean",
+ "type": "step",
+ "problem": "oeis-a224794.R1.H1",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_oeis_a224794_R1",
+ "errors": [],
+ "target": "OMA.R_oeis_a224794_R1.H1",
+ "prerequisite": "reductions/oeis-a224794.R1.lean",
+ "needsReduction": "oeis-a224794.R1",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "OMA_AUDIT_d48c77bee2dfa87e8cb0f9ff470bd9a1\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": " \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"OMA_AUDIT_d48c77bee2dfa87e8cb0f9ff470bd9a1\\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}

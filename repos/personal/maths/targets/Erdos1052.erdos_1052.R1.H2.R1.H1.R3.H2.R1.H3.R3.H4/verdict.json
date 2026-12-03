@@ -1,0 +1,19 @@
+{
+ "file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R3.H2.R1.H3.R3.H4.lean",
+ "type": "step",
+ "problem": "Erdos1052.erdos_1052.R1.H2.R1.H1.R3.H2.R1.H3.R3.H4",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R3_H2_R1_H3_R3",
+ "errors": [],
+ "target": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R3_H2_R1_H3_R3.H4",
+ "prerequisite": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R3.H2.R1.H3.R3.lean",
+ "needsReduction": "Erdos1052.erdos_1052.R1.H2.R1.H1.R3.H2.R1.H3.R3",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "log": "OMASubmission_1471625.lean:15:15: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\np : ∀ (p e : ℕ), Nat.Prime p → p ≠ 2 → Even e ∨ p % 4 = 1 → (1 + p ^ e).factorization 2 = 1\ne : ∀ (P : Finset ℕ) (e : ℕ → ℕ), {p ∈ P | p % 3 = 2 ∧ Odd (e p)}.card ≤ (∏ p ∈ P, (1 + p ^ e p)).factorization 3\nhp :\n  ∀ (n : ℕ),\n    0 < n →\n      ∏ p ∈ n.primeFactors, (1 + p ^ n.factorization p) = 2 * n → (n.primeFactors.erase 2).card ≤ n.factorization 2 + 1\n⊢ ∃ A₂,\n    ∀ (n : ℕ),\n      Erdos1052.IsUnitaryPerfect n →\n        ¬Squarefree (n / 2 ^ padicValNat 2 n) →\n          ∀ (S : Finset ℕ),\n            (∀ (p : ℕ), p ∈ S ↔ Nat.Prime p ∧ p ≠ 2 ∧ p ^ 2 ∣ n) →\n              ¬((∀ z ∈ S, 128 ≤ z ∧ S.card + 3 ≤ z) ∧ ∏ z ∈ S, (↑z + 1) / (↑z - 2 - ↑S.card) ≤ 2101 / 2097) →\n                (∀ z ∈ S, ¬z ∣ 2 ^ padicValNat 2 n + 1) →\n                  Squarefree (2 ^ padicValNat 2 n + 1) →\n                    (∀ (p : ℕ), Nat.Prime p → p ∣ 2 ^ padicValNat 2 n + 1 → n.factorization p = 1) →\n                      ∏ z ∈ S, z ^ n.factorization z ∣\n                          (∏ z ∈ S, (1 + z ^ n.factorization z)) *\n                            ∏ p ∈ n.primeFactors with p ≠ 2 ∧ n.factorization p = 1, (1 + p) →\n                        have P := {p ∈ n.primeFactors | p ≠ 2 ∧ n.factorization p = 1};\n                        1 ≤ padicValNat 2 n →\n                          S.card + P.card ≤ padicValNat 2 n + 1 →\n                            2 ^ padicValNat 2 n + 1 ∣ n / 2 ^ padicValNat 2 n →\n                              (∀ q ∈ S,\n                                  q ^ n.factorization q ∣\n                                    ((1 + 2 ^ padicValNat 2 n) * ∏ r ∈ S.erase q, (1 + r ^ n.factorization r)) *\n                                      ∏ p ∈ P, (1 + p)) →\n                                padicValNat 2 n ≤ A₂\nOMA_AUDIT_768a29c5ec20b005314ea33f853f7055\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "exit": 1,
+ "stdout_tail": " ∈ P, (1 + p)) →\\n                                padicValNat 2 n ≤ A₂\\nOMA_AUDIT_768a29c5ec20b005314ea33f853f7055\\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\"}"
+}

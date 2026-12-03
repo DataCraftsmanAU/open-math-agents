@@ -1,0 +1,19 @@
+{
+ "file": "proofs/oeis-a247283.lean",
+ "type": "proof",
+ "problem": "oeis-a247283",
+ "ok": true,
+ "kind": "open",
+ "polarity": "proof",
+ "theorem": "OMA.solution",
+ "imports": "OMAStatements.S_oeis_a247283",
+ "errors": [],
+ "target": "type_of% @OMA.S_oeis_a247283.main",
+ "decl": "OMA.S_oeis_a247283.main",
+ "prerequisite": "statements/oeis-a247283.lean",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+ "exit": 0,
+ "stdout_tail": "7283.lean\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"log\": \"'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\"}"
+}
