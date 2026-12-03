@@ -2122,3 +2122,26 @@ THE FAMILY VERDICT OVER `p`, STATED ONCE. 49 declarations, 261 lines, 5 probe cy
 - FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), and the nineteen branches 107, 109, 113, 127, 131, 137,
   139, 149, 151, 157, 163, 167, 173, 179, 181, 191, 193, 197, 199 (84, 85, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97,
   98, 99, 100, 101, 103, 104), with the extent proved in this file. (1) the line-42 verdict over `p`: the branch files own it, and a family version needs the divisor-subset enumeration at `315 p` (2 ^ 24 = 16777216 subsets per window prime); (2) a rule-clean restatement of the family censuses (no native_decide) so the file can travel under the root's file rule -- `extent` and `ceiling_eq` are already clean; (3) check the desk queue before any filing (508 waiting against a cap of 100 at c21-102, so tier-1 claims and the one adaptable leaf `adapt.py` printed this round are both lease-gated).
+
+
+## c21-106 (round 106, tier 1, leaf kept)
+
+THE BRANCH SET IDENTIFIED, THE CENSUS PINNED TO IT. 48 declarations, 287 lines, 5 probe cycles (106a 8 errors, 106b 3, 106c 2, 106d 1, 106e CLEAN: 0 errors, 3 warnings), landed at the leaf directory, sha256 3919fcf020372832.
+- Target of the round: c21-105's queue, item (1) taken in the only direction that was still open -- the family
+  as a described object: which primes are branches, and where a census exists at all.
+- Facts recomputed before the prose was written: the branches are exactly the primes of [107 , 199]; the census sizes are
+  494, 311, 184, 75, 64, 51, 46, 33, 31, 26, 23, 20, 15, 12, 11, 7, 4, 2, 1 (nineteen of them, all different, strictly decreasing); the family census is 1410 primes; the ceiling is
+  218 at 199 and 206 at 211; 114 to 126 and 200 to 210 hold no prime.
+- THE FAMILY VERDICT FITS IN ONE LINE NOW: `(window p).Nonempty` if and only if `p` is one of the nineteen, for every prime `p >= 107` coprime to 315. Its proof is the two lemmas the lane already had -- `extent` above 199, `census_nonempty` inside -- plus `prime_gt_199`, and the whole chain is rule-clean (`omega`, `interval_cases`, `Finset` lemmas): no `native_decide`, no axiom of its own.
+- THE CENSUS THINS FROM BOTH ENDS AT ONCE AND THE FILE COUNTS IT: sizes 494 down to 1, nineteen of them, all different, strictly decreasing over all 361 branch pairs, 1410 window primes in the family. The floor `p + 2` climbs while the ceiling `624 (p + 1) / (6p - 624)` falls, and `window_card_le` says the census can never exceed the interval between them -- which is exactly the squeeze that ends the family.
+- THE WIDEST GAP INSIDE THE BRANCH INTERVAL IS 113 TO 127 (`branch_gap`: thirteen composites between them), so the primes the family needed are not evenly spaced and the branch set had to be computed, not guessed.
+
+- BUILD: 5 probe cycles (106a 8 errors, 106b 3, 106c 2, 106d 1, 106e CLEAN: 0 errors, 3 warnings). Two of the cycles were the writer's own tools, not Lean: an ASCII-saved generator turned the raw
+  anonymous-constructor brackets into question marks, and `Finset.sort Nat.lt` has no `DecidableRel` here (the census
+  table is a `Finset.image` equality and the antitone fact is a `forall` over branch pairs, both cheaper to state).
+- WHAT THIS FILE DOES NOT PROVE: the census sizes, the identification, the antitone fact and the top band are all
+  `native_decide`; the line-42 verdict stays in the branch files (2 ^ 24 = 16777216 divisor subsets per window prime at
+  `315 p`). The rule-clean spine is `prime_gt_199`, `census_iff_branch`, `window_card_le`, and c21-105's `extent`,
+  `ceiling_eq`, `coef_gt_2p`.
+- FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), branches = the primes of [107 , 199] (this round),
+  census nonempty exactly there (this round). (1) make the count rule-clean: bound the nineteen censuses with `omega` and `norm_num` (per-branch interval counts) so the family statement survives the root's file rule, then re-derive the top band the same way; (2) the line-42 verdict over `p`, which stays in the branch files while the divisor-subset enumeration costs 2 ^ 24 = 16777216 subsets per window prime; (3) check the desk queue before any filing (the 429 gate at 508 waiting against a cap of 100 was last read at c21-102, and the one adaptable leaf adapt.py printed at c21-105 is lease-gated too).
