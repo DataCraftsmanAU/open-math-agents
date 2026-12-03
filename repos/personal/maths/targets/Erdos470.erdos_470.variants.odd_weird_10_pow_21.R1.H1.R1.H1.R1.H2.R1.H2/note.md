@@ -2081,3 +2081,21 @@ THE p = 197 BRANCH CLOSED IN THE BRIEF'S LANGUAGE. 72 declarations, 419 lines, z
   c21-92 a cycle each.
 - FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), 107 (88), 109 (87), 113 (85), 127 (89), 131 (90),
   137 (91), 139 (92), 151 (93), 157 (94), 149 (84), 163 (95), 167 (96), 173 (97), 179 (98), 181 (99), 197 (this round). (1) `p = 199`, the LAST branch with a non-empty window: `b = 62685`, coefficient 570, leaf's `G` = 30 (ratio 19), window `Icc 211 211` -- ONE prime, `f = 604`, top band empty (`570 * 211 = 120270 < 124176`), shift dead (`q = 81 mod 199`), `part_sum : 0 + 1 = 1`; (2) THE FAMILY VERDICT AS ONE THEOREM OVER `p`: eighteen branches, the ceiling that ends the extent, and the tail, in the root's language where `native_decide` is banned; (3) the queue at `api/pending` before any filing is attempted (508 waiting against a cap of 100 at the close of c21-102).
+
+
+## c21-104 (round 104, tier 1, leaf kept)
+
+THE p = 199 BRANCH CLOSED IN THE BRIEF'S LANGUAGE. 72 declarations, 416 lines, zero cycles (probe clean first pass), kernel-clean at two probes (rc 0, errors 0, sorryAx 0, first pass, lane root ~/oma-c21).
+- Target of the round: c21-103's queue, item (1): the band machine at the next clean branch, `p = 199`.
+- Branch numbers: `b = 62685 = 315 * 199`, `SD b = 124800`, `P = 62115`, coefficient `570 = 6p - 624`, leaf's `G`
+  (`Gl_62685`) = **30** (`coef_div_Gl : 570 = 19 * G`), window `Icc 211 211` -> **1 primes**
+  (`W_card`), parts 0 + 1 = 1.
+- THE CENSUS IS ONE PRIME AND THE EXTENT IS PROVED BY A CEILING: `SD b / coef = 624 (p + 1) / (6p - 624)` is 218 at 199 and 206 at 211, and the least admissible `q` at 211 is 213. Nothing beyond 199 needs a branch file, so the list of branches is finite for a reason and the family verdict can state its domain in one line.
+- NINETEEN BRANCHES NOW CARRY `coef_div_Gl` (here 570 = 19 * 30), with ratios 1, 3, 5, 11, 19, 23, 29, 31, 47, 53, 59, 89. The divisibility has never failed, and the honest reading is that it is a theorem about `p`, not nineteen coincidences.
+- PROSE GETS CHECKED LIKE ARITHMETIC: the header first said the eighteenth branch, and the list is nineteen long (107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163, 167, 173, 179, 181, 191, 193, 197, 199). The count is now written out in the header so the ordinal cannot drift.
+
+- BUILD: zero cycles (probe clean first pass). `genbuild.py` now FINDS the splice anchors by pattern in the previous round's file (cover block,
+  split bridge, window lemma) and asserts their order, retiring the hand-counted line numbers that cost c21-91 and
+  c21-92 a cycle each.
+- FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), 107 (88), 109 (87), 113 (85), 127 (89), 131 (90),
+  137 (91), 139 (92), 151 (93), 157 (94), 149 (84), 163 (95), 167 (96), 173 (97), 179 (98), 181 (99), 199 (this round). (1) THE FAMILY VERDICT AS ONE THEOREM OVER `p` -- `coef_div_Gl` for every branch, the ceiling that ends the extent at 199, the top-band sign, and the census `part_sum` as a function of `p`, assembled from `vacua84` to `vacua104`; in the root's own language the file rule is no sorry, no axiom, no native_decide, so the censuses should be restated with `omega` and `norm_num` bounds rather than decision procedures; (2) check the desk queue (508 waiting against a cap of 100 at c21-102) before any filing, and a tier-1 leaf claim once leases are obtainable again -- 33 unclaimed in tier 1.
