@@ -2199,3 +2199,36 @@ THE HOLES OF S INSIDE THE CENSUS, AND THE MIDDLE BRANCHES PROVED. 83 declaration
 - FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), branches = the primes of [107 , 199] (106), census
   nonempty exactly there (106), tail censuses kernel-proved (107), middle censuses and the coverage gap proved
   (this round). (1) 127 in the kernel -- its window interval is 452 integers, which the measured budget says is the last one that fits -- with its card and its hole-hit set, and 113 / 109 / 107 (1203, 2178, 3636 integers) on the VM with theirs; 14 of the family's 20 hole hits are at those four branches. (2) re-test the lease at the top of a round: the 429 says 505 pull requests await verdicts against a cap of 100, and the desk drains that queue, so the 31-point known roots may open mid-session. (3) the line-42 verdict over `p`, which stays in the branch files while the divisor-subset enumeration costs 2 ^ 24 = 16777216 subsets per window prime.
+
+
+## c21-109 (round 109, tier 1, leaf kept)
+
+THE EARLY BRANCHES, AND THE KERNEL EDGE AT p = 127. 63 declarations, 340 lines, 2 probe cycles: 109a (every census written out, with the 311- and 494-element Finset literals) was killed at the 900 s budget printing nothing at all; 109b (literals only at 127 and 113, the two widest censuses stated by card, hole-hit set and top band) is clean in 5 m 54 s (22:05:01 to 22:10:55), with only the two linter warnings inherited from sweep77.lean, landed at the leaf directory, sha256 9dd4d647b762dda6.
+- Target of the round: c21-108's queue, item (1) -- the early branches, where the measured edge says the kernel
+  stops. It took the last branch that fits and left the rest on the VM, with the numbers to prove the line is real.
+- Kernel, all the way: 127 (window interval [129 , 578], 450 integers, 75 primes) with `edge_127`, `window_127`,
+  `census_127`, `holes_127` = {283} (quotient 307) and `topband_127` = {577}.
+- Two tiers inside the VM tier: 113 (1203 integers, 184 primes) has its window written out as a literal, and its card,
+  hole-hit set and top band are then decided in the KERNEL from that literal. 109 (2178, 311) and 107 (3636, 494) carry
+  no literal: probe 109a carried the 311- and 494-element ones and was killed at 900 s, so their census is stated by its
+  properties -- `census_109` (311), `holes_109`, `topband_109`, and the same three at 107 -- each on the VM.
+- THE FAMILY IN FOUR LINES: `census_total` (1410 census primes over the nineteen branches), `holes_total` (20 of them on a
+  hole of S), `early_total` (1064 at 107, 109, 113, 127), `early_holes` (14 of the 20). Counted per branch, not unioned:
+  the windows overlap (211 lies in the windows of 197 and 199).
+- The hits, named: 283 at 127 (307); 643, 653, 659, 1303 at 113 (307, 312, 314, 622); 1117, 1129, 1153 at 109 (307, 310,
+  317); 1847, 1861, 1867, 1871, 1889, 3701 at 107 (310, 313, 314, 314, 317, 622). The bridges 308, 309, 315, 316 are
+  named by the early censuses as well: 647 and 661 at 113, 1123 and 1151 at 109, 1831, 1873, 1877, 1879 at 107.
+- A NUMBER IN THE 108 RECORDS WAS INHERITED AND IS NOW CORRECTED: p = 127 scans **450** integers, not 452 (129 to 578
+  inclusive). It does not move the edge, which is measured in hundreds, not in twos.
+- THE EDGE IS A TOTAL, NOT A SPAN: the kernel spends about a second per integer of window interval scanned, counted over the whole file. 127 at 450 integers fits with room to spare; 113 at 1203 is 2.7 times over the line, 107 at 3636 is eight times over. That is why the census is a two-tier object and not a matter of taste.
+- THE EARLY HALF IS THE HARD HALF: 1064 of the family's 1410 census primes and 14 of its 20 hole hits are at 107, 109, 113, 127. The reason is the ceiling 624 (p + 1) / (6p - 624), which is 3744 at p = 107 and 218 at p = 199 -- the window is widest exactly where the quotient range 307 to 317 is easiest to land in. The hits are named in the file: 283 at 127 (307); 643, 653, 659, 1303 at 113 (307, 312, 314, 622); 1117, 1129, 1153 at 109 (307, 310, 317); 1847, 1861, 1867, 1871, 1889, 3701 at 107 (310, 313, 314, 314, 317, 622).
+- THE LEASE GATE WAS TESTED AGAIN AT 21:44 AND IS STILL SHUT: 429 too_many_waiting, **waiting 493 against a cap of 100**, down from 505 at 21:22. That is about 0.6 pull requests a minute drained from the verdict queue, so the 31-point known roots are hours away; the step lane carries the record in the meantime.
+- THE ELABORATOR HAS A WALL TOO, AND IT IS A WIDTH WALL: Finset literals of 75 and 184 elements elaborate and decide without trouble; the 311- and 494-element ones did not survive 900 s in probe 109a. A wide branch census is therefore stated by what it is -- card, hole-hit set, top band -- which asks less of the toolchain and says the same mathematics.
+
+- BUILD: 2 probe cycles: 109a (every census written out, with the 311- and 494-element Finset literals) was killed at the 900 s budget printing nothing at all; 109b (literals only at 127 and 113, the two widest censuses stated by card, hole-hit set and top band) is clean in 5 m 54 s (22:05:01 to 22:10:55), with only the two linter warnings inherited from sweep77.lean.
+- WHAT STAYS IN THE VM: the four wide window equations, the family totals, `late_hole_free` (c21-108) and the nineteen-wide
+  tables of c21-106; every question about membership of S; the line-42 verdict in the branch files (2 ^ 24 = 16777216
+  divisor subsets per window prime).
+- FAMILY STATE IN THE BRIEF'S LANGUAGE: finite (86), tail (86), branches = the primes of [107 , 199] (106), census
+  nonempty exactly there (106), tail censuses kernel-proved (107), middle censuses and the coverage gap proved (108),
+  the early branches and the family totals proved (this round). (1) the coverage verdict over the whole family in one statement: every census prime of every branch is in band A (quotient at most 306), in band B (318 to 621), on a hole of S, or above 621, with the four counts for all nineteen branches -- the census theorem the branch files have been circling, all on the VM; (2) the line-42 verdict over `p`, which stays in the branch files while the divisor-subset enumeration costs 2 ^ 24 = 16777216 subsets per window prime; (3) re-test the lease at the top of the round: 429 at 493 waiting against a cap of 100, draining about 0.6 a minute, so the 31-point known roots may open during a session.
